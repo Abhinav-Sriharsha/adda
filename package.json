@@ -1,0 +1,20 @@
+{
+  "name": "adda",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node pipeline/build.mjs",
+    "start": "node pipeline/build.mjs && node pipeline/serve.mjs",
+    "week": "node pipeline/run.mjs week",
+    "day": "node pipeline/run.mjs day",
+    "creator": "node pipeline/run.mjs creator",
+    "check": "node pipeline/run.mjs check",
+    "publish-posts": "node pipeline/run.mjs publish",
+    "notes": "node pipeline/run.mjs notes",
+    "status": "node pipeline/run.mjs status",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": { "three": "0.180.0" }
+}

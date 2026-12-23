@@ -1,0 +1,22 @@
+{
+  "active": [
+    "teja",
+    "priya",
+    "interviewer"
+  ],
+  "topicsPerWeek": 10,
+  "postsPerDay": 3,
+  "recallEvery": 10,
+  "creators": [
+    { "id": "teja", "name": "Two Pointer Teja", "brain": "claude", "beat": "DSA patterns", "voice": { "kokoro": "am_puck", "speed": 1.15 }, "look": { "bg": "#ff5a36", "base": "#ffe3d6", "accent": "#1b1030", "ink": "#1b1030" } },
+    { "id": "priya", "name": "Postmortem Priya", "brain": "claude", "beat": "System design failures", "voice": { "kokoro": "bf_emma", "speed": 0.95 }, "look": { "bg": "#2a0f1c", "base": "#c9a5b2", "accent": "#ff3d5a", "ink": "#ffeef2" } },
+    { "id": "interviewer", "name": "The Interviewer", "brain": "claude", "beat": "Mock interview rounds", "voice": { "kokoro": "bm_george", "speed": 0.95 }, "look": { "bg": "#e9e9e4", "base": "#8d8d86", "accent": "#111111", "ink": "#111111" } },
+    { "id": "boardroom", "name": "Boardroom", "brain": "claude", "beat": "Tradeoffs", "voice": { "kokoro": "am_michael", "speed": 1.0 }, "look": { "bg": "#17573f", "base": "#f0dfb4", "accent": "#f2b134", "ink": "#fbf4e0" } },
+    { "id": "hood", "name": "Under the Hood", "brain": "claude", "beat": "Databases, networking, OS", "voice": { "kokoro": "bm_daniel", "speed": 0.92 }, "look": { "bg": "#0e3a5c", "base": "#8fc7ea", "accent": "#ffd84d", "ink": "#eaf6ff" } },
+    { "id": "larry", "name": "Legacy Larry", "brain": "claude", "beat": "SDE fundamentals and history", "voice": { "kokoro": "am_onyx", "speed": 0.88 }, "look": { "bg": "#c8a35f", "base": "#f3e4c2", "accent": "#5a2d0c", "ink": "#2e1705" } },
+    { "id": "intern", "name": "The Intern", "brain": "claude", "beat": "The questions you are afraid to ask", "voice": { "kokoro": "af_heart", "speed": 1.08 }, "look": { "bg": "#ffd0e4", "base": "#ffffff", "accent": "#d4136f", "ink": "#40061f" } },
+    { "id": "rhea", "name": "Red Team Rhea", "brain": "claude", "beat": "Security and APIs", "voice": { "kokoro": "af_bella", "speed": 1.05 }, "look": { "bg": "#c1121f", "base": "#ffd9d9", "accent": "#ffffff", "ink": "#ffffff" } },
+    { "id": "big-o-bhai", "name": "Big O Bhai", "brain": "muse", "beat": "Complexity", "voice": { "kokoro": "hm_omega", "speed": 1.15 }, "look": { "bg": "#1446c8", "base": "#cfe0ff", "accent": "#ffe14a", "ink": "#ffffff" } },
+    { "id": "bill-shock", "name": "Bill Shock", "brain": "muse", "beat": "Cloud cost and scaling", "voice": { "kokoro": "am_echo", "speed": 0.98 }, "look": { "bg": "#d9f26b", "base": "#5c7a12", "accent": "#16210a", "ink": "#16210a" } }
+  ]
+}
