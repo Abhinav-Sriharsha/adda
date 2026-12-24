@@ -1,5 +1,35 @@
-{"results":[
-{"id": "2026-12-23-priya-1", "verdict": "pass", "facts": 5, "fun": 4, "reasons": ["Every count checks: 6 customers on 3 servers is 2 each, then 3 each on two servers, then 6 on one, which is three times the usual 2. The balls, links and the alive counter (3, 2, 1, 0) match the voice in every scene.", "The cause is stated as F1 states it: more load makes the next failure more likely, never certain. Caption, recall answer and why all say the same, and the wrong options are clearly wrong.", "The shop is called made up in the hook and the voice. The three suspects are named and nobody is accused, as the plan asks, so later episodes are not spoiled.", "Unmistakably Priya: time of death first, one part lost per tap, bodies left on screen. 'Nobody leaves town' is a good exit."]},
-{"id": "2026-12-23-priya-2", "verdict": "pass", "facts": 5, "fun": 3, "reasons": ["Repaired: the box 'row' sits on the database at the same spot in all 7 scenes, so when 'page' glides to the app in scene 3 the original visibly stays. A read now looks like a copy, not a move.", "Repaired: 'page' is gone from scene 7, so it fades out beside Priya and is not handed back. On the loop to scene 1 the cached copy fades out and 'page' fades in over 'row', so the cache is empty again before the miss.", "Checked: order is check, miss, read, store, return, as F1 states. Link directions and packets match each step, and in scene 6 only the cache answers while the database link is idle. Caption, claims, recall answer and why match F1.", "Small, not blocking: scene 6 says 'the next request stops at the cache'. The story has only one page and the line is tied to that copy being there, so it reads correctly.", "The voice is Priya: 'Intact. Suspicious.' and the nine angles land. Without the jokes the four steps remain."]},
-{"id": "2026-12-23-priya-3", "verdict": "pass", "facts": 5, "fun": 4, "reasons": ["Repaired: the link in scene 3 is now state 'ok' with no flow, so it draws as a normal idle line. The server is green, the voice says it is fine, and the only fault on screen is the lit email line.", "Checked: one knock a minute from 10:00 p.m. for 8 hours is 480, the last at 5:59, so the one at 6:00 a.m. is try 481. The counter goes 1, 480, 480 and matches the voice. The email key has no value, so the JSON is malformed, and the request is identical in all 3 scenes.", "Quiz answer 'No, not on any try' and recall answer 'Nothing, it will never succeed' are both right by F9. The whys and caption keep to the same unchanged request, and backoff changing only the timing fits F5.", "The hook is a real question, and checking the pulse of a healthy server is very Priya. Without the jokes the lesson remains."]}
-]}
+{
+ "results": [
+  {
+   "id": "2026-12-23-priya-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "The order is right now. Server 3 dies last in scene 0 and is first up in the rewind (scene 3). Servers 1 and 2 then rise together in scene 4, and played forward they fall 1, 2, 3. Every body, light and label agrees with the spoken count. There are no links to check.",
+    "Facts hold: F1 stays 'more likely', never certain, in the voice, caption and recall. Recall answer 1 is right, no suspect is blamed, and the first minute stays unknown.",
+    "The hook 'I count one death' is a real puzzle and the last line answers it. 'Past tense.' is quick and dry."
+   ]
+  },
+  {
+   "id": "2026-12-23-priya-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Facts hold: check, read on a miss, store, return, with the app doing every step (F1). Every link direction is right, the database visit count goes 0 to 1 and stays at 1 for subject two, and the recall answer is right.",
+    "The stakeout gives a dry pattern a real question, 'Still waiting.' earns its silence, and 'I don't trust it' is unmistakably Priya."
+   ]
+  },
+  {
+   "id": "2026-12-23-priya-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Facts hold: a malformed request or permanent error never succeeds on retry (F9), and backoff and randomness only change timing (F5). 480 knocks at one a minute is 8 hours, which fits all night until 6 a.m. The body shown really is malformed. Quiz answer 1 and recall answer 2 are right.",
+    "Opens on a knock with an annoyed Priya, and both wrong options are tempting because they are good advice for a different failure."
+   ]
+  }
+ ]
+}

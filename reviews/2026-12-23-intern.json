@@ -1,0 +1,36 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-intern-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 5,
+   "reasons": [
+    "F4 and F5 hold: 'meant to be' keeps the intent wording, PUT and DELETE are the idempotent pair, and 'Post never promised me that' says not guaranteed, not always repeats. PUT twice points at one sofa and POST twice at two. Recall answer 2 is correct.",
+    "Counts agree: x7 sends, seven clicks, seven sofas.",
+    "The first line is a mystery, the panic is funny, and the doorbell loops into the opening. No line needs cutting."
+   ]
+  },
+  {
+   "id": "2026-12-23-intern-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Rechecked after repair. Scene 8 now says only that 403 means no access rights, and the four password slabs are dim, so neither words nor color suggest the passwords were accepted. Matches F10.",
+    "401 means sign in first, 403 means ask for access, and recall answer 1 is correct.",
+    "The new line keeps the joke, and the footsteps still pay off with the form."
+   ]
+  },
+  {
+   "id": "2026-12-23-intern-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "F14 holds: a list stores its count, so len() is O(1) and walks through none of the items. Quiz answer 1 and recall answer 0 are correct, and the dict in the recall is covered by the note.",
+    "Counting aloud at 411 is an odd, quick opening, and the question is one people really are embarrassed to ask. The caption shows only after he answers, so nothing leaks."
+   ]
+  }
+ ]
+}

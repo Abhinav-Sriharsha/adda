@@ -1,0 +1,1746 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-rhea-1",
+   "type": "reel",
+   "topic": "sql-injection-and-access-control",
+   "lesson": "After this, he will know why setting the query structure first and binding values separately stops SQL injection.",
+   "hook": "The search box took orders from me.",
+   "caption": "Set the query structure first. Bind the value separately.",
+   "claims": [
+    {
+     "text": "Input glued into the query text can become part of the command and change what it does.",
+     "fact": "F1"
+    },
+    {
+     "text": "The main defense sets the SQL structure first and binds the values separately.",
+     "fact": "F2"
+    },
+    {
+     "text": "A bound value cannot rewrite the query.",
+     "fact": "F3"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Oops. I searched for pizza, and got everybody's orders.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1.5,
+        1
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "shock"
+      },
+      {
+       "id": "app",
+       "shape": "phone",
+       "at": [
+        1.5,
+        0.6,
+        0
+       ],
+       "size": [
+        3,
+        5,
+        0.2
+       ],
+       "color": "base",
+       "title": "Crustoria",
+       "rows": [
+        [
+         "Gary",
+         "2 large"
+        ],
+        [
+         "Mei",
+         "1 veggie"
+        ],
+        [
+         "Otto",
+         "6 garlic"
+        ]
+       ]
+      },
+      {
+       "id": "o0",
+       "shape": "slab",
+       "at": [
+        -2.9,
+        2.4,
+        0.5
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Gary"
+      },
+      {
+       "id": "o1",
+       "shape": "slab",
+       "at": [
+        -1.4,
+        3.1,
+        0.5
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "accent",
+       "label": "Mei"
+      },
+      {
+       "id": "o2",
+       "shape": "slab",
+       "at": [
+        3.0,
+        -2.7,
+        1.2
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Otto"
+      },
+      {
+       "id": "o3",
+       "shape": "slab",
+       "at": [
+        0.8,
+        -2.7,
+        1.2
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "accent",
+       "label": "Priti"
+      }
+     ]
+    },
+    {
+     "say": "This made-up app swore there's nothing worth stealing.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        2.1,
+        -1.2,
+        1
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "app",
+       "shape": "phone",
+       "at": [
+        -1.9,
+        0.7,
+        -1
+       ],
+       "size": [
+        2.2,
+        3.8,
+        0.2
+       ],
+       "color": "base",
+       "title": "Crustoria",
+       "rows": [
+        [
+         "Gary",
+         "2 large"
+        ],
+        [
+         "Mei",
+         "1 veggie"
+        ],
+        [
+         "Otto",
+         "6 garlic"
+        ]
+       ]
+      },
+      {
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        -1.2,
+        2.7,
+        0.8
+       ],
+       "size": [
+        3.6,
+        0.9,
+        0.3
+       ],
+       "color": "accent",
+       "label": "nothing here",
+       "fx": "shake"
+      },
+      {
+       "id": "o0",
+       "shape": "slab",
+       "at": [
+        -3,
+        -2.2,
+        0.4
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Gary"
+      },
+      {
+       "id": "o1",
+       "shape": "slab",
+       "at": [
+        -1.8,
+        -2.6,
+        0.8
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "accent",
+       "label": "Mei"
+      },
+      {
+       "id": "o2",
+       "shape": "slab",
+       "at": [
+        -0.5,
+        -2.2,
+        0.4
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Otto"
+      }
+     ]
+    },
+    {
+     "say": "But they glue my search into the query.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.0,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "flat"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "base",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        1.7,
+        1.3,
+        0.4
+       ],
+       "size": [
+        2.1,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "my input"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -1.5,
+        0
+       ],
+       "size": [
+        1.9,
+        1.3,
+        1.9
+       ],
+       "color": "base",
+       "label": "orders"
+      }
+     ],
+     "links": [
+      {
+       "from": "slot",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "So it climbs out.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.4,
+        -1.8,
+        1
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "base",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        0.7,
+        2.9,
+        1
+       ],
+       "size": [
+        2.8,
+        1.1,
+        0.8
+       ],
+       "color": "accent",
+       "label": "my input",
+       "fx": "shake"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -1.5,
+        0
+       ],
+       "size": [
+        1.9,
+        1.3,
+        1.9
+       ],
+       "color": "base",
+       "label": "orders",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "say": "You asked for a pizza name. You got new instructions.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.0,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "happy"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "base",
+       "label": ""
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        0,
+        1.3,
+        0.8
+       ],
+       "size": [
+        6.2,
+        1.5,
+        0.9
+       ],
+       "color": "accent",
+       "label": "new command"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -1.5,
+        0
+       ],
+       "size": [
+        1.9,
+        1.3,
+        1.9
+       ],
+       "color": "bad",
+       "label": "orders",
+       "fx": "shake"
+      },
+      {
+       "id": "o0",
+       "shape": "slab",
+       "at": [
+        3.2,
+        -2.7,
+        1
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Gary"
+      },
+      {
+       "id": "o1",
+       "shape": "slab",
+       "at": [
+        0.2,
+        -2.7,
+        1
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "accent",
+       "label": "Mei"
+      },
+      {
+       "id": "o2",
+       "shape": "slab",
+       "at": [
+        0.3,
+        -0.4,
+        1.2
+       ],
+       "size": [
+        1.25,
+        0.6,
+        0.15
+       ],
+       "color": "base",
+       "label": "Otto"
+      }
+     ],
+     "links": [
+      {
+       "from": "in",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "Owner's plan? Ban the quote mark. Aww.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.4,
+        1
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "flat"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "base",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        1.7,
+        1.3,
+        0.4
+       ],
+       "size": [
+        2.1,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "my input"
+      },
+      {
+       "id": "ban",
+       "shape": "slab",
+       "at": [
+        1.7,
+        -1.2,
+        1
+       ],
+       "size": [
+        2.9,
+        1.7,
+        0.2
+       ],
+       "color": "bad",
+       "label": "no quotes!",
+       "fx": "float"
+      }
+     ],
+     "pause": 0.3
+    },
+    {
+     "say": "Move. The query's structure gets set first.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.0,
+        -1.5,
+        1
+       ],
+       "size": [
+        3.0,
+        3.0,
+        3.0
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "good",
+       "label": "find pizza",
+       "fx": "pulse"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "w1",
+       "shape": "slab",
+       "at": [
+        1.7,
+        2.05,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "w2",
+       "shape": "slab",
+       "at": [
+        1.7,
+        0.55,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "ban",
+       "shape": "slab",
+       "at": [
+        2.4,
+        -2.4,
+        1
+       ],
+       "size": [
+        2.4,
+        1.3,
+        0.2
+       ],
+       "color": "dim",
+       "fx": "collapse"
+      }
+     ]
+    },
+    {
+     "say": "My input comes separately, as a value. It can't rewrite that.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.3,
+        -1.9,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "happy"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "good",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "w1",
+       "shape": "slab",
+       "at": [
+        1.7,
+        2.05,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "w2",
+       "shape": "slab",
+       "at": [
+        1.7,
+        0.55,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        1.7,
+        -1.6,
+        0.4
+       ],
+       "size": [
+        2.1,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "my input",
+       "fx": "pulse"
+      }
+     ],
+     "links": [
+      {
+       "from": "in",
+       "to": "slot",
+       "flow": true,
+       "state": "ok"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "Same input, same box. Now it's a pizza with a strange name.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "shock"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "good",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "w1",
+       "shape": "slab",
+       "at": [
+        1.7,
+        2.05,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "w2",
+       "shape": "slab",
+       "at": [
+        1.7,
+        0.55,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        1.7,
+        1.3,
+        0.1
+       ],
+       "size": [
+        2.5,
+        1,
+        0.6
+       ],
+       "color": "accent",
+       "label": "strange pizza"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -1.5,
+        0
+       ],
+       "size": [
+        1.9,
+        1.3,
+        1.9
+       ],
+       "color": "good",
+       "label": "orders"
+      }
+     ],
+     "links": [
+      {
+       "from": "slot",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "No results. Locked out! I love it!",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.8,
+        -1.2,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "happy"
+      },
+      {
+       "id": "app",
+       "shape": "phone",
+       "at": [
+        1.8,
+        0.2,
+        0
+       ],
+       "size": [
+        2.6,
+        4.4,
+        0.2
+       ],
+       "color": "base",
+       "title": "Crustoria",
+       "rows": [
+        [
+         "No results",
+         ""
+        ]
+       ]
+      },
+      {
+       "id": "lock",
+       "shape": "slab",
+       "at": [
+        1.8,
+        -0.4,
+        0.8
+       ],
+       "size": [
+        2.9,
+        0.9,
+        0.4
+       ],
+       "color": "good",
+       "label": "locked",
+       "fx": "pulse"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Set the structure, then bind the value.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1.5,
+        1
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "q",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        1.3,
+        0
+       ],
+       "size": [
+        2.9,
+        1.1,
+        0.5
+       ],
+       "color": "good",
+       "label": "find pizza"
+      },
+      {
+       "id": "slot",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.3,
+        -0.3
+       ],
+       "size": [
+        2.7,
+        1.1,
+        0.2
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "w1",
+       "shape": "slab",
+       "at": [
+        1.7,
+        2.05,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "w2",
+       "shape": "slab",
+       "at": [
+        1.7,
+        0.55,
+        0.3
+       ],
+       "size": [
+        3.0,
+        0.25,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "in",
+       "shape": "box",
+       "at": [
+        1.7,
+        1.3,
+        0.1
+       ],
+       "size": [
+        2.5,
+        1,
+        0.6
+       ],
+       "color": "accent",
+       "label": "just a value"
+      },
+      {
+       "id": "app",
+       "shape": "phone",
+       "at": [
+        1.7,
+        -1.6,
+        0
+       ],
+       "size": [
+        1.7,
+        2.7,
+        0.2
+       ],
+       "color": "base",
+       "title": "Crustoria",
+       "rows": [
+        [
+         "No results",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "Why can't a bound value rewrite a SQL query?",
+    "options": [
+     "The database deletes risky characters from it",
+     "The query structure is already set without it",
+     "It only runs for logged-in users"
+    ],
+    "answer": 1,
+    "why": "The structure is defined first and the value is bound separately, so it cannot become SQL syntax."
+   }
+  },
+  {
+   "id": "2026-12-23-rhea-2",
+   "type": "quiz",
+   "topic": "sql-injection-and-access-control",
+   "lesson": "After this, he will know that a login is not a permission check, and to look records up by ID and owner.",
+   "hook": "One digit later, I've got your coat.",
+   "caption": "Find it by number and owner. Take the owner from the session.",
+   "claims": [
+    {
+     "text": "Changing an ID and reaching someone else's object means the object-level authorization check is missing.",
+     "fact": "F7"
+    },
+    {
+     "text": "Look the record up by both its ID and its owner, with the owner taken from the session.",
+     "fact": "F13"
+    },
+    {
+     "text": "Being logged in does not mean every action is allowed.",
+     "fact": "F6"
+    },
+    {
+     "text": "Hard-to-guess IDs are not access control.",
+     "fact": "F11"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Don't look! That is not my receipt.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.1,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "shock"
+      },
+      {
+       "id": "rec",
+       "shape": "phone",
+       "at": [
+        1.6,
+        0.2,
+        0
+       ],
+       "size": [
+        2.5,
+        4.2,
+        0.2
+       ],
+       "color": "base",
+       "title": "Coat Unquote",
+       "rows": [
+        [
+         "Receipt",
+         "42"
+        ],
+        [
+         "Name",
+         "******"
+        ],
+        [
+         "Item",
+         "1 coat"
+        ]
+       ]
+      },
+      {
+       "id": "hand",
+       "shape": "slab",
+       "at": [
+        1.6,
+        0.55,
+        0.6
+       ],
+       "size": [
+        2.7,
+        0.75,
+        0.3
+       ],
+       "color": "accent",
+       "label": "hidden",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "say": "I'm logged in at Coat Unquote, a made-up dry cleaner. Mine's forty-one.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1.4,
+        1
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "rec",
+       "shape": "phone",
+       "at": [
+        1.6,
+        -0.3,
+        0
+       ],
+       "size": [
+        2.5,
+        4.2,
+        0.2
+       ],
+       "color": "base",
+       "title": "Coat Unquote",
+       "rows": [
+        [
+         "Receipt",
+         "41"
+        ],
+        [
+         "Name",
+         "Rhea"
+        ],
+        [
+         "Item",
+         "1 coat"
+        ]
+       ]
+      },
+      {
+       "id": "ok",
+       "shape": "slab",
+       "at": [
+        -1.8,
+        1.3,
+        0
+       ],
+       "size": [
+        2.6,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "logged in"
+      },
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        1.6,
+        2.7,
+        0.5
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.1
+       ],
+       "color": "accent",
+       "value": 41
+      }
+     ]
+    },
+    {
+     "say": "So I asked for forty-two. The app said, sure!",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "happy"
+      },
+      {
+       "id": "rec",
+       "shape": "phone",
+       "at": [
+        1.6,
+        -0.3,
+        0
+       ],
+       "size": [
+        2.5,
+        4.2,
+        0.2
+       ],
+       "color": "base",
+       "title": "Coat Unquote",
+       "rows": [
+        [
+         "Receipt",
+         "42"
+        ],
+        [
+         "Name",
+         "******"
+        ],
+        [
+         "Item",
+         "1 coat"
+        ]
+       ]
+      },
+      {
+       "id": "hand",
+       "shape": "slab",
+       "at": [
+        1.6,
+        0.05,
+        0.6
+       ],
+       "size": [
+        2.7,
+        0.7,
+        0.3
+       ],
+       "color": "accent",
+       "label": "hidden"
+      },
+      {
+       "id": "ok",
+       "shape": "slab",
+       "at": [
+        -1.8,
+        1.3,
+        0
+       ],
+       "size": [
+        2.6,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "logged in"
+      },
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        1.6,
+        2.7,
+        0.5
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.1
+       ],
+       "color": "accent",
+       "value": 42,
+       "fx": "pulse"
+      }
+     ]
+    },
+    {
+     "say": "Login worked. Page worked. I'm holding a stranger's coat.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -1.2,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "flat"
+      },
+      {
+       "id": "coat",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -0.8,
+        1.4
+       ],
+       "size": [
+        1.5,
+        2.0,
+        0.4
+       ],
+       "color": "accent",
+       "label": "not mine",
+       "fx": "shake"
+      },
+      {
+       "id": "ok",
+       "shape": "slab",
+       "at": [
+        -1.8,
+        2,
+        0
+       ],
+       "size": [
+        2.6,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "login works"
+      },
+      {
+       "id": "pg",
+       "shape": "slab",
+       "at": [
+        1.6,
+        2,
+        0
+       ],
+       "size": [
+        2.6,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "page works"
+      }
+     ]
+    },
+    {
+     "say": "I'm hanging it back up. But what's missing?",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.8,
+        -1.6,
+        1
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "rhea",
+       "mood": "smug"
+      },
+      {
+       "id": "rail",
+       "shape": "slab",
+       "at": [
+        0,
+        2.9,
+        -0.5
+       ],
+       "size": [
+        7,
+        0.18,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "coat",
+       "shape": "slab",
+       "at": [
+        1.7,
+        1.7,
+        0
+       ],
+       "size": [
+        1.5,
+        2.0,
+        0.4
+       ],
+       "color": "accent",
+       "label": "not mine"
+      },
+      {
+       "id": "ok",
+       "shape": "slab",
+       "at": [
+        -1.9,
+        1.4,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "login works"
+      },
+      {
+       "id": "gap",
+       "shape": "slab",
+       "at": [
+        1.7,
+        -1.4,
+        0.5
+       ],
+       "size": [
+        2.6,
+        1.1,
+        0.3
+       ],
+       "color": "accent",
+       "label": "???",
+       "fx": "pulse"
+      }
+     ],
+     "pause": 0.3
+    }
+   ],
+   "quiz": {
+    "q": "What is the app missing?",
+    "options": [
+     "A stronger password",
+     "Receipt numbers nobody can guess",
+     "A check that this receipt is hers",
+     "A faster server"
+    ],
+    "answer": 2,
+    "why": "It checked she was somebody, never that 42 was hers. Fix: look up the receipt by number and owner, with the owner taken from the session. Now 42 is not found. Unguessable numbers only make it harder to find."
+   },
+   "recall": {
+    "q": "A logged-in user edits an ID and opens someone else's invoice. What fixes it?",
+    "options": [
+     "Find the invoice by ID and session user",
+     "Make them log in again",
+     "Hide the ID on the page"
+    ],
+    "answer": 0,
+    "why": "Scoping the lookup to the current user means an invoice they do not own is never returned."
+   }
+  },
+  {
+   "id": "2026-12-23-rhea-3",
+   "type": "thread",
+   "topic": "sql-injection-and-access-control",
+   "lesson": "After this, he will know that hiding a button protects nothing, and the server must check permission on every request.",
+   "hook": "The button is gone. So is the menu.",
+   "caption": "Hide the button to be polite. Check on the server to be safe.",
+   "with": [
+    "intern"
+   ],
+   "claims": [
+    {
+     "text": "Hiding a button is not security, because client-side checks are easy to bypass and the server must decide.",
+     "fact": "F12"
+    },
+    {
+     "text": "The server checks permission on every request.",
+     "fact": "F14"
+    }
+   ],
+   "thread": [
+    {
+     "by": "intern",
+     "text": "I hid the delete button. My made-up cafe app is secure!",
+     "mood": "smug"
+    },
+    {
+     "by": "rhea",
+     "text": "Congratulations! So why am I holding the only menu?",
+     "mood": "smug"
+    },
+    {
+     "by": "intern",
+     "text": "What? But there's no button!",
+     "mood": "shock"
+    },
+    {
+     "by": "rhea",
+     "text": "Didn't need one. I sent the request myself.",
+     "mood": "happy"
+    },
+    {
+     "by": "intern",
+     "text": "Okay, okay. I'll hide it harder.",
+     "mood": "angry"
+    },
+    {
+     "by": "rhea",
+     "text": "And who said yes? Your server. It never asked if I'm allowed.",
+     "mood": "flat"
+    },
+    {
+     "by": "intern",
+     "text": "So the server checks, every request. Okay, try it now?",
+     "mood": "happy"
+    },
+    {
+     "by": "rhea",
+     "text": "Same request... refused! Hiding it was manners. The server decides. Menu's back. Stop looking behind you.",
+     "mood": "happy"
+    }
+   ],
+   "recall": {
+    "q": "Only admins can see the Refund button. What must also be true?",
+    "options": [
+     "The page checks the role before sending",
+     "The button is removed, not just hidden",
+     "The server checks the role on every request"
+    ],
+    "answer": 2,
+    "why": "Anything on the client can be bypassed, so the server must check permission each time."
+   }
+  }
+ ]
+}

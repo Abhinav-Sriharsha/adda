@@ -1,0 +1,35 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-larry-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 3,
+   "reasons": [
+    "Rechecked after repair. Facts hold: GET only, no headers, no status codes, error as a page (F8); 4xx client and 5xx server (F6). Recall answer is right.",
+    "The ghost scene is gone and the cut flows: 'The envelope told you nothing' leads straight into 'Today's reply wears a number on the front', with the same envelope in the same place.",
+    "The door knob now sits below the 'HTTP 0.9' label, which reads clearly in the filmed preview."
+   ]
+  },
+  {
+   "id": "2026-12-23-larry-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Facts hold: no link between requests, and cookies allow a session on top while HTTP stays stateless (F2). The dead link between request 1 and request 2 and the HTTP, cookie, session stack both teach the right thing.",
+    "The first line is a real mystery, the token pays it off, and 'it's in my other coat' loops cleanly back to the innkeeper asking again. Clearly Larry."
+   ]
+  },
+  {
+   "id": "2026-12-23-larry-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Facts hold: no-cache may store but must check before each reuse, no-store forbids storing (F9). The Intern's wrong belief is corrected in the same post. The recall 'why' also uses F12 (no header does not switch caching off), which is supported by the note though not listed in claims.",
+    "Opens mid-fight, the lines answer each other, and the Intern finds no-store alone. Both voices are recognisable with names hidden."
+   ]
+  }
+ ]
+}

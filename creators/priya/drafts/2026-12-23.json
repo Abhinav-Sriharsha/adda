@@ -2,587 +2,123 @@
  "posts": [
   {
    "id": "2026-12-23-priya-1",
-   "type": "swipe",
+   "type": "reel",
    "topic": "retries-and-cascading-failures",
-   "lesson": "After this, he will know that a cascading failure feeds itself: one part failing makes the next failure more likely.",
-   "hook": "Time of death: 9:41 p.m. Wobblepass, a made-up ticket shop.",
-   "caption": "A cascading failure feeds itself. Each part that fails makes the next failure more likely.",
+   "lesson": "After this, he will know that a cascading failure feeds itself: one part failing makes the others more likely to fail.",
+   "hook": "Three servers died tonight. I count one death.",
+   "caption": "Cascading failure: one part fails, and the rest become more likely to follow. (Wobblepass is made up.)",
    "claims": [
     {
-     "text": "A cascading failure feeds itself: one part fails, which makes it more likely that other parts fail too.",
+     "text": "A cascading failure feeds itself: one part failing makes it more likely that other parts fail too.",
      "fact": "F1"
-    },
-    {
-     "text": "When one cluster is lost, its traffic moves over to the survivor. The made-up servers here act out the same idea.",
-     "fact": "F2"
     }
    ],
    "scenes": [
     {
-     "text": "Time of death: 9:41 p.m. Wobblepass, a made-up ticket shop.",
-     "say": "Wobblepass. A ticket shop I made up, so nobody real is hurt. It went dark at nine forty-one tonight. I was already outside.",
-     "dur": 7,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Nine forty one p.m. There goes the last one.",
+     "dur": 3,
      "objects": [
       {
        "id": "s1",
        "shape": "slab",
        "at": [
-        -2.7,
-        1.8,
+        -2.15,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
-       ],
-       "color": "dim",
-       "label": "Server 1"
-      },
-      {
-       "id": "s2",
-       "shape": "slab",
-       "at": [
-        0,
-        1.8,
-        0
-       ],
-       "size": [
-        2.1,
-        1,
-        0.5
-       ],
-       "color": "dim",
-       "label": "Server 2"
-      },
-      {
-       "id": "s3",
-       "shape": "slab",
-       "at": [
-        2.7,
-        1.8,
-        0
-       ],
-       "size": [
-        2.1,
-        1,
-        0.5
-       ],
-       "color": "dim",
-       "label": "Server 3"
-      },
-      {
-       "id": "c1",
-       "shape": "ball",
-       "at": [
-        -3.25,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c2",
-       "shape": "ball",
-       "at": [
-        -1.95,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c3",
-       "shape": "ball",
-       "at": [
-        -0.65,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c4",
-       "shape": "ball",
-       "at": [
-        0.65,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c5",
-       "shape": "ball",
-       "at": [
         1.95,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c6",
-       "shape": "ball",
-       "at": [
-        3.25,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.5,
-        -2.05,
-        0.3
-       ],
-       "size": [
-        2.4,
-        2.4,
-        2.4
-       ],
-       "color": "base",
-       "who": "priya",
-       "mood": "flat"
-      },
-      {
-       "id": "alive",
-       "shape": "number",
-       "at": [
-        1.4,
-        -2.1,
-        0
-       ],
-       "size": [
-        3.8,
-        0.9,
-        0.1
+        0.6,
+        0.6
        ],
        "color": "bad",
-       "value": 0,
-       "suffix": " alive"
-      }
-     ],
-     "links": []
-    },
-    {
-     "text": "Rewind. Six customers, three servers.",
-     "say": "Rewind. Six customers, three servers, two customers each. Everyone is being served. I have never trusted a calm evening.",
-     "dur": 7,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
-     "objects": [
+       "label": "server 1"
+      },
       {
-       "id": "s1",
-       "shape": "slab",
+       "id": "l1",
+       "shape": "ball",
        "at": [
-        -2.7,
-        1.8,
-        0
+        -2.15,
+        0.65,
+        0.1
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        0.28,
+        0.28,
+        0.28
        ],
-       "color": "good",
-       "label": "Server 1"
+       "color": "dim"
       },
       {
        "id": "s2",
        "shape": "slab",
        "at": [
         0,
-        1.8,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
-       ],
-       "color": "good",
-       "label": "Server 2"
-      },
-      {
-       "id": "s3",
-       "shape": "slab",
-       "at": [
-        2.7,
-        1.8,
-        0
-       ],
-       "size": [
-        2.1,
-        1,
-        0.5
-       ],
-       "color": "good",
-       "label": "Server 3"
-      },
-      {
-       "id": "c1",
-       "shape": "ball",
-       "at": [
-        -3.12,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c2",
-       "shape": "ball",
-       "at": [
-        -2.28,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c3",
-       "shape": "ball",
-       "at": [
-        -0.42,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c4",
-       "shape": "ball",
-       "at": [
-        0.42,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c5",
-       "shape": "ball",
-       "at": [
-        2.28,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c6",
-       "shape": "ball",
-       "at": [
-        3.12,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.5,
-        -2.05,
-        0.3
-       ],
-       "size": [
-        2.4,
-        2.4,
-        2.4
-       ],
-       "color": "base",
-       "who": "priya",
-       "mood": "flat"
-      },
-      {
-       "id": "alive",
-       "shape": "number",
-       "at": [
-        1.4,
-        -2.1,
-        0
-       ],
-       "size": [
-        3.8,
-        0.9,
-        0.1
-       ],
-       "color": "good",
-       "value": 3,
-       "suffix": " alive"
-      }
-     ],
-     "links": [
-      {
-       "from": "c1",
-       "to": "s1",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c2",
-       "to": "s1",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c3",
-       "to": "s2",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c4",
-       "to": "s2",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c5",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c6",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      }
-     ]
-    },
-    {
-     "text": "Server 1 dies. Its customers move over.",
-     "say": "Server one goes down. I will not say why yet. Its two customers walk over to the other two servers. Three each now.",
-     "dur": 7,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
-     "objects": [
-      {
-       "id": "s1",
-       "shape": "slab",
-       "at": [
-        -2.7,
-        1.8,
-        0
-       ],
-       "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
        "color": "bad",
-       "label": "Server 1"
+       "label": "server 2"
       },
       {
-       "id": "s2",
-       "shape": "slab",
+       "id": "l2",
+       "shape": "ball",
        "at": [
         0,
-        1.8,
-        0
+        0.65,
+        0.1
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        0.28,
+        0.28,
+        0.28
        ],
-       "color": "good",
-       "label": "Server 2"
+       "color": "dim"
       },
       {
        "id": "s3",
        "shape": "slab",
        "at": [
-        2.7,
-        1.8,
+        2.15,
+        1.3,
         0
        ],
        "size": [
-        2.1,
-        1,
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3",
+       "fx": "shake"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
         0.5
        ],
-       "color": "good",
-       "label": "Server 3"
-      },
-      {
-       "id": "c1",
-       "shape": "ball",
-       "at": [
-        0.62,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c2",
-       "shape": "ball",
-       "at": [
-        3.32,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c3",
-       "shape": "ball",
-       "at": [
-        -0.62,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c4",
-       "shape": "ball",
-       "at": [
-        0,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c5",
-       "shape": "ball",
-       "at": [
-        2.08,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c6",
-       "shape": "ball",
-       "at": [
-        2.7,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
+       "color": "bad"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.5,
-        -2.05,
-        0.3
+        -1.4,
+        -1.9,
+        1
        ],
        "size": [
         2.4,
@@ -594,218 +130,127 @@
        "mood": "shock"
       },
       {
-       "id": "alive",
-       "shape": "number",
+       "id": "clock",
+       "shape": "slab",
        "at": [
-        1.4,
-        -2.1,
+        1.7,
+        -1.6,
         0
        ],
        "size": [
-        3.8,
-        0.9,
-        0.1
+        2.4,
+        0.8,
+        0.2
        ],
-       "color": "base",
-       "value": 2,
-       "suffix": " alive"
-      }
-     ],
-     "links": [
-      {
-       "from": "c3",
-       "to": "s2",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c4",
-       "to": "s2",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c1",
-       "to": "s2",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c5",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c6",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c2",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
+       "color": "accent",
+       "label": "9:41 PM"
       }
      ]
     },
     {
-     "text": "That made the next failure more likely. Server 2 dies.",
-     "say": "More work on the survivors, so the next failure is more likely. And here it is. Server two. All six customers now lean on one.",
-     "dur": 8,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Wobblepass sold tickets. Past tense.",
+     "dur": 3,
      "objects": [
       {
        "id": "s1",
        "shape": "slab",
        "at": [
-        -2.7,
-        1.8,
+        -2.15,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
-       "color": "dim",
-       "label": "Server 1"
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
       },
       {
        "id": "s2",
        "shape": "slab",
        "at": [
         0,
-        1.8,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
        "color": "bad",
-       "label": "Server 2"
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
       },
       {
        "id": "s3",
        "shape": "slab",
        "at": [
-        2.7,
-        1.8,
+        2.15,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
-       "color": "good",
-       "label": "Server 3"
+       "color": "bad",
+       "label": "server 3"
       },
       {
-       "id": "c1",
+       "id": "l3",
        "shape": "ball",
        "at": [
-        3.32,
-        -0.6,
-        0
+        2.15,
+        0.65,
+        0.1
        ],
        "size": [
-        0.44,
-        0.44,
-        0.44
+        0.28,
+        0.28,
+        0.28
        ],
-       "color": "base"
-      },
-      {
-       "id": "c2",
-       "shape": "ball",
-       "at": [
-        3.32,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c3",
-       "shape": "ball",
-       "at": [
-        2.08,
-        -0.6,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c4",
-       "shape": "ball",
-       "at": [
-        2.7,
-        -0.6,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c5",
-       "shape": "ball",
-       "at": [
-        2.08,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c6",
-       "shape": "ball",
-       "at": [
-        2.7,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
+       "color": "dim"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.5,
-        -2.05,
-        0.3
+        -0.6,
+        -1.9,
+        1
        ],
        "size": [
         2.4,
@@ -814,221 +259,326 @@
        ],
        "color": "base",
        "who": "priya",
-       "mood": "sad"
+       "mood": "flat"
       },
       {
-       "id": "alive",
-       "shape": "number",
+       "id": "clock",
+       "shape": "slab",
        "at": [
-        1.4,
-        -2.1,
+        1.9,
+        -1.6,
         0
        ],
        "size": [
-        3.8,
-        0.9,
-        0.1
+        2.4,
+        0.8,
+        0.2
        ],
-       "color": "base",
-       "value": 1,
-       "suffix": " alive"
-      }
-     ],
-     "links": [
-      {
-       "from": "c5",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
+       "color": "accent",
+       "label": "9:41 PM"
       },
       {
-       "from": "c6",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c2",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c3",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c4",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "c1",
-       "to": "s3",
-       "flow": true,
-       "state": "ok"
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        0,
+        2.3,
+        -0.4
+       ],
+       "size": [
+        4.6,
+        0.9,
+        0.2
+       ],
+       "color": "accent",
+       "label": "Wobblepass"
       }
      ]
     },
     {
-     "text": "Server 3 goes too. The failure feeds itself.",
-     "say": "Server three is holding three times its usual crowd. It goes too. This is a cascading failure. Every death helps the next one along.",
-     "dur": 8,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Three accidents, they tell me.",
+     "dur": 2.4,
      "objects": [
       {
        "id": "s1",
        "shape": "slab",
        "at": [
-        -2.7,
-        1.8,
+        -2.15,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
-       "color": "dim",
-       "label": "Server 1"
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
       },
       {
        "id": "s2",
        "shape": "slab",
        "at": [
         0,
-        1.8,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
-       "color": "dim",
-       "label": "Server 2"
+       "color": "bad",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
       },
       {
        "id": "s3",
        "shape": "slab",
        "at": [
-        2.7,
-        1.8,
+        2.15,
+        0.2,
         0
        ],
        "size": [
-        2.1,
-        1,
-        0.5
+        1.95,
+        0.6,
+        0.6
        ],
        "color": "bad",
-       "label": "Server 3"
+       "label": "server 3"
       },
       {
-       "id": "c1",
+       "id": "l3",
        "shape": "ball",
        "at": [
-        3.32,
-        -0.6,
-        0
+        2.15,
+        0.65,
+        0.1
        ],
        "size": [
-        0.44,
-        0.44,
-        0.44
+        0.28,
+        0.28,
+        0.28
        ],
-       "color": "base"
-      },
-      {
-       "id": "c2",
-       "shape": "ball",
-       "at": [
-        3.32,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c3",
-       "shape": "ball",
-       "at": [
-        2.08,
-        -0.6,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c4",
-       "shape": "ball",
-       "at": [
-        2.7,
-        -0.6,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c5",
-       "shape": "ball",
-       "at": [
-        2.08,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
-      },
-      {
-       "id": "c6",
-       "shape": "ball",
-       "at": [
-        2.7,
-        0.1,
-        0
-       ],
-       "size": [
-        0.44,
-        0.44,
-        0.44
-       ],
-       "color": "base"
+       "color": "dim"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.5,
-        -2.05,
-        0.3
+        -1.6,
+        -1.9,
+        1
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "smug"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        1.9,
+        -1.6,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "9:41 PM"
+      },
+      {
+       "id": "c1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        2.1,
+        0
+       ],
+       "size": [
+        1.95,
+        0.9,
+        0.1
+       ],
+       "color": "accent",
+       "label": "accident?"
+      },
+      {
+       "id": "c2",
+       "shape": "slab",
+       "at": [
+        0,
+        2.1,
+        0
+       ],
+       "size": [
+        1.95,
+        0.9,
+        0.1
+       ],
+       "color": "accent",
+       "label": "accident?"
+      },
+      {
+       "id": "c3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        2.1,
+        0
+       ],
+       "size": [
+        1.95,
+        0.9,
+        0.1
+       ],
+       "color": "accent",
+       "label": "accident?"
+      }
+     ]
+    },
+    {
+     "say": "So I run the night backwards. One gets up.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.9,
+        1
        ],
        "size": [
         2.4,
@@ -1037,305 +587,1178 @@
        ],
        "color": "base",
        "who": "priya",
-       "mood": "sad"
+       "mood": "flat"
       },
       {
-       "id": "alive",
-       "shape": "number",
+       "id": "clock",
+       "shape": "slab",
        "at": [
-        1.4,
-        -2.1,
+        1.6,
+        -1.6,
         0
        ],
        "size": [
-        3.8,
-        0.9,
-        0.1
+        2.4,
+        0.8,
+        0.2
        ],
-       "color": "bad",
-       "value": 0,
-       "suffix": " alive"
-      }
-     ],
-     "links": [
-      {
-       "from": "c5",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
-      },
-      {
-       "from": "c6",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
-      },
-      {
-       "from": "c2",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
-      },
-      {
-       "from": "c3",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
-      },
-      {
-       "from": "c4",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
-      },
-      {
-       "from": "c1",
-       "to": "s3",
-       "flow": false,
-       "state": "dead"
+       "color": "accent",
+       "label": "REWIND"
       }
      ]
     },
     {
-     "text": "Three suspects. I accuse nobody yet.",
-     "say": "So what happened to Wobblepass? Three names on my list. An index build. A cache that restarted. The retries. I accuse nobody. Nobody leaves town.",
-     "dur": 9,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Two. Three. Healthy. I hate that.",
+     "dur": 3,
      "objects": [
       {
        "id": "s1",
        "shape": "slab",
        "at": [
-        -2.7,
-        1.8,
+        -2.15,
+        1.3,
         0
        ],
        "size": [
-        2.1,
-        1,
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
         0.5
        ],
-       "color": "dim",
-       "label": "Server 1"
+       "color": "good"
       },
       {
        "id": "s2",
        "shape": "slab",
        "at": [
         0,
-        1.8,
+        1.3,
         0
        ],
        "size": [
-        2.1,
-        1,
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
         0.5
        ],
-       "color": "dim",
-       "label": "Server 2"
+       "color": "good"
       },
       {
        "id": "s3",
        "shape": "slab",
        "at": [
-        2.7,
-        1.8,
+        2.15,
+        1.3,
         0
        ],
        "size": [
-        2.1,
-        1,
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
         0.5
        ],
-       "color": "dim",
-       "label": "Server 3"
-      },
-      {
-       "id": "sus-index",
-       "shape": "box",
-       "at": [
-        -2.7,
-        0.1,
-        0
-       ],
-       "size": [
-        2.5,
-        0.9,
-        0.4
-       ],
-       "color": "accent",
-       "label": "Index build"
-      },
-      {
-       "id": "sus-cache",
-       "shape": "box",
-       "at": [
-        0,
-        0.1,
-        0
-       ],
-       "size": [
-        2.5,
-        0.9,
-        0.4
-       ],
-       "color": "accent",
-       "label": "Cache restart"
-      },
-      {
-       "id": "sus-retries",
-       "shape": "box",
-       "at": [
-        2.7,
-        0.1,
-        0
-       ],
-       "size": [
-        2.5,
-        0.9,
-        0.4
-       ],
-       "color": "accent",
-       "label": "Retries"
+       "color": "good"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.5,
-        -2.05,
-        0.3
+        -1.5,
+        -1.9,
+        1
        ],
        "size": [
-        2.4,
-        2.4,
-        2.4
+        2.6,
+        2.6,
+        2.6
        ],
        "color": "base",
        "who": "priya",
        "mood": "angry"
       },
       {
-       "id": "alive",
-       "shape": "number",
+       "id": "clock",
+       "shape": "slab",
        "at": [
-        1.4,
-        -2.1,
+        1.6,
+        -1.6,
         0
        ],
        "size": [
-        3.8,
-        0.9,
-        0.1
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "REWIND"
+      }
+     ]
+    },
+    {
+     "say": "Now forward. One falls.",
+     "dur": 2.2,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
        ],
        "color": "bad",
-       "value": 0,
-       "suffix": " alive"
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "fail",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.4,
+        -1.2
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "bad",
+       "fx": "pulse"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.2,
+        -2,
+        1
+       ],
+       "size": [
+        2.0,
+        2.0,
+        2.0
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "shock"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        -1.6,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "time unknown"
       }
      ],
-     "links": []
+     "pause": 0.5
+    },
+    {
+     "say": "Now the next one's more likely to go.",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 2",
+       "fx": "shake"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "fail",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        1.0,
+        -1.5
+       ],
+       "size": [
+        2.0,
+        2.0,
+        2.0
+       ],
+       "color": "bad",
+       "fx": "pulse"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.8,
+        -2,
+        1
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        -1.6,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "time unknown"
+      }
+     ]
+    },
+    {
+     "say": "It goes. So now the third.",
+     "dur": 2.4,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        1.3,
+        0
+       ],
+       "size": [
+        1.5,
+        2.6,
+        0.6
+       ],
+       "color": "base",
+       "label": "server 3",
+       "fx": "shake"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        2.95,
+        0.1
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "fail",
+       "shape": "ball",
+       "at": [
+        1.2,
+        1.0,
+        -1.95
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "bad",
+       "fx": "pulse"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        2.1,
+        -2.1,
+        1
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "shock"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        -1.5,
+        -1.6,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "time unknown"
+      }
+     ]
+    },
+    {
+     "say": "That's one failure, feeding itself.",
+     "dur": 3.2,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "fail",
+       "shape": "ball",
+       "at": [
+        0,
+        1.3,
+        -2.8
+       ],
+       "size": [
+        4.6,
+        4.6,
+        4.6
+       ],
+       "color": "bad",
+       "fx": "pulse"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        1
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "angry"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "Suspects: index build, restarted cache, retries. I accuse nobody.",
+     "dur": 4,
+     "objects": [
+      {
+       "id": "c1",
+       "shape": "slab",
+       "at": [
+        -2.1,
+        1.7,
+        0
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "accent",
+       "label": "index build"
+      },
+      {
+       "id": "c2",
+       "shape": "slab",
+       "at": [
+        0,
+        2.9,
+        0
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "accent",
+       "label": "cache restart"
+      },
+      {
+       "id": "c3",
+       "shape": "slab",
+       "at": [
+        2.1,
+        1.7,
+        0
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "accent",
+       "label": "retries"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        0,
+        -0.9,
+        1
+       ],
+       "size": [
+        3.0,
+        3.0,
+        3.0
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "smug"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        1.9,
+        -2.4,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "9:41 PM"
+      }
+     ]
+    },
+    {
+     "say": "The first minute of trouble? Still unknown.",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "c1",
+       "shape": "slab",
+       "at": [
+        -2.1,
+        1.7,
+        -0.5
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "dim",
+       "label": "index build"
+      },
+      {
+       "id": "c2",
+       "shape": "slab",
+       "at": [
+        0,
+        2.9,
+        -0.5
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "dim",
+       "label": "cache restart"
+      },
+      {
+       "id": "c3",
+       "shape": "slab",
+       "at": [
+        2.1,
+        1.7,
+        -0.5
+       ],
+       "size": [
+        1.95,
+        1.1,
+        0.1
+       ],
+       "color": "dim",
+       "label": "retries"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -1.2,
+        1
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "sad"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        1.7,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.8,
+        1.4,
+        0.2
+       ],
+       "color": "bad",
+       "label": "??:??",
+       "fx": "pulse"
+      }
+     ]
+    },
+    {
+     "say": "It was never three deaths. It was one that spread.",
+     "dur": 3.6,
+     "objects": [
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 1"
+      },
+      {
+       "id": "l1",
+       "shape": "ball",
+       "at": [
+        -2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        0,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 2"
+      },
+      {
+       "id": "l2",
+       "shape": "ball",
+       "at": [
+        0,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.15,
+        0.2,
+        0
+       ],
+       "size": [
+        1.95,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "label": "server 3"
+      },
+      {
+       "id": "l3",
+       "shape": "ball",
+       "at": [
+        2.15,
+        0.65,
+        0.1
+       ],
+       "size": [
+        0.28,
+        0.28,
+        0.28
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "fail",
+       "shape": "ball",
+       "at": [
+        0,
+        0.9,
+        -2.2
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -1.9,
+        1
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      },
+      {
+       "id": "clock",
+       "shape": "slab",
+       "at": [
+        1.9,
+        -1.6,
+        0
+       ],
+       "size": [
+        2.4,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "9:41 PM"
+      }
+     ]
     }
    ],
    "recall": {
     "q": "What makes a failure a cascading one?",
     "options": [
-     "Many parts happen to fail on the same day",
+     "Several parts happen to break on the same night",
      "One part failing makes other parts more likely to fail",
-     "One part fails and the rest carry on untouched"
+     "Every part is certain to fail once one does"
     ],
     "answer": 1,
-    "why": "It feeds itself. One failure raises the chance of the next."
+    "why": "It feeds itself: each failure raises the odds of the next. More likely, not certain."
    }
   },
   {
    "id": "2026-12-23-priya-2",
    "type": "reel",
    "topic": "caching",
-   "lesson": "After this, he will know the cache-aside steps: check the cache, on a miss read the database, store the result, return it.",
-   "hook": "Wobblepass, my made-up ticket shop, alive. I do not like it.",
-   "caption": "Cache-aside: check the cache. On a miss, read the database, store the result, return it.",
+   "lesson": "After this, he will know the four steps of cache-aside, and that the app does them, not the cache.",
+   "hook": "Two customers. One database visit. Explain that.",
+   "caption": "Cache-aside: the app checks the cache. On a miss it reads the database, stores a copy, returns it.",
    "claims": [
     {
-     "text": "The app checks the cache first.",
-     "fact": "F1"
-    },
-    {
-     "text": "On a miss it reads the database, stores the result in the cache and returns it.",
+     "text": "In cache-aside the app checks the cache first. On a miss it reads the database, stores the result in the cache and returns it.",
      "fact": "F1"
     }
    ],
    "scenes": [
     {
-     "text": "Wobblepass, my made-up ticket shop, alive. I do not like it.",
-     "say": "Wobblepass, my made-up ticket shop, on an ordinary afternoon. Before the crime scene, you need to see normal.",
-     "dur": 6,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Shh. Subject one just walked into the app.",
+     "dur": 3,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        -0.4,
+        0.1,
         0
        ],
        "size": [
         2.2,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "App"
-      },
-      {
-       "id": "cache",
-       "shape": "slab",
-       "at": [
-        2.3,
-        1.1,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
+        1.0,
         0.5
        ],
        "color": "base",
-       "label": "Cache"
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
       },
       {
        "id": "db",
        "shape": "disk",
        "at": [
-        2.3,
-        -1.8,
-        0
+        2.0,
+        2.2,
+        -0.4
        ],
        "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
         2.2,
         1.1,
-        1.6
+        0.3
        ],
-       "color": "good",
-       "label": "Database"
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 0"
+      },
+      {
+       "id": "sub1",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 1",
+       "fx": "float"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.2,
-        -1.95,
-        0.2
+        1.7,
+        -1.9,
+        1
        ],
        "size": [
         2.5,
@@ -1347,327 +1770,276 @@
        "mood": "flat"
       },
       {
-       "id": "row",
-       "shape": "box",
+       "id": "sign",
+       "shape": "slab",
        "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
+        -0.4,
+        -0.7,
         0
        ],
        "size": [
-        0.75,
-        0.7,
-        0.3
+        2.4,
+        0.45,
+        0.1
        ],
-       "color": "accent",
-       "label": "Page"
+       "color": "dim",
+       "label": "made-up shop"
       }
      ],
      "links": [
       {
-       "from": "priya",
+       "from": "sub1",
        "to": "app",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "app",
-       "to": "cache",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "db",
-       "to": "app",
-       "flow": false,
+       "flow": true,
        "state": "ok"
       }
      ]
     },
     {
-     "text": "1. Check the cache. It is a miss.",
-     "say": "I ask for one concert page. The app checks the cache first. Not there. That is a miss.",
-     "dur": 5,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "The app checks the cache first. Empty.",
+     "dur": 2.6,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        -0.4,
+        0.1,
         0
        ],
        "size": [
         2.2,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "App"
-      },
-      {
-       "id": "cache",
-       "shape": "slab",
-       "at": [
-        2.3,
-        1.1,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
+        1.0,
         0.5
        ],
        "color": "base",
-       "label": "Cache"
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "bad",
+       "label": "empty"
       },
       {
        "id": "db",
        "shape": "disk",
        "at": [
-        2.3,
-        -1.8,
-        0
+        2.0,
+        2.2,
+        -0.4
        ],
        "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
         2.2,
         1.1,
-        1.6
+        0.3
        ],
-       "color": "good",
-       "label": "Database"
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 0"
+      },
+      {
+       "id": "sub1",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 1"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.2,
-        -1.95,
-        0.2
+        0.2,
+        -2.1,
+        1
        ],
        "size": [
-        2.5,
-        2.5,
-        2.5
+        2.2,
+        2.2,
+        2.2
        ],
        "color": "base",
        "who": "priya",
        "mood": "flat"
-      },
-      {
-       "id": "row",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
-        0
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
       }
      ],
      "links": [
-      {
-       "from": "priya",
-       "to": "app",
-       "flow": true,
-       "state": "ok"
-      },
       {
        "from": "app",
        "to": "cache",
        "flow": true,
        "state": "ok"
-      },
-      {
-       "from": "db",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
       }
      ]
     },
     {
-     "text": "2. So read the database.",
-     "say": "So the app reads the database. The page is there. No struggle.",
-     "dur": 4,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "So the app reads the database.",
+     "dur": 2.4,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        -0.4,
+        0.1,
         0
        ],
        "size": [
         2.2,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "App"
-      },
-      {
-       "id": "cache",
-       "shape": "slab",
-       "at": [
-        2.3,
-        1.1,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
+        1.0,
         0.5
        ],
        "color": "base",
-       "label": "Cache"
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
       },
       {
        "id": "db",
        "shape": "disk",
        "at": [
-        2.3,
-        -1.8,
-        0
-       ],
-       "size": [
+        2.0,
         2.2,
-        1.1,
-        1.6
-       ],
-       "color": "good",
-       "label": "Database"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.2,
-        -1.95,
-        0.2
+        -0.4
        ],
        "size": [
-        2.5,
-        2.5,
-        2.5
+        2.0,
+        1.5,
+        1.2
        ],
        "color": "base",
-       "who": "priya",
-       "mood": "flat"
+       "label": "database",
+       "fx": "pulse"
       },
       {
-       "id": "row",
-       "shape": "box",
+       "id": "tally",
+       "shape": "slab",
        "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
+        2.2,
+        1.1,
         0.3
        ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        -2.2,
-        1.95,
-        0
-       ],
        "size": [
-        0.75,
-        0.7,
-        0.3
+        2.0,
+        0.55,
+        0.1
        ],
        "color": "accent",
-       "label": "Page"
+       "label": "visits: 1"
       },
       {
        "id": "copy",
-       "shape": "box",
+       "shape": "slab",
        "at": [
-        -2.2,
-        1.95,
-        -0.02
+        0.9,
+        1.35,
+        0.5
        ],
        "size": [
         0.75,
-        0.7,
+        0.9375,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "page",
+       "shape": "slab",
+       "at": [
+        0.9,
+        1.35,
+        0.6
+       ],
+       "size": [
+        0.75,
+        0.9375,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub1",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
         0.3
        ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
        "color": "accent",
-       "label": "Page"
+       "label": "subject 1"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        2.3,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
       }
      ],
      "links": [
-      {
-       "from": "priya",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "app",
-       "to": "cache",
-       "flow": false,
-       "state": "ok"
-      },
       {
        "from": "db",
        "to": "app",
@@ -1677,71 +2049,127 @@
      ]
     },
     {
-     "text": "3. Store the result in the cache.",
-     "say": "It stores a copy in the cache. I noted the time.",
-     "dur": 4,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "And on the way out, leaves a copy in the cache. Huh.",
+     "dur": 3.6,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        -0.4,
+        0.1,
         0
        ],
        "size": [
         2.2,
-        0.9,
+        1.0,
         0.5
        ],
-       "color": "good",
-       "label": "App"
+       "color": "base",
+       "label": "shop app"
       },
       {
        "id": "cache",
-       "shape": "slab",
+       "shape": "box",
        "at": [
-        2.3,
-        1.1,
-        0
+        -2.0,
+        2.2,
+        -0.4
        ],
        "size": [
-        2.2,
-        0.9,
-        0.5
+        2.1,
+        1.5,
+        0.6
        ],
-       "color": "good",
-       "label": "Cache"
+       "color": "base",
+       "label": "cache"
       },
       {
        "id": "db",
        "shape": "disk",
        "at": [
-        2.3,
-        -1.8,
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
         0
        ],
        "size": [
-        2.2,
-        1.1,
-        1.6
+        0.8,
+        1.0,
+        0.1
        ],
        "color": "good",
-       "label": "Database"
+       "fx": "pulse"
+      },
+      {
+       "id": "page",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        -0.85,
+        0.6
+       ],
+       "size": [
+        0.75,
+        0.9375,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub1",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 1"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.2,
-        -1.95,
-        0.2
+        1.9,
+        -1.8,
+        1
        ],
        "size": [
         2.5,
@@ -1750,356 +2178,691 @@
        ],
        "color": "base",
        "who": "priya",
-       "mood": "flat"
-      },
-      {
-       "id": "row",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        -2.2,
-        1.95,
-        0
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "copy",
-       "shape": "box",
-       "at": [
-        2.3,
-        1.95,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
+       "mood": "smug"
       }
      ],
      "links": [
-      {
-       "from": "priya",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
-      },
       {
        "from": "app",
        "to": "cache",
        "flow": true,
        "state": "ok"
-      },
-      {
-       "from": "db",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
       }
      ]
     },
     {
-     "text": "4. Return it.",
-     "say": "Then it returns the page to me. Intact. Suspicious.",
-     "dur": 4,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Subject one gets the page.",
+     "dur": 2,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        -0.4,
+        0.1,
         0
        ],
        "size": [
         2.2,
-        0.9,
+        1.0,
         0.5
        ],
-       "color": "good",
-       "label": "App"
+       "color": "base",
+       "label": "shop app"
       },
       {
        "id": "cache",
-       "shape": "slab",
+       "shape": "box",
        "at": [
-        2.3,
-        1.1,
-        0
+        -2.0,
+        2.2,
+        -0.4
        ],
        "size": [
-        2.2,
-        0.9,
-        0.5
+        2.1,
+        1.5,
+        0.6
        ],
-       "color": "good",
-       "label": "Cache"
+       "color": "dim",
+       "label": "cache"
       },
       {
        "id": "db",
        "shape": "disk",
        "at": [
-        2.3,
-        -1.8,
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
         0
        ],
        "size": [
-        2.2,
-        1.1,
-        1.6
+        0.8,
+        1.0,
+        0.1
        ],
-       "color": "good",
-       "label": "Database"
+       "color": "good"
+      },
+      {
+       "id": "page",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.5,
+        0.7
+       ],
+       "size": [
+        0.75,
+        0.9375,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub1",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 1",
+       "fx": "float"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.2,
-        -1.95,
-        0.2
+        1.2,
+        -1.9,
+        1
        ],
        "size": [
-        2.5,
-        2.5,
-        2.5
+        2.3,
+        2.3,
+        2.3
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "sub1",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "Subject two, same page. I'll wait at the database.",
+     "dur": 3.2,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        0.1,
+        0
+       ],
+       "size": [
+        2.2,
+        1.0,
+        0.5
+       ],
+       "color": "base",
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
+        0
+       ],
+       "size": [
+        0.8,
+        1.0,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub2",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 2",
+       "fx": "float"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        2.0,
+        -0.9,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "smug"
+      }
+     ],
+     "links": [
+      {
+       "from": "sub2",
+       "to": "app",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "Still waiting.",
+     "dur": 1.6,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        0.1,
+        0
+       ],
+       "size": [
+        2.2,
+        1.0,
+        0.5
+       ],
+       "color": "base",
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
+        0
+       ],
+       "size": [
+        0.8,
+        1.0,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub2",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 2"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.8,
+        -1.1,
+        1
+       ],
+       "size": [
+        3.1,
+        3.1,
+        3.1
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "cache",
+       "flow": true,
+       "state": "ok"
+      }
+     ],
+     "pause": 0.9
+    },
+    {
+     "say": "Nobody came. But they got their page!",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        0.1,
+        0
+       ],
+       "size": [
+        2.2,
+        1.0,
+        0.5
+       ],
+       "color": "base",
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
+        0
+       ],
+       "size": [
+        0.8,
+        1.0,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "page2",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.4,
+        0.7
+       ],
+       "size": [
+        0.9,
+        1.125,
+        0.1
+       ],
+       "color": "good",
+       "fx": "pulse"
+      },
+      {
+       "id": "sub2",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 2",
+       "fx": "float"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.9,
+        -1.5,
+        1
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "shock"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "sub2",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "From the cache. The first visit left a copy.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        0.1,
+        0
+       ],
+       "size": [
+        2.2,
+        1.0,
+        0.5
+       ],
+       "color": "base",
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "good",
+       "label": "cache"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
+        0
+       ],
+       "size": [
+        1.0,
+        1.25,
+        0.1
+       ],
+       "color": "accent",
+       "fx": "pulse"
+      },
+      {
+       "id": "page2",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.5,
+        0.7
+       ],
+       "size": [
+        0.75,
+        0.9375,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "sub2",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        -1.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "label": "subject 2"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.3,
+        -1.8,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
        ],
        "color": "base",
        "who": "priya",
        "mood": "angry"
-      },
-      {
-       "id": "row",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        -0.6,
-        -1.9,
-        0
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "copy",
-       "shape": "box",
-       "at": [
-        2.3,
-        1.95,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
       }
      ],
      "links": [
-      {
-       "from": "app",
-       "to": "priya",
-       "flow": true,
-       "state": "ok"
-      },
-      {
-       "from": "app",
-       "to": "cache",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "db",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
-      }
-     ]
-    },
-    {
-     "text": "While the copy is there, the cache answers.",
-     "say": "While that copy is there, the next request stops at the cache. The database sleeps.",
-     "dur": 5,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
-     "objects": [
-      {
-       "id": "app",
-       "shape": "slab",
-       "at": [
-        -2.2,
-        1.1,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "App"
-      },
-      {
-       "id": "cache",
-       "shape": "slab",
-       "at": [
-        2.3,
-        1.1,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "Cache"
-      },
-      {
-       "id": "db",
-       "shape": "disk",
-       "at": [
-        2.3,
-        -1.8,
-        0
-       ],
-       "size": [
-        2.2,
-        1.1,
-        1.6
-       ],
-       "color": "good",
-       "label": "Database"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.2,
-        -1.95,
-        0.2
-       ],
-       "size": [
-        2.5,
-        2.5,
-        2.5
-       ],
-       "color": "base",
-       "who": "priya",
-       "mood": "flat"
-      },
-      {
-       "id": "row",
-       "shape": "box",
-       "at": [
-        2.3,
-        -0.8,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "page",
-       "shape": "box",
-       "at": [
-        -0.6,
-        -1.9,
-        0
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "copy",
-       "shape": "box",
-       "at": [
-        2.3,
-        1.95,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      }
-     ],
-     "links": [
-      {
-       "from": "priya",
-       "to": "app",
-       "flow": true,
-       "state": "ok"
-      },
       {
        "from": "cache",
        "to": "app",
@@ -2107,79 +2870,206 @@
        "state": "ok"
       },
       {
-       "from": "db",
-       "to": "app",
-       "flow": false,
+       "from": "app",
+       "to": "sub2",
+       "flow": true,
        "state": "ok"
       }
      ]
     },
     {
-     "text": "Check. Miss? Read, store, return.",
-     "say": "Everything is healthy. I photographed it from nine angles.",
-     "dur": 4,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Cache-aside. Check. Miss? Read, store, return.",
+     "dur": 3.4,
      "objects": [
       {
        "id": "app",
        "shape": "slab",
        "at": [
-        -2.2,
-        1.1,
+        0,
+        2.6,
         0
        ],
        "size": [
-        2.2,
+        4.6,
         0.9,
-        0.5
+        0.4
        ],
-       "color": "good",
-       "label": "App"
+       "color": "base",
+       "label": "shop app does"
       },
       {
-       "id": "cache",
+       "id": "st1",
        "shape": "slab",
        "at": [
-        2.3,
-        1.1,
+        -1.6,
+        1.4,
         0
        ],
        "size": [
-        2.2,
-        0.9,
-        0.5
+        2.9,
+        0.85,
+        0.1
        ],
-       "color": "good",
-       "label": "Cache"
+       "color": "accent",
+       "label": "1 check cache"
       },
       {
-       "id": "db",
-       "shape": "disk",
+       "id": "st2",
+       "shape": "slab",
        "at": [
-        2.3,
-        -1.8,
+        1.6,
+        1.4,
         0
        ],
        "size": [
-        2.2,
-        1.1,
-        1.6
+        2.9,
+        0.85,
+        0.1
        ],
-       "color": "good",
-       "label": "Database"
+       "color": "accent",
+       "label": "2 miss: read"
+      },
+      {
+       "id": "st3",
+       "shape": "slab",
+       "at": [
+        -1.6,
+        0.34999999999999987,
+        0
+       ],
+       "size": [
+        2.9,
+        0.85,
+        0.1
+       ],
+       "color": "accent",
+       "label": "3 store a copy"
+      },
+      {
+       "id": "st4",
+       "shape": "slab",
+       "at": [
+        1.6,
+        0.34999999999999987,
+        0
+       ],
+       "size": [
+        2.9,
+        0.85,
+        0.1
+       ],
+       "color": "accent",
+       "label": "4 return it"
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.2,
-        -1.95,
-        0.2
+        0,
+        -2.1,
+        1
+       ],
+       "size": [
+        2.3,
+        2.3,
+        2.3
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Perfectly normal. I don't trust it.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "slab",
+       "at": [
+        -0.4,
+        0.1,
+        0
+       ],
+       "size": [
+        2.2,
+        1.0,
+        0.5
+       ],
+       "color": "base",
+       "label": "shop app"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.1,
+        1.5,
+        0.6
+       ],
+       "color": "dim",
+       "label": "cache"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.0,
+        2.2,
+        -0.4
+       ],
+       "size": [
+        2.0,
+        1.5,
+        1.2
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "tally",
+       "shape": "slab",
+       "at": [
+        2.2,
+        1.1,
+        0.3
+       ],
+       "size": [
+        2.0,
+        0.55,
+        0.1
+       ],
+       "color": "accent",
+       "label": "visits: 1"
+      },
+      {
+       "id": "copy",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        3.35,
+        0
+       ],
+       "size": [
+        0.8,
+        1.0,
+        0.1
+       ],
+       "color": "good"
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        1.7,
+        -1.9,
+        1
        ],
        "size": [
         2.5,
@@ -2188,438 +3078,374 @@
        ],
        "color": "base",
        "who": "priya",
-       "mood": "sad"
+       "mood": "smug"
       },
       {
-       "id": "row",
-       "shape": "box",
+       "id": "sign",
+       "shape": "slab",
        "at": [
-        2.3,
-        -0.8,
-        -0.02
+        -0.4,
+        -0.7,
+        0
        ],
        "size": [
-        0.75,
-        0.7,
-        0.3
+        2.4,
+        0.45,
+        0.1
        ],
-       "color": "accent",
-       "label": "Page"
-      },
-      {
-       "id": "copy",
-       "shape": "box",
-       "at": [
-        2.3,
-        1.95,
-        -0.02
-       ],
-       "size": [
-        0.75,
-        0.7,
-        0.3
-       ],
-       "color": "accent",
-       "label": "Page"
-      }
-     ],
-     "links": [
-      {
-       "from": "priya",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "app",
-       "to": "cache",
-       "flow": false,
-       "state": "ok"
-      },
-      {
-       "from": "db",
-       "to": "app",
-       "flow": false,
-       "state": "ok"
+       "color": "dim",
+       "label": "made-up shop"
       }
      ]
     }
    ],
    "recall": {
-    "q": "Cache-aside. The app checks the cache and misses. What happens next?",
+    "q": "Cache-aside, and the cache misses. Who reads the database and fills the cache?",
     "options": [
-     "Read the database, store the result in the cache, return it",
-     "Return an error until something fills the cache",
-     "Ask the client to read the database itself"
+     "The app",
+     "The cache, by itself",
+     "The database pushes it"
     ],
     "answer": 0,
-    "why": "On a miss the app reads the database, stores the result in the cache and returns it."
+    "why": "The app does every step: check, read on a miss, store the result, return it. The cache just holds the copy."
    }
   },
   {
    "id": "2026-12-23-priya-3",
    "type": "quiz",
    "topic": "retries-and-cascading-failures",
-   "lesson": "After this, he will know never to retry a permanent error or a malformed request, because it will never succeed.",
-   "hook": "480 knocks, the same broken request. Could one more save it?",
-   "caption": "Before you retry, ask whether this exact request could ever succeed.",
+   "lesson": "After this, he will know never to retry a malformed request, because it will never succeed.",
+   "hook": "480 knocks. Is one more worth it?",
+   "caption": "A broken request stays broken, however often you send it. (Mumbleform is a made-up company.)",
    "claims": [
     {
      "text": "Retrying a permanent error or a malformed request is pointless, because it will never succeed.",
      "fact": "F9"
+    },
+    {
+     "text": "Retries should use exponential backoff with randomness, so they do not line up in waves.",
+     "fact": "F5"
     }
    ],
    "scenes": [
     {
-     "text": "480 knocks, the same broken request. Could one more save it?",
-     "say": "Ten at night, at Mumbleform, a made-up form service. A client knocks. Look at its request. The email line just stops. The request is malformed.",
-     "dur": 7,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
+     "say": "Six a.m. That's knock four hundred and eighty. What?",
+     "dur": 3.4,
      "objects": [
       {
-       "id": "req",
-       "shape": "code",
-       "at": [
-        0,
-        1.45,
-        0
-       ],
-       "size": [
-        5.6,
-        2,
-        0.1
-       ],
-       "color": "base",
-       "lines": [
-        "{ \"name\": \"Mo\",",
-        "  \"email\":",
-        "}"
-       ],
-       "hot": [
-        1
-       ]
-      },
-      {
-       "id": "client",
+       "id": "door",
        "shape": "slab",
        "at": [
-        -2.6,
-        -0.45,
-        0
+        1.0,
+        0.9,
+        -0.3
        ],
        "size": [
-        2.2,
-        0.9,
-        0.5
-       ],
-       "color": "base",
-       "label": "Client"
-      },
-      {
-       "id": "server",
-       "shape": "slab",
-       "at": [
-        2.5,
-        -0.45,
-        0
-       ],
-       "size": [
-        2.6,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "Mumbleform"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.6,
-        -2.2,
+        3.0,
+        4.8,
         0.3
        ],
-       "size": [
-        2.1,
-        2.1,
-        2.1
-       ],
        "color": "base",
-       "who": "priya",
-       "mood": "flat"
+       "fx": "shake"
       },
       {
-       "id": "tries",
-       "shape": "number",
+       "id": "fist",
+       "shape": "ball",
        "at": [
-        1.35,
-        -2.2,
-        0
+        0.4,
+        1.6,
+        0.6
        ],
        "size": [
-        4.4,
-        0.8,
-        0.1
-       ],
-       "color": "base",
-       "value": 1,
-       "suffix": " try"
-      }
-     ],
-     "links": [
-      {
-       "from": "client",
-       "to": "server",
-       "flow": true,
-       "state": "ok"
-      }
-     ]
-    },
-    {
-     "text": "Mumbleform is made up. The same knock, every minute.",
-     "say": "It is refused. So it knocks again, once a minute, for eight hours. Four hundred and eighty knocks. Not one letter changed.",
-     "dur": 7,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
-     "objects": [
-      {
-       "id": "req",
-       "shape": "code",
-       "at": [
-        0,
-        1.45,
-        0
-       ],
-       "size": [
-        5.6,
-        2,
-        0.1
-       ],
-       "color": "base",
-       "lines": [
-        "{ \"name\": \"Mo\",",
-        "  \"email\":",
-        "}"
-       ],
-       "hot": [
-        1
-       ]
-      },
-      {
-       "id": "client",
-       "shape": "slab",
-       "at": [
-        -2.6,
-        -0.45,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
-        0.5
-       ],
-       "color": "base",
-       "label": "Client"
-      },
-      {
-       "id": "server",
-       "shape": "slab",
-       "at": [
-        2.5,
-        -0.45,
-        0
-       ],
-       "size": [
-        2.6,
-        0.9,
-        0.5
-       ],
-       "color": "good",
-       "label": "Mumbleform"
-      },
-      {
-       "id": "priya",
-       "shape": "hero",
-       "at": [
-        -2.6,
-        -2.2,
-        0.3
-       ],
-       "size": [
-        2.1,
-        2.1,
-        2.1
-       ],
-       "color": "base",
-       "who": "priya",
-       "mood": "sad"
-      },
-      {
-       "id": "tries",
-       "shape": "number",
-       "at": [
-        1.35,
-        -2.2,
-        0
-       ],
-       "size": [
-        4.4,
-        0.8,
-        0.1
-       ],
-       "color": "bad",
-       "value": 480,
-       "suffix": " tries"
-      }
-     ],
-     "links": [
-      {
-       "from": "client",
-       "to": "server",
-       "flow": true,
-       "state": "ok"
-      }
-     ]
-    },
-    {
-     "text": "6:00 a.m. It is about to try again.",
-     "say": "Six in the morning. The server is fine. I checked its pulse. The client raises its hand once more. You decide.",
-     "dur": 6,
-     "cam": {
-      "x": 0,
-      "y": 0,
-      "zoom": 1,
-      "tilt": 0
-     },
-     "objects": [
-      {
-       "id": "req",
-       "shape": "code",
-       "at": [
-        0,
-        1.45,
-        0
-       ],
-       "size": [
-        5.6,
-        2,
-        0.1
-       ],
-       "color": "base",
-       "lines": [
-        "{ \"name\": \"Mo\",",
-        "  \"email\":",
-        "}"
-       ],
-       "hot": [
-        1
-       ]
-      },
-      {
-       "id": "client",
-       "shape": "slab",
-       "at": [
-        -2.6,
-        -0.45,
-        0
-       ],
-       "size": [
-        2.2,
-        0.9,
-        0.5
+        1.0,
+        1.0,
+        1.0
        ],
        "color": "accent",
-       "label": "Client"
+       "fx": "pulse"
       },
       {
-       "id": "server",
-       "shape": "slab",
+       "id": "n",
+       "shape": "number",
        "at": [
-        2.5,
-        -0.45,
-        0
-       ],
-       "size": [
-        2.6,
-        0.9,
+        -2.4,
+        2.4,
         0.5
        ],
-       "color": "good",
-       "label": "Mumbleform"
+       "size": [
+        1,
+        1.2,
+        1
+       ],
+       "color": "accent",
+       "value": 480
       },
       {
        "id": "priya",
        "shape": "hero",
        "at": [
-        -2.6,
-        -2.2,
-        0.3
+        -1.9,
+        -1.4,
+        1
        ],
        "size": [
-        2.1,
-        2.1,
-        2.1
+        2.8,
+        2.8,
+        2.8
        ],
        "color": "base",
        "who": "priya",
        "mood": "angry"
+      }
+     ]
+    },
+    {
+     "say": "Same broken request. Once a minute. All night.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        3.1,
+        0.9,
+        -1
+       ],
+       "size": [
+        0.4,
+        4.8,
+        0.3
+       ],
+       "color": "base"
       },
       {
-       "id": "tries",
-       "shape": "number",
+       "id": "client",
+       "shape": "box",
        "at": [
-        1.35,
-        -2.2,
+        2.2,
+        -1.6,
         0
        ],
        "size": [
-        4.4,
-        0.8,
+        1.5,
+        1.5,
+        1.0
+       ],
+       "color": "accent",
+       "label": "client",
+       "fx": "shake"
+      },
+      {
+       "id": "req",
+       "shape": "code",
+       "at": [
+        0,
+        1.6,
+        0.3
+       ],
+       "size": [
+        5.4,
+        2.4,
         0.1
        ],
-       "color": "bad",
-       "value": 480,
-       "suffix": " tries"
-      }
-     ],
-     "links": [
+       "color": "base",
+       "lines": [
+        "{ \"name\": \"Bo\",",
+        "  \"form\": 12",
+        "<nothing here>"
+       ],
+       "hot": [
+        2
+       ]
+      },
       {
-       "from": "client",
-       "to": "server",
-       "flow": false,
-       "state": "ok"
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
       }
      ]
+    },
+    {
+     "say": "And it's begging me. One more try.",
+     "dur": 2.6,
+     "objects": [
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        3.1,
+        0.9,
+        -1
+       ],
+       "size": [
+        0.4,
+        4.8,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "client",
+       "shape": "box",
+       "at": [
+        1.7,
+        -1.2,
+        0.4
+       ],
+       "size": [
+        2.0,
+        2.0,
+        1.0
+       ],
+       "color": "accent",
+       "label": "please?",
+       "fx": "shake"
+      },
+      {
+       "id": "req",
+       "shape": "code",
+       "at": [
+        0,
+        1.8,
+        0.1
+       ],
+       "size": [
+        5.4,
+        2.4,
+        0.1
+       ],
+       "color": "base",
+       "lines": [
+        "{ \"name\": \"Bo\",",
+        "  \"form\": 12",
+        "<nothing here>"
+       ],
+       "hot": [
+        2
+       ]
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -2.3,
+        -1.7,
+        1
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "smug"
+      }
+     ]
+    },
+    {
+     "say": "So. Does knock four eighty one work?",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.0,
+        0.9,
+        -0.3
+       ],
+       "size": [
+        3.0,
+        4.8,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "fist",
+       "shape": "ball",
+       "at": [
+        1.4,
+        2.0,
+        1.0
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "accent",
+       "fx": "float"
+      },
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        -2.4,
+        2.4,
+        0.5
+       ],
+       "size": [
+        1,
+        1.2,
+        1
+       ],
+       "color": "bad",
+       "value": 481
+      },
+      {
+       "id": "priya",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1.4,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "priya",
+       "mood": "flat"
+      }
+     ],
+     "pause": 0.4
     }
    ],
    "quiz": {
-    "q": "Same malformed request, unchanged. Could try 481 succeed?",
+    "q": "Mumbleform (made up) keeps rejecting one malformed request. What should its client do?",
     "options": [
-     "Yes, if it waits longer first",
-     "Yes, if the server is less busy",
-     "No, not on any try"
-    ],
-    "answer": 2,
-    "why": "A malformed request will never succeed, however long you wait. A permanent error is the same. Do not retry either one."
-   },
-   "recall": {
-    "q": "A request failed because it is malformed. What does retrying it unchanged with longer waits achieve?",
-    "options": [
-     "It succeeds once the server recovers",
-     "Nothing, it will never succeed",
-     "It succeeds if the waits are random"
+     "Back off: wait longer between tries",
+     "Stop retrying and fix the request",
+     "Add randomness to the timing"
     ],
     "answer": 1,
-    "why": "Backoff and randomness change when you retry, not what you send. A malformed request will never succeed."
+    "why": "A malformed request never succeeds, however often you send it. Backoff and randomness change when you knock, not what you are holding. Patience was never the problem."
+   },
+   "recall": {
+    "q": "A call fails with a permanent error. What should your retry loop do?",
+    "options": [
+     "Retry with exponential backoff",
+     "Retry once, to be safe",
+     "Not retry it at all"
+    ],
+    "answer": 2,
+    "why": "A permanent error will never succeed on a retry. Fix the cause instead of sending it again."
    }
   }
  ]

@@ -1,0 +1,36 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-hood-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Traced to http-and-connections F7: stale copy, ETag sent back, same version, 304, no body, stored copy used. The matching v7 tags, the number 304 and the recall answer all agree with the note.",
+    "'I shook the server's reply. Nothing fell out.' is an odd, clear mystery, and 'The bytes were in the copy all along' pays it off. The loop back to shaking the reply works.",
+    "Unmistakably Hood: quiet, precise, one layer lower each time. All 12 scenes read cleanly on film."
+   ]
+  },
+  {
+   "id": "2026-12-23-hood-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Repairs checked against http-and-connections F3 and F1. The hook 'Eight pictures. Why all the hellos?' no longer implies that handshakes outweigh the pictures.",
+    "Balls counted by script and on film: one labelled handshake in scene 3, two in scene 5, eight numbered 1 to 8 beside eight pictures in scene 6. One ball is one handshake throughout.",
+    "Scene 8 now says 'by default', as F3 does, and the HTTP/1.0 line keeps its own 'by default'."
+   ]
+  },
+  {
+   "id": "2026-12-23-hood-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "The hook 'Append is O(1). One just cost far more.' is a real contradiction, needs no boxes on screen, and gives 'That one was different.' something to refer to.",
+    "Checked against big-o-in-practice F2 and F3: amortized O(1), a single append can cost O(n) on a resize, spare room keeps the next few cheap. Teja's error is corrected inside the post."
+   ]
+  }
+ ]
+}

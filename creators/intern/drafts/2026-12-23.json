@@ -1,0 +1,4294 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-intern-1",
+   "type": "reel",
+   "topic": "http-and-connections",
+   "lesson": "After this, he will know to check that a request is idempotent before sending it again, and that POST does not promise it.",
+   "hook": "I was being careful. That was the problem.",
+   "caption": "Before you send it again, ask whether twice means the same as once.",
+   "claims": [
+    {
+     "text": "Idempotent means sending the same request several times is meant to have the same effect as sending it once.",
+     "fact": "F4"
+    },
+    {
+     "text": "PUT and DELETE are idempotent. POST is not guaranteed to be, so sending it again can repeat the effect.",
+     "fact": "F5"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "There's a seventh sofa coming through the door.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.1,
+        1.35,
+        -0.7
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.8,
+        1.75,
+        -1.8
+       ],
+       "size": [
+        1.9,
+        3.0,
+        0.1
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2"
+      },
+      {
+       "id": "s3b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "3"
+      },
+      {
+       "id": "s4b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "4"
+      },
+      {
+       "id": "s5b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s5",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "5"
+      },
+      {
+       "id": "s6b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s6",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "6"
+      },
+      {
+       "id": "s7b",
+       "shape": "slab",
+       "at": [
+        1.5,
+        1.6135000000000002,
+        -1.25
+       ],
+       "size": [
+        1.9,
+        0.627,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s7",
+       "shape": "slab",
+       "at": [
+        1.5,
+        1.1005,
+        -0.8
+       ],
+       "size": [
+        1.8239999999999998,
+        0.4275,
+        0.9
+       ],
+       "color": "accent",
+       "label": "7",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "say": "I said I'd order one. One!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        0.55,
+        -0.1
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      },
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        0,
+        0.010500000000000176,
+        -0.35
+       ],
+       "size": [
+        3.7,
+        1.2210000000000003,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        0,
+        -0.9884999999999999,
+        0.1
+       ],
+       "size": [
+        2.9600000000000004,
+        0.8325,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1 sofa"
+      },
+      {
+       "id": "s1l",
+       "shape": "slab",
+       "at": [
+        -1.7020000000000002,
+        -0.711,
+        0.12
+       ],
+       "size": [
+        0.48100000000000004,
+        1.3875000000000002,
+        1.0
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1r",
+       "shape": "slab",
+       "at": [
+        1.7020000000000002,
+        -0.711,
+        0.12
+       ],
+       "size": [
+        0.48100000000000004,
+        1.3875000000000002,
+        1.0
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "But the shop's page froze. So I sent it again.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.5,
+        -0.3,
+        0.3
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "flat"
+      },
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        1.35,
+        0.1,
+        0
+       ],
+       "size": [
+        2.64,
+        4.4,
+        0.2
+       ],
+       "color": "base",
+       "title": "Pretend Sofas Ltd",
+       "rows": [
+        [
+         "1 sofa"
+        ],
+        [
+         "Sending..."
+        ],
+        [
+         "Sending..."
+        ],
+        [
+         "Sending..."
+        ]
+       ],
+       "label": "FROZEN"
+      }
+     ],
+     "pause": 0.3
+    },
+    {
+     "say": "Still frozen. Again. And again. Politely.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.4,
+        -1.0,
+        0.6
+       ],
+       "size": [
+        3.3,
+        3.3,
+        3.3
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "sad"
+      },
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        1.35,
+        0.1,
+        0
+       ],
+       "size": [
+        2.64,
+        4.4,
+        0.2
+       ],
+       "color": "base",
+       "title": "Pretend Sofas Ltd",
+       "rows": [
+        [
+         "1 sofa"
+        ],
+        [
+         "Sending..."
+        ],
+        [
+         "Sending..."
+        ],
+        [
+         "Sending..."
+        ]
+       ],
+       "label": "FROZEN",
+       "fx": "shake"
+      },
+      {
+       "id": "sent",
+       "shape": "number",
+       "at": [
+        -1.5,
+        1.6,
+        0
+       ],
+       "size": [
+        1.5,
+        1.5,
+        0.1
+       ],
+       "color": "accent",
+       "value": 7,
+       "prefix": "x"
+      }
+     ]
+    },
+    {
+     "say": "I thought asking twice was the same as asking once!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -0.1,
+        0.7
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.7040000000000002,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.3520000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.7040000000000002,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.3520000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2"
+      },
+      {
+       "id": "s3b",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        0.013500000000000012,
+        -0.14999999999999997
+       ],
+       "size": [
+        1.9,
+        0.627,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        -2.0,
+        -0.49949999999999994,
+        0.30000000000000004
+       ],
+       "size": [
+        1.8239999999999998,
+        0.4275,
+        0.9
+       ],
+       "color": "accent",
+       "label": "3",
+       "fx": "shake"
+      },
+      {
+       "id": "s4b",
+       "shape": "slab",
+       "at": [
+        2.0,
+        0.013500000000000012,
+        -0.14999999999999997
+       ],
+       "size": [
+        1.9,
+        0.627,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        2.0,
+        -0.49949999999999994,
+        0.30000000000000004
+       ],
+       "size": [
+        1.8239999999999998,
+        0.4275,
+        0.9
+       ],
+       "color": "accent",
+       "label": "4",
+       "fx": "shake"
+      },
+      {
+       "id": "s5b",
+       "shape": "slab",
+       "at": [
+        0,
+        2.146,
+        0.050000000000000044
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s5",
+       "shape": "slab",
+       "at": [
+        0,
+        1.498,
+        0.5
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "5"
+      }
+     ]
+    },
+    {
+     "say": "It's meant to be, with Put or Delete. That's idempotent.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        1.75,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      },
+      {
+       "id": "r1",
+       "shape": "slab",
+       "at": [
+        -1.7,
+        -0.3,
+        0
+       ],
+       "size": [
+        1.7,
+        0.75,
+        0.3
+       ],
+       "color": "good",
+       "label": "PUT"
+      },
+      {
+       "id": "r2",
+       "shape": "slab",
+       "at": [
+        -1.7,
+        -1.7,
+        0
+       ],
+       "size": [
+        1.7,
+        0.75,
+        0.3
+       ],
+       "color": "good",
+       "label": "PUT again"
+      },
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -0.6205,
+        -0.35
+       ],
+       "size": [
+        2.3,
+        0.759,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -1.2415,
+        0.1
+       ],
+       "size": [
+        2.2079999999999997,
+        0.5175,
+        0.9
+       ],
+       "color": "accent",
+       "label": "still 1"
+      }
+     ],
+     "links": [
+      {
+       "from": "r1",
+       "to": "s1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "r2",
+       "to": "s1",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "This shop takes orders by Post. Post never promised me that.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        1.75,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "r1",
+       "shape": "slab",
+       "at": [
+        -1.7,
+        -0.3,
+        0
+       ],
+       "size": [
+        1.7,
+        0.75,
+        0.3
+       ],
+       "color": "bad",
+       "label": "POST"
+      },
+      {
+       "id": "r2",
+       "shape": "slab",
+       "at": [
+        -1.7,
+        -1.7,
+        0
+       ],
+       "size": [
+        1.7,
+        0.75,
+        0.3
+       ],
+       "color": "bad",
+       "label": "POST again"
+      },
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        1.4,
+        0.07950000000000002,
+        -0.35
+       ],
+       "size": [
+        2.3,
+        0.759,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -0.5415,
+        0.1
+       ],
+       "size": [
+        2.2079999999999997,
+        0.5175,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -1.4205,
+        -0.35
+       ],
+       "size": [
+        2.3,
+        0.759,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.4,
+        -2.0415,
+        0.1
+       ],
+       "size": [
+        2.2079999999999997,
+        0.5175,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2",
+       "fx": "pulse"
+      }
+     ],
+     "links": [
+      {
+       "from": "r1",
+       "to": "s1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "r2",
+       "to": "s2",
+       "flow": true,
+       "state": "ok"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Seven careful little clicks. Seven sofas.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2"
+      },
+      {
+       "id": "s3b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "3"
+      },
+      {
+       "id": "s4b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "4"
+      },
+      {
+       "id": "s5b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s5",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "5"
+      },
+      {
+       "id": "s6b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s6",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "6"
+      },
+      {
+       "id": "s7b",
+       "shape": "slab",
+       "at": [
+        0,
+        1.146,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s7",
+       "shape": "slab",
+       "at": [
+        0,
+        0.498,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "7"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        2.05,
+        -0.8
+       ],
+       "size": [
+        1.7,
+        1.7,
+        1.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "say": "Before you send it again, ask. Does twice mean the same as once?",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2"
+      },
+      {
+       "id": "s3b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "3"
+      },
+      {
+       "id": "s4b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "4"
+      },
+      {
+       "id": "s5b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s5",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "5"
+      },
+      {
+       "id": "s6b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s6",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "6"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        1.75,
+        0.3
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "smug"
+      },
+      {
+       "id": "s7b",
+       "shape": "slab",
+       "at": [
+        0,
+        1.2945,
+        0.0
+       ],
+       "size": [
+        3.3,
+        1.089,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s7",
+       "shape": "slab",
+       "at": [
+        0,
+        0.4035000000000001,
+        0.44999999999999996
+       ],
+       "size": [
+        3.1679999999999997,
+        0.7424999999999999,
+        0.9
+       ],
+       "color": "accent",
+       "label": "7"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "Oh no. Doorbell.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "s1b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "1"
+      },
+      {
+       "id": "s2b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.3040000000000003,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -2.952,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "2"
+      },
+      {
+       "id": "s3b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "3"
+      },
+      {
+       "id": "s4b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.1540000000000004,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -1.8020000000000003,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "4"
+      },
+      {
+       "id": "s5b",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s5",
+       "shape": "slab",
+       "at": [
+        -1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "5"
+      },
+      {
+       "id": "s6b",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.004000000000000337,
+        0.25
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s6",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6520000000000004,
+        0.7
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "6"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.1,
+        1.75,
+        0.3
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.8,
+        1.75,
+        -1.8
+       ],
+       "size": [
+        1.9,
+        3.0,
+        0.1
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "s7b",
+       "shape": "slab",
+       "at": [
+        -1.1,
+        1.146,
+        0.0
+       ],
+       "size": [
+        2.4,
+        0.792,
+        0.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s7",
+       "shape": "slab",
+       "at": [
+        -1.1,
+        0.498,
+        0.44999999999999996
+       ],
+       "size": [
+        2.304,
+        0.54,
+        0.9
+       ],
+       "color": "accent",
+       "label": "7"
+      },
+      {
+       "id": "bell",
+       "shape": "ball",
+       "at": [
+        1.8,
+        2.0,
+        -0.9
+       ],
+       "size": [
+        1.3,
+        1.3,
+        1.3
+       ],
+       "color": "accent",
+       "label": "DING",
+       "fx": "shake"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "You sent a PATCH and got no reply. Why think before resending it?",
+    "options": [
+     "A server must reject the second copy",
+     "The second reply is guaranteed to be an error",
+     "The effect may happen twice"
+    ],
+    "answer": 2,
+    "why": "PATCH, like POST, is not guaranteed to be idempotent. Twice may not mean the same as once."
+   }
+  },
+  {
+   "id": "2026-12-23-intern-2",
+   "type": "reel",
+   "topic": "http-and-connections",
+   "lesson": "After this, he will know that 401 means authenticate first and 403 means you lack access rights.",
+   "hook": "I said yes. The page said no.",
+   "caption": "401: sign in. 403: ask for access.",
+   "claims": [
+    {
+     "text": "401 is named Unauthorized but means the client must authenticate first.",
+     "fact": "F10"
+    },
+    {
+     "text": "403 means the client lacks access rights, so the server refuses.",
+     "fact": "F10"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "I've changed my password four times. Security has noticed.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "desk",
+       "shape": "slab",
+       "at": [
+        0,
+        2.0,
+        0
+       ],
+       "size": [
+        5.6,
+        0.35,
+        1.8
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "legL",
+       "shape": "box",
+       "at": [
+        -2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "legR",
+       "shape": "box",
+       "at": [
+        2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -0.7,
+        -0.75,
+        0.2
+       ],
+       "size": [
+        3.1,
+        3.1,
+        3.1
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "trouser1",
+       "shape": "box",
+       "at": [
+        1.621,
+        -1.315,
+        -2.75
+       ],
+       "size": [
+        0.26039999999999996,
+        1.8599999999999999,
+        0.248
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe1",
+       "shape": "box",
+       "at": [
+        1.621,
+        -2.307,
+        -2.4
+       ],
+       "size": [
+        0.3844,
+        0.22319999999999998,
+        0.682
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "trouser2",
+       "shape": "box",
+       "at": [
+        2.179,
+        -1.315,
+        -2.75
+       ],
+       "size": [
+        0.26039999999999996,
+        1.8599999999999999,
+        0.248
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe2",
+       "shape": "box",
+       "at": [
+        2.179,
+        -2.307,
+        -2.4
+       ],
+       "size": [
+        0.3844,
+        0.22319999999999998,
+        0.682
+       ],
+       "color": "bad"
+      }
+     ]
+    },
+    {
+     "say": "I only said I'd update a report.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "desk",
+       "shape": "slab",
+       "at": [
+        0,
+        -1.6,
+        0
+       ],
+       "size": [
+        5.6,
+        0.35,
+        1.8
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "legL",
+       "shape": "box",
+       "at": [
+        -2.65,
+        -2.6,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        1.8,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "legR",
+       "shape": "box",
+       "at": [
+        2.65,
+        -2.6,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        1.8,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.2,
+        0.1,
+        0.1
+       ],
+       "size": [
+        3.1,
+        3.1,
+        3.1
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      },
+      {
+       "id": "page",
+       "shape": "code",
+       "at": [
+        1.45,
+        0.35,
+        0.1
+       ],
+       "size": [
+        2.5600000000000005,
+        2.304,
+        0.2
+       ],
+       "color": "base",
+       "lines": [
+        "MY REPORT",
+        "edit me",
+        "please"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "But it won't let me in. So, new password.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "desk",
+       "shape": "slab",
+       "at": [
+        0,
+        2.0,
+        0
+       ],
+       "size": [
+        5.6,
+        0.35,
+        1.8
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "legL",
+       "shape": "box",
+       "at": [
+        -2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "legR",
+       "shape": "box",
+       "at": [
+        2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.3,
+        -0.6,
+        0.4
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "flat"
+      },
+      {
+       "id": "page",
+       "shape": "code",
+       "at": [
+        1.15,
+        -0.1,
+        0.1
+       ],
+       "size": [
+        2.5600000000000005,
+        2.304,
+        0.2
+       ],
+       "color": "base",
+       "lines": [
+        "MY REPORT",
+        "REFUSED",
+        "403"
+       ]
+      },
+      {
+       "id": "p1",
+       "shape": "slab",
+       "at": [
+        1.15,
+        -2.1,
+        0.7
+       ],
+       "size": [
+        1.6,
+        0.5,
+        0.25
+       ],
+       "color": "bad",
+       "label": "•••••"
+      }
+     ]
+    },
+    {
+     "say": "Longer. No. Even longer. No. With feelings. No!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.45,
+        0.75,
+        0.3
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "angry"
+      },
+      {
+       "id": "page",
+       "shape": "code",
+       "at": [
+        1.3,
+        0.75,
+        0.1
+       ],
+       "size": [
+        2.5600000000000005,
+        2.304,
+        0.2
+       ],
+       "color": "base",
+       "lines": [
+        "MY REPORT",
+        "REFUSED",
+        "403"
+       ],
+       "fx": "shake"
+      },
+      {
+       "id": "p1",
+       "shape": "slab",
+       "at": [
+        0,
+        -1.05,
+        0.7
+       ],
+       "size": [
+        1.6,
+        0.5,
+        0.25
+       ],
+       "color": "bad",
+       "label": "•••••"
+      },
+      {
+       "id": "p2",
+       "shape": "slab",
+       "at": [
+        0,
+        -1.65,
+        0.7
+       ],
+       "size": [
+        2.1,
+        0.5,
+        0.25
+       ],
+       "color": "bad",
+       "label": "••••••••"
+      },
+      {
+       "id": "p3",
+       "shape": "slab",
+       "at": [
+        0,
+        -2.25,
+        0.7
+       ],
+       "size": [
+        2.6,
+        0.5,
+        0.25
+       ],
+       "color": "bad",
+       "label": "•••••••••••"
+      },
+      {
+       "id": "p4",
+       "shape": "slab",
+       "at": [
+        0,
+        -2.8499999999999996,
+        0.7
+       ],
+       "size": [
+        3.1,
+        0.5,
+        0.25
+       ],
+       "color": "bad",
+       "label": "••••••••••••••"
+      }
+     ]
+    },
+    {
+     "say": "Wait. Footsteps.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "desk",
+       "shape": "slab",
+       "at": [
+        0,
+        2.0,
+        0
+       ],
+       "size": [
+        5.6,
+        0.35,
+        1.8
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "legL",
+       "shape": "box",
+       "at": [
+        -2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "legR",
+       "shape": "box",
+       "at": [
+        2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.1,
+        -0.6
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "trouser1",
+       "shape": "box",
+       "at": [
+        0.6500000000000001,
+        -0.75,
+        0.75
+       ],
+       "size": [
+        0.42,
+        3.0,
+        0.4
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe1",
+       "shape": "box",
+       "at": [
+        0.6500000000000001,
+        -2.35,
+        1.1
+       ],
+       "size": [
+        0.62,
+        0.36,
+        1.1
+       ],
+       "color": "bad",
+       "fx": "shake"
+      },
+      {
+       "id": "trouser2",
+       "shape": "box",
+       "at": [
+        1.55,
+        -0.75,
+        0.75
+       ],
+       "size": [
+        0.42,
+        3.0,
+        0.4
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe2",
+       "shape": "box",
+       "at": [
+        1.55,
+        -2.35,
+        1.1
+       ],
+       "size": [
+        0.62,
+        0.36,
+        1.1
+       ],
+       "color": "bad",
+       "fx": "shake"
+      }
+     ],
+     "pause": 0.7
+    },
+    {
+     "say": "Hang on. That number. Four oh three.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "code",
+       "at": [
+        0.4,
+        0.7,
+        0.1
+       ],
+       "size": [
+        3.6799999999999997,
+        3.312,
+        0.2
+       ],
+       "color": "base",
+       "lines": [
+        "MY REPORT",
+        "REFUSED",
+        "403"
+       ],
+       "hot": [
+        2
+       ]
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.1,
+        -1.8,
+        1.0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Four oh one says unauthorized, but means sign in first.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "n1",
+       "shape": "number",
+       "at": [
+        0,
+        1.7,
+        0
+       ],
+       "size": [
+        2.0,
+        2.0,
+        0.1
+       ],
+       "color": "accent",
+       "value": 401
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.35,
+        -1.0,
+        -0.3
+       ],
+       "size": [
+        1.9,
+        3.2,
+        0.2
+       ],
+       "color": "accent",
+       "label": "SIGN IN"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.3,
+        -1.1,
+        0.4
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "say": "Four oh three means no access rights. And I've been making passwords!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "n3",
+       "shape": "number",
+       "at": [
+        0,
+        2.1,
+        0
+       ],
+       "size": [
+        1.9,
+        1.9,
+        0.1
+       ],
+       "color": "bad",
+       "value": 403
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        0.2,
+        0.2
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "sad"
+      },
+      {
+       "id": "p1",
+       "shape": "slab",
+       "at": [
+        0,
+        -1.25,
+        0.7
+       ],
+       "size": [
+        1.6,
+        0.5,
+        0.25
+       ],
+       "color": "dim",
+       "label": "•••••"
+      },
+      {
+       "id": "p2",
+       "shape": "slab",
+       "at": [
+        0,
+        -1.8,
+        0.7
+       ],
+       "size": [
+        2.1,
+        0.5,
+        0.25
+       ],
+       "color": "dim",
+       "label": "••••••••"
+      },
+      {
+       "id": "p3",
+       "shape": "slab",
+       "at": [
+        0,
+        -2.35,
+        0.7
+       ],
+       "size": [
+        2.6,
+        0.5,
+        0.25
+       ],
+       "color": "dim",
+       "label": "•••••••••••"
+      },
+      {
+       "id": "p4",
+       "shape": "slab",
+       "at": [
+        0,
+        -2.9000000000000004,
+        0.7
+       ],
+       "size": [
+        3.1,
+        0.5,
+        0.25
+       ],
+       "color": "dim",
+       "label": "••••••••••••••"
+      }
+     ]
+    },
+    {
+     "say": "So four oh one, sign in. Four oh three, ask for access.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "n1",
+       "shape": "number",
+       "at": [
+        -1.5,
+        1.9,
+        0
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.1
+       ],
+       "color": "accent",
+       "value": 401
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.45,
+        1.9,
+        0
+       ],
+       "size": [
+        2.7,
+        0.9,
+        0.25
+       ],
+       "color": "accent",
+       "label": "SIGN IN"
+      },
+      {
+       "id": "n3",
+       "shape": "number",
+       "at": [
+        -1.5,
+        0.6,
+        0
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.1
+       ],
+       "color": "bad",
+       "value": 403
+      },
+      {
+       "id": "do3",
+       "shape": "slab",
+       "at": [
+        1.45,
+        0.6,
+        0
+       ],
+       "size": [
+        2.7,
+        0.9,
+        0.25
+       ],
+       "color": "bad",
+       "label": "ASK FOR ACCESS"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.4,
+        0.4
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "smug"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "Oh. Hi. Is that the access form?",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "desk",
+       "shape": "slab",
+       "at": [
+        0,
+        2.0,
+        0
+       ],
+       "size": [
+        5.6,
+        0.35,
+        1.8
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "legL",
+       "shape": "box",
+       "at": [
+        -2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "legR",
+       "shape": "box",
+       "at": [
+        2.65,
+        -0.2999999999999998,
+        -0.4
+       ],
+       "size": [
+        0.25,
+        4.3,
+        0.3
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.35,
+        -0.9,
+        0.3
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      },
+      {
+       "id": "form",
+       "shape": "slab",
+       "at": [
+        1.15,
+        0.1,
+        0.9
+       ],
+       "size": [
+        2.4,
+        1.3,
+        0.1
+       ],
+       "color": "base",
+       "label": "ACCESS FORM",
+       "fx": "float"
+      },
+      {
+       "id": "trouser1",
+       "shape": "box",
+       "at": [
+        1.0725,
+        -0.8375000000000001,
+        -1.05
+       ],
+       "size": [
+        0.39899999999999997,
+        2.8499999999999996,
+        0.38
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe1",
+       "shape": "box",
+       "at": [
+        1.0725,
+        -2.3575,
+        -0.7
+       ],
+       "size": [
+        0.589,
+        0.34199999999999997,
+        1.045
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "trouser2",
+       "shape": "box",
+       "at": [
+        1.9275,
+        -0.8375000000000001,
+        -1.05
+       ],
+       "size": [
+        0.39899999999999997,
+        2.8499999999999996,
+        0.38
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "shoe2",
+       "shape": "box",
+       "at": [
+        1.9275,
+        -2.3575,
+        -0.7
+       ],
+       "size": [
+        0.589,
+        0.34199999999999997,
+        1.045
+       ],
+       "color": "bad"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "An API wants the client to authenticate before anything else. Which status says so?",
+    "options": [
+     "403",
+     "401",
+     "404"
+    ],
+    "answer": 1,
+    "why": "401 is named Unauthorized, but it means unauthenticated. 403 is the one for missing access rights."
+   }
+  },
+  {
+   "id": "2026-12-23-intern-3",
+   "type": "quiz",
+   "topic": "big-o-in-practice",
+   "lesson": "After this, he will know that len() on a list is O(1), because the list stores its own count.",
+   "hook": "Everyone nodded. Nobody knows.",
+   "caption": "The list keeps its own count. len just reads it.",
+   "claims": [
+    {
+     "text": "len() on a list is O(1), because the count is stored in the object.",
+     "fact": "F14"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Four hundred and eleven.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.35,
+        1.5,
+        0.3
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "flat"
+      },
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        0.95,
+        1.6,
+        0.2
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.1
+       ],
+       "color": "accent",
+       "value": 411
+      },
+      {
+       "id": "i0",
+       "shape": "box",
+       "at": [
+        -1.8,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i1",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i2",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i3",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i4",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i5",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i6",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i7",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i8",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent",
+       "fx": "pulse"
+      },
+      {
+       "id": "i9",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i10",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i11",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i12",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i13",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i14",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i15",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i16",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i17",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i18",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i19",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Four hundred and twelve.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.35,
+        1.5,
+        0.3
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "flat"
+      },
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        0.95,
+        1.6,
+        0.2
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.1
+       ],
+       "color": "accent",
+       "value": 412
+      },
+      {
+       "id": "i0",
+       "shape": "box",
+       "at": [
+        -1.8,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i1",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i2",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i3",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        0.08000000000000007,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i4",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i5",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i6",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i7",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -0.54,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i8",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i9",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent",
+       "fx": "pulse"
+      },
+      {
+       "id": "i10",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i11",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -1.16,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i12",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i13",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i14",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i15",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -1.7799999999999998,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i16",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i17",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i18",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i19",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -2.4,
+        0
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Somebody asked how long this list is. I volunteered.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "h0",
+       "shape": "ball",
+       "at": [
+        -2.1,
+        1.7,
+        -1.2
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b0",
+       "shape": "box",
+       "at": [
+        -2.1,
+        0.75,
+        -1.2
+       ],
+       "size": [
+        1.0,
+        0.95,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -0.7,
+        1.7,
+        -1.2
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -0.7,
+        0.75,
+        -1.2
+       ],
+       "size": [
+        1.0,
+        0.95,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        0.7,
+        1.7,
+        -1.2
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        0.7,
+        0.75,
+        -1.2
+       ],
+       "size": [
+        1.0,
+        0.95,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        2.1,
+        1.7,
+        -1.2
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        2.1,
+        0.75,
+        -1.2
+       ],
+       "size": [
+        1.0,
+        0.95,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "table",
+       "shape": "slab",
+       "at": [
+        0,
+        0.2,
+        -0.2
+       ],
+       "size": [
+        5.4,
+        0.3,
+        1.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.25,
+        0.8
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "say": "It's got a million items.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "n",
+       "shape": "number",
+       "at": [
+        0,
+        2.5,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.1
+       ],
+       "color": "accent",
+       "value": 1000000
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        1.2
+       ],
+       "size": [
+        1.6,
+        1.6,
+        1.6
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "i0",
+       "shape": "box",
+       "at": [
+        -1.8,
+        1.58,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i1",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        1.58,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i2",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        1.58,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i3",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        1.58,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i4",
+       "shape": "box",
+       "at": [
+        -1.8,
+        0.9599999999999999,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i5",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        0.9599999999999999,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i6",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        0.9599999999999999,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i7",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        0.9599999999999999,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i8",
+       "shape": "box",
+       "at": [
+        -1.8,
+        0.33999999999999997,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i9",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        0.33999999999999997,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "accent",
+       "fx": "pulse"
+      },
+      {
+       "id": "i10",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        0.33999999999999997,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i11",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        0.33999999999999997,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i12",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -0.28,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i13",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -0.28,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i14",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -0.28,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i15",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -0.28,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i16",
+       "shape": "box",
+       "at": [
+        -1.8,
+        -0.9,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i17",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        -0.9,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i18",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        -0.9,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i19",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        -0.9,
+        -0.6
+       ],
+       "size": [
+        0.95,
+        0.48,
+        0.5
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Everyone's just nodding. So, I'll ask.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "h0",
+       "shape": "ball",
+       "at": [
+        -2.8350000000000004,
+        1.5,
+        -0.3
+       ],
+       "size": [
+        1.1475,
+        1.1475,
+        1.1475
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b0",
+       "shape": "box",
+       "at": [
+        -2.8350000000000004,
+        0.21750000000000003,
+        -0.3
+       ],
+       "size": [
+        1.35,
+        1.2825,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -0.945,
+        1.5,
+        -0.3
+       ],
+       "size": [
+        1.1475,
+        1.1475,
+        1.1475
+       ],
+       "color": "accent",
+       "fx": "float"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -0.945,
+        0.21750000000000003,
+        -0.3
+       ],
+       "size": [
+        1.35,
+        1.2825,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        0.945,
+        1.5,
+        -0.3
+       ],
+       "size": [
+        1.1475,
+        1.1475,
+        1.1475
+       ],
+       "color": "base",
+       "fx": "float"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        0.945,
+        0.21750000000000003,
+        -0.3
+       ],
+       "size": [
+        1.35,
+        1.2825,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        2.8350000000000004,
+        1.5,
+        -0.3
+       ],
+       "size": [
+        1.1475,
+        1.1475,
+        1.1475
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        2.8350000000000004,
+        0.21750000000000003,
+        -0.3
+       ],
+       "size": [
+        1.35,
+        1.2825,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "table",
+       "shape": "slab",
+       "at": [
+        0,
+        -0.45,
+        0.5
+       ],
+       "size": [
+        7,
+        0.35,
+        1.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.75,
+        1.4
+       ],
+       "size": [
+        2.0,
+        2.0,
+        2.0
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "sad"
+      }
+     ],
+     "pause": 0.3
+    },
+    {
+     "say": "Does len walk through all of these too?",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "code",
+       "shape": "code",
+       "at": [
+        0,
+        2.2,
+        0.2
+       ],
+       "size": [
+        4.8,
+        1.3,
+        0.1
+       ],
+       "color": "base",
+       "lines": [
+        "len(items)"
+       ],
+       "hot": [
+        0
+       ]
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -0.8,
+        0.8
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "intern",
+       "mood": "shock"
+      },
+      {
+       "id": "i0",
+       "shape": "box",
+       "at": [
+        0.3,
+        0.20000000000000018,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i1",
+       "shape": "box",
+       "at": [
+        1.25,
+        0.20000000000000018,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i2",
+       "shape": "box",
+       "at": [
+        2.1999999999999997,
+        0.20000000000000018,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i3",
+       "shape": "box",
+       "at": [
+        0.3,
+        -0.6000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i4",
+       "shape": "box",
+       "at": [
+        1.25,
+        -0.6000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i5",
+       "shape": "box",
+       "at": [
+        2.1999999999999997,
+        -0.6000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i6",
+       "shape": "box",
+       "at": [
+        0.3,
+        -1.4000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i7",
+       "shape": "box",
+       "at": [
+        1.25,
+        -1.4000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i8",
+       "shape": "box",
+       "at": [
+        2.1999999999999997,
+        -1.4000000000000001,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i9",
+       "shape": "box",
+       "at": [
+        0.3,
+        -2.2,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i10",
+       "shape": "box",
+       "at": [
+        1.25,
+        -2.2,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "i11",
+       "shape": "box",
+       "at": [
+        2.1999999999999997,
+        -2.2,
+        -0.3
+       ],
+       "size": [
+        0.75,
+        0.6,
+        0.5
+       ],
+       "color": "base"
+      }
+     ]
+    }
+   ],
+   "quiz": {
+    "q": "len() on a list of a million items. How many does it walk through?",
+    "options": [
+     "Every item",
+     "None of them",
+     "Half of them",
+     "Only the newest ones"
+    ],
+    "answer": 1,
+    "why": "None. The list keeps its own count and len reads it, so it is O(1) at any length. The room says it knew that."
+   },
+   "recall": {
+    "q": "A dict grows from ten keys to a million. What happens to the cost of len()?",
+    "options": [
+     "It stays constant",
+     "It grows with the number of keys",
+     "It grows, but only logarithmically"
+    ],
+    "answer": 0,
+    "why": "Lists, dicts, sets and strings all store their count, so len() is O(1) on each."
+   }
+  }
+ ]
+}

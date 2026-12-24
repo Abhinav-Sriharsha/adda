@@ -1,0 +1,36 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-boardroom-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Rechecked after repair. Scene 11 now asks which comes first when the network splits, and the tiles price it the right way round: consistency first may mean no answer, availability first may mean an old answer. Matches F4 and F5.",
+    "The caption now teaches the same thing. The recall answer is right.",
+    "The dare, the snapped cable and the empty box still work, and dodging his own pick is clearly Boardroom."
+   ]
+  },
+  {
+   "id": "2026-12-23-boardroom-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "F14 holds: the split is by customer and the question is by day, so generally all four vaults, then merge. Quiz answer 2 and recall answer 0 are correct, and 'generally' is in the question and the caption. The caption shows only after he answers.",
+    "Opens mid-action on an empty vault, and 'Only until one has Friday orders' is a properly tempting wrong answer.",
+    "Optional, not blocking: in quiz.why, 'means paying this less often' is a touch firmer than the note. 'can mean paying this less often' matches F14 exactly."
+   ]
+  },
+  {
+   "id": "2026-12-23-boardroom-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Bhai's 'SQL is finished, it cannot scale!' is corrected in the very next line with replication and sharding (F2). 'Some of it does transactions, too' keeps F3 honest, and every recommendation stays a lean, not a ban. Recall answer 1 is correct.",
+    "Starts mid-fight, the lines interrupt each other, and each speaker is recognisable without a name. The last line pays off the argument."
+   ]
+  }
+ ]
+}

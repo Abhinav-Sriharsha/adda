@@ -1,0 +1,3652 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-bill-shock-1",
+   "type": "reel",
+   "topic": "scaling-and-its-cost",
+   "lesson": "After this, he will know that adding app servers can move the queue downstream, to a database that now handles more connections at once.",
+   "hook": "Ten servers. Cake. So why is it slow?",
+   "caption": "Find the queue before buying more doors.",
+   "claims": [
+    {
+     "text": "Adding app servers can move the problem downstream: the database then has to handle more connections at the same time.",
+     "fact": "F11"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Last line of the audit. \"Still slow.\"",
+     "dur": 2.7,
+     "objects": [
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2,
+        -1.3,
+        0.6
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      },
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.6,
+        -0.1,
+        0
+       ],
+       "size": [
+        3.4,
+        6.6,
+        0.1
+       ],
+       "color": "base",
+       "title": "Sockdrawer",
+       "rows": [
+        [
+         "App servers",
+         "10"
+        ],
+        [
+         "Cake",
+         "1"
+        ],
+        [
+         "small print",
+         "?"
+        ]
+       ],
+       "total": "Still slow"
+      }
+     ]
+    },
+    {
+     "say": "Sockdrawer. Made-up shop. Very long queue.",
+     "dur": 2.4,
+     "objects": [
+      {
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        0,
+        3.1,
+        0
+       ],
+       "size": [
+        5.4,
+        0.95,
+        0.4
+       ],
+       "color": "accent",
+       "label": "Sockdrawer"
+      },
+      {
+       "id": "q0",
+       "shape": "ball",
+       "at": [
+        -3.15,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q1",
+       "shape": "ball",
+       "at": [
+        -2.25,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q2",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q3",
+       "shape": "ball",
+       "at": [
+        -0.45,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q4",
+       "shape": "ball",
+       "at": [
+        0.45,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q5",
+       "shape": "ball",
+       "at": [
+        1.35,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q6",
+       "shape": "ball",
+       "at": [
+        2.25,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q7",
+       "shape": "ball",
+       "at": [
+        3.15,
+        1.9,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -0.8,
+        0.4,
+        0
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        0.8,
+        0.4,
+        0
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2,
+        -2.2,
+        0.6
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2,
+        -2.4,
+        -1
+       ],
+       "size": [
+        1.1,
+        0.8,
+        1.1
+       ],
+       "color": "dim"
+      }
+     ]
+    },
+    {
+     "say": "App servers: were two, now ten.",
+     "dur": 2.4,
+     "objects": [
+      {
+       "id": "count",
+       "shape": "number",
+       "at": [
+        0,
+        3.1,
+        0
+       ],
+       "size": [
+        1,
+        1.3,
+        1
+       ],
+       "color": "accent",
+       "value": 10
+      },
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        1.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        -1.45,
+        1.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s2",
+       "shape": "box",
+       "at": [
+        0.0,
+        1.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "box",
+       "at": [
+        1.45,
+        1.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s4",
+       "shape": "box",
+       "at": [
+        2.9,
+        1.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s5",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s6",
+       "shape": "box",
+       "at": [
+        -1.45,
+        0.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s7",
+       "shape": "box",
+       "at": [
+        0.0,
+        0.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s8",
+       "shape": "box",
+       "at": [
+        1.45,
+        0.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s9",
+       "shape": "box",
+       "at": [
+        2.9,
+        0.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2,
+        -2.2,
+        0.6
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2,
+        -2.4,
+        -1
+       ],
+       "size": [
+        1.1,
+        0.8,
+        1.1
+       ],
+       "color": "dim"
+      }
+     ]
+    },
+    {
+     "say": "Approved. Installed. Celebrated with cake.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "cake0",
+       "shape": "disk",
+       "at": [
+        1.3,
+        -1.9,
+        0
+       ],
+       "size": [
+        3.4,
+        1.2,
+        3.4
+       ],
+       "color": "base"
+      },
+      {
+       "id": "cake1",
+       "shape": "disk",
+       "at": [
+        1.3,
+        -0.8,
+        0
+       ],
+       "size": [
+        2.3,
+        1,
+        2.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "cherry",
+       "shape": "ball",
+       "at": [
+        1.3,
+        0.05,
+        0
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "fx": "float"
+      },
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        -1.45,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s2",
+       "shape": "box",
+       "at": [
+        0.0,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "box",
+       "at": [
+        1.45,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s4",
+       "shape": "box",
+       "at": [
+        2.9,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s5",
+       "shape": "box",
+       "at": [
+        -2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s6",
+       "shape": "box",
+       "at": [
+        -1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s7",
+       "shape": "box",
+       "at": [
+        0.0,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s8",
+       "shape": "box",
+       "at": [
+        1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s9",
+       "shape": "box",
+       "at": [
+        2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2,
+        -1.7,
+        0.6
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "The cake's also on here.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.3,
+        0.1,
+        0
+       ],
+       "size": [
+        4,
+        5.6,
+        0.1
+       ],
+       "color": "base",
+       "fx": "pulse",
+       "title": "Sockdrawer",
+       "rows": [
+        [
+         "App servers",
+         "10"
+        ],
+        [
+         "Cake",
+         "1"
+        ]
+       ]
+      },
+      {
+       "id": "cherry",
+       "shape": "ball",
+       "at": [
+        -2.4,
+        1.9,
+        0.3
+       ],
+       "size": [
+        1,
+        1,
+        1
+       ],
+       "color": "bad",
+       "fx": "float"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.2,
+        -1.5,
+        0.6
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Still slow. The owner wants ten more.",
+     "dur": 2.7,
+     "objects": [
+      {
+       "id": "q0",
+       "shape": "ball",
+       "at": [
+        -3.15,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "fx": "shake"
+      },
+      {
+       "id": "q1",
+       "shape": "ball",
+       "at": [
+        -2.25,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q2",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q3",
+       "shape": "ball",
+       "at": [
+        -0.45,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q4",
+       "shape": "ball",
+       "at": [
+        0.45,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q5",
+       "shape": "ball",
+       "at": [
+        1.35,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q6",
+       "shape": "ball",
+       "at": [
+        2.25,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q7",
+       "shape": "ball",
+       "at": [
+        3.15,
+        3.3,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        -1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s2",
+       "shape": "box",
+       "at": [
+        0.0,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "box",
+       "at": [
+        1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s4",
+       "shape": "box",
+       "at": [
+        2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s5",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.85,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s6",
+       "shape": "box",
+       "at": [
+        -1.45,
+        0.85,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s7",
+       "shape": "box",
+       "at": [
+        0.0,
+        0.85,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s8",
+       "shape": "box",
+       "at": [
+        1.45,
+        0.85,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s9",
+       "shape": "box",
+       "at": [
+        2.9,
+        0.85,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "more",
+       "shape": "number",
+       "at": [
+        1.9,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        1,
+        1.7,
+        1
+       ],
+       "color": "accent",
+       "fx": "pulse",
+       "value": 10,
+       "prefix": "+",
+       "suffix": "?"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -1.5,
+        0.6
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "No. Nobody read this line.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -0.9,
+        1
+       ],
+       "size": [
+        4.6,
+        4.6,
+        4.6
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "angry"
+      },
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.7,
+        0.2,
+        0
+       ],
+       "size": [
+        3.6,
+        5.6,
+        0.1
+       ],
+       "color": "base",
+       "fx": "shake",
+       "title": "Sockdrawer",
+       "rows": [
+        [
+         "App servers",
+         "10"
+        ],
+        [
+         "Cake",
+         "1"
+        ],
+        [
+         "small print",
+         "?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "say": "Database. Quantity, one.",
+     "dur": 1.4,
+     "objects": [
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        0.7,
+        0.4,
+        0
+       ],
+       "size": [
+        4.4,
+        3.2,
+        4.4
+       ],
+       "color": "accent",
+       "label": "Database x1",
+       "fx": "pulse"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.6,
+        -2.2,
+        0.6
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ],
+     "pause": 0.8
+    },
+    {
+     "say": "Ten servers, all opening connections to it, at once.",
+     "dur": 3.4,
+     "objects": [
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        -1.45,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s2",
+       "shape": "box",
+       "at": [
+        0.0,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "box",
+       "at": [
+        1.45,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s4",
+       "shape": "box",
+       "at": [
+        2.9,
+        3.05,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s5",
+       "shape": "box",
+       "at": [
+        -2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s6",
+       "shape": "box",
+       "at": [
+        -1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s7",
+       "shape": "box",
+       "at": [
+        0.0,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s8",
+       "shape": "box",
+       "at": [
+        1.45,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s9",
+       "shape": "box",
+       "at": [
+        2.9,
+        1.95,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        0,
+        -1.5,
+        0
+       ],
+       "size": [
+        3.5,
+        1.8,
+        2.6
+       ],
+       "color": "bad",
+       "label": "Database",
+       "fx": "shake"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -3,
+        -2.3,
+        0.6
+       ],
+       "size": [
+        2.2,
+        2.2,
+        2.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "shock"
+      }
+     ],
+     "links": [
+      {
+       "from": "s0",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s1",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s2",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s3",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s4",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s5",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s6",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s7",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s8",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      },
+      {
+       "from": "s9",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      }
+     ]
+    },
+    {
+     "say": "They didn't remove the queue. They moved it.",
+     "dur": 3.0,
+     "objects": [
+      {
+       "id": "s0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        3.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s1",
+       "shape": "box",
+       "at": [
+        -1.45,
+        3.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s2",
+       "shape": "box",
+       "at": [
+        0.0,
+        3.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s3",
+       "shape": "box",
+       "at": [
+        1.45,
+        3.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s4",
+       "shape": "box",
+       "at": [
+        2.9,
+        3.45,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s5",
+       "shape": "box",
+       "at": [
+        -2.9,
+        2.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s6",
+       "shape": "box",
+       "at": [
+        -1.45,
+        2.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s7",
+       "shape": "box",
+       "at": [
+        0.0,
+        2.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s8",
+       "shape": "box",
+       "at": [
+        1.45,
+        2.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "s9",
+       "shape": "box",
+       "at": [
+        2.9,
+        2.35,
+        0
+       ],
+       "size": [
+        1.05,
+        0.85,
+        0.7
+       ],
+       "color": "good"
+      },
+      {
+       "id": "q0",
+       "shape": "ball",
+       "at": [
+        -3.15,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad",
+       "fx": "shake"
+      },
+      {
+       "id": "q1",
+       "shape": "ball",
+       "at": [
+        -2.25,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q2",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q3",
+       "shape": "ball",
+       "at": [
+        -0.45,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q4",
+       "shape": "ball",
+       "at": [
+        0.45,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q5",
+       "shape": "ball",
+       "at": [
+        1.35,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q6",
+       "shape": "ball",
+       "at": [
+        2.25,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q7",
+       "shape": "ball",
+       "at": [
+        3.15,
+        0.7,
+        0.2
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1,
+        -1.7,
+        0
+       ],
+       "size": [
+        3.5,
+        1.9,
+        2.6
+       ],
+       "color": "bad",
+       "label": "Database"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.4,
+        -1.9,
+        0.6
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "More servers can do that. Find the queue before buying more doors.",
+     "dur": 4.4,
+     "objects": [
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        1.7,
+        1.1,
+        -0.5
+       ],
+       "size": [
+        3.5,
+        1.8,
+        2.6
+       ],
+       "color": "bad",
+       "label": "Database"
+      },
+      {
+       "id": "q0",
+       "shape": "ball",
+       "at": [
+        -3.1,
+        2.7,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q1",
+       "shape": "ball",
+       "at": [
+        -2.48,
+        2.58,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q2",
+       "shape": "ball",
+       "at": [
+        -1.86,
+        2.46,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q3",
+       "shape": "ball",
+       "at": [
+        -1.24,
+        2.34,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q4",
+       "shape": "ball",
+       "at": [
+        -0.62,
+        2.22,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "q5",
+       "shape": "ball",
+       "at": [
+        0.0,
+        2.1,
+        0.2
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.3,
+        -1.4,
+        0.6
+       ],
+       "size": [
+        4.2,
+        4.2,
+        4.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Stamped. The ink is extra.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2,
+        -1.3,
+        0.6
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "smug"
+      },
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.6,
+        -0.1,
+        0
+       ],
+       "size": [
+        3.4,
+        6.6,
+        0.1
+       ],
+       "color": "base",
+       "title": "Sockdrawer",
+       "rows": [
+        [
+         "Cake",
+         "1"
+        ],
+        [
+         "Database",
+         "1"
+        ],
+        [
+         "Ink",
+         "1"
+        ]
+       ],
+       "total": "Still slow"
+      },
+      {
+       "id": "stamp",
+       "shape": "slab",
+       "at": [
+        1.6,
+        -1.72,
+        0.3
+       ],
+       "size": [
+        2.6,
+        0.65,
+        0.2
+       ],
+       "color": "bad",
+       "label": "AUDITED",
+       "fx": "pulse"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "You go from 3 app servers to 12 and requests still crawl. What do you check first?",
+    "options": [
+     "Whether 12 is still too few app servers",
+     "Whether the shared database is swamped with connections",
+     "Whether the app servers need bigger machines"
+    ],
+    "answer": 1,
+    "why": "More app servers can push the problem downstream, where the database has to handle more connections at once. Find the queue before adding more."
+   }
+  },
+  {
+   "id": "2026-12-23-bill-shock-2",
+   "type": "reel",
+   "topic": "scaling-and-its-cost",
+   "lesson": "After this, he will know that a single load balancer is itself a single point of failure, and that running several reduces the risk but adds complexity.",
+   "hook": "Four healthy servers. Nobody can get in.",
+   "caption": "One load balancer in front of everything is a single point of failure.",
+   "claims": [
+    {
+     "text": "A load balancer helps remove the single point of failure behind it, but a single load balancer is a new one itself.",
+     "fact": "F9"
+    },
+    {
+     "text": "Running several load balancers reduces that risk but adds more complexity.",
+     "fact": "F9"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Okay. That was me.",
+     "dur": 1.7,
+     "objects": [
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.2,
+        0.6
+       ],
+       "size": [
+        4.4,
+        4.4,
+        4.4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "shock"
+      },
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.3,
+        -1
+       ],
+       "size": [
+        1.5,
+        1.9,
+        0.3
+       ],
+       "color": "accent",
+       "fx": "shake"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.3,
+        -1
+       ],
+       "size": [
+        1.5,
+        1.9,
+        0.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.3,
+        -1
+       ],
+       "size": [
+        1.5,
+        1.9,
+        0.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.3,
+        -1
+       ],
+       "size": [
+        1.5,
+        1.9,
+        0.3
+       ],
+       "color": "accent",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "say": "Lampadaire, a lamp shop I made up.",
+     "dur": 2.7,
+     "objects": [
+      {
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        0,
+        3.1,
+        0
+       ],
+       "size": [
+        5.6,
+        0.9,
+        0.4
+       ],
+       "color": "accent",
+       "label": "Lampadaire"
+      },
+      {
+       "id": "b0",
+       "shape": "ball",
+       "at": [
+        -2.85,
+        1.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "b1",
+       "shape": "ball",
+       "at": [
+        -0.95,
+        1.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "b2",
+       "shape": "ball",
+       "at": [
+        0.95,
+        1.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "b3",
+       "shape": "ball",
+       "at": [
+        2.85,
+        1.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        0.5,
+        0
+       ],
+       "size": [
+        0.18,
+        1.7,
+        0.18
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        0.5,
+        0
+       ],
+       "size": [
+        0.18,
+        1.7,
+        0.18
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        0.5,
+        0
+       ],
+       "size": [
+        0.18,
+        1.7,
+        0.18
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        0.5,
+        0
+       ],
+       "size": [
+        0.18,
+        1.7,
+        0.18
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0.6
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Four servers, so one could fail.",
+     "dur": 2.4,
+     "objects": [
+      {
+       "id": "b0",
+       "shape": "ball",
+       "at": [
+        -2.85,
+        3,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b1",
+       "shape": "ball",
+       "at": [
+        -0.95,
+        3,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b2",
+       "shape": "ball",
+       "at": [
+        0.95,
+        3,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b3",
+       "shape": "ball",
+       "at": [
+        2.85,
+        3,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        1.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        1.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        1.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        1.6,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "bad",
+       "fx": "collapse"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.2,
+        -1.4,
+        0.6
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "smug"
+      }
+     ]
+    },
+    {
+     "say": "One load balancer. Two felt like luxury.",
+     "dur": 2.7,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.8,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        0,
+        0.7,
+        0
+       ],
+       "size": [
+        3.6,
+        0.9,
+        0.6
+       ],
+       "color": "accent",
+       "label": "Load balancer",
+       "fx": "pulse"
+      },
+      {
+       "id": "lb2",
+       "shape": "slab",
+       "at": [
+        2.2,
+        -1.4,
+        0
+       ],
+       "size": [
+        2.4,
+        0.7,
+        0.5
+       ],
+       "color": "dim",
+       "label": "Luxury"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.8,
+        0.6
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "smug"
+      }
+     ],
+     "links": [
+      {
+       "from": "lb",
+       "to": "v0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v3",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "I framed the receipt.",
+     "dur": 1.7,
+     "objects": [
+      {
+       "id": "frame",
+       "shape": "slab",
+       "at": [
+        1.3,
+        0.5,
+        -0.3
+       ],
+       "size": [
+        4.3,
+        5.3,
+        0.2
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.3,
+        0.5,
+        0
+       ],
+       "size": [
+        3.7,
+        4.7,
+        0.1
+       ],
+       "color": "base",
+       "title": "Lampadaire",
+       "rows": [
+        [
+         "Servers",
+         "4"
+        ],
+        [
+         "Load balancer",
+         "1"
+        ]
+       ]
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.2,
+        -1.6,
+        0.6
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "say": "Health checks: fine, fine, fine. Fine.",
+     "dur": 2.4,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.5,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good",
+       "label": "Fine"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.5,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good",
+       "label": "Fine"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.5,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good",
+       "label": "Fine"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.5,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good",
+       "label": "Fine",
+       "fx": "pulse"
+      },
+      {
+       "id": "b0",
+       "shape": "ball",
+       "at": [
+        -2.85,
+        3.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b1",
+       "shape": "ball",
+       "at": [
+        -0.95,
+        3.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b2",
+       "shape": "ball",
+       "at": [
+        0.95,
+        3.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b3",
+       "shape": "ball",
+       "at": [
+        2.85,
+        3.7,
+        0
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "good"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.2,
+        0.6
+       ],
+       "size": [
+        4,
+        4,
+        4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Nobody can reach them.",
+     "dur": 1.7,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        0,
+        0.8,
+        0
+       ],
+       "size": [
+        3.6,
+        0.9,
+        0.6
+       ],
+       "color": "bad",
+       "label": "Load balancer",
+       "fx": "shake"
+      },
+      {
+       "id": "p0",
+       "shape": "ball",
+       "at": [
+        -2,
+        -1,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "p1",
+       "shape": "ball",
+       "at": [
+        -0.7,
+        -1,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "p2",
+       "shape": "ball",
+       "at": [
+        0.7,
+        -1,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "p3",
+       "shape": "ball",
+       "at": [
+        2,
+        -1,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.6,
+        -2.6,
+        0.6
+       ],
+       "size": [
+        2,
+        2,
+        2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "shock"
+      }
+     ],
+     "links": [
+      {
+       "from": "p0",
+       "to": "lb",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "p1",
+       "to": "lb",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "p2",
+       "to": "lb",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "p3",
+       "to": "lb",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "lb",
+       "to": "v0",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "lb",
+       "to": "v1",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "lb",
+       "to": "v2",
+       "flow": true,
+       "state": "dead"
+      },
+      {
+       "from": "lb",
+       "to": "v3",
+       "flow": true,
+       "state": "dead"
+      }
+     ]
+    },
+    {
+     "say": "Everything went through one box. The one I saved on.",
+     "dur": 3.7,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        0.9,
+        0.5,
+        1
+       ],
+       "size": [
+        4,
+        1.2,
+        0.8
+       ],
+       "color": "bad",
+       "fx": "collapse"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -1.5,
+        0.6
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "sad"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "So I'm buying a second.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        -1.8,
+        0.9,
+        0
+       ],
+       "size": [
+        2.7,
+        0.9,
+        0.6
+       ],
+       "color": "good",
+       "label": "Balancer 1"
+      },
+      {
+       "id": "lb2",
+       "shape": "slab",
+       "at": [
+        1.8,
+        0.9,
+        0
+       ],
+       "size": [
+        2.7,
+        0.9,
+        0.6
+       ],
+       "color": "good",
+       "label": "Balancer 2",
+       "fx": "pulse"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.6,
+        0.6
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "sad"
+      }
+     ],
+     "links": [
+      {
+       "from": "lb",
+       "to": "v0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb",
+       "to": "v3",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v3",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "And a new line: complexity.",
+     "dur": 2.1,
+     "objects": [
+      {
+       "id": "paper",
+       "shape": "bill",
+       "at": [
+        1.4,
+        0.3,
+        0
+       ],
+       "size": [
+        4.2,
+        5.4,
+        0.1
+       ],
+       "color": "base",
+       "fx": "pulse",
+       "title": "Lampadaire",
+       "rows": [
+        [
+         "Servers",
+         "4"
+        ],
+        [
+         "Load balancer",
+         "2"
+        ],
+        [
+         "Complexity",
+         "new"
+        ]
+       ]
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -2.2,
+        -1.6,
+        0.6
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "shock"
+      }
+     ]
+    },
+    {
+     "say": "One is a single point of failure. Several reduce the risk.",
+     "dur": 4.0,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        -2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        -0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.95,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        2.85,
+        2.9,
+        0
+       ],
+       "size": [
+        1.35,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        1.1,
+        -0.5
+       ],
+       "size": [
+        2,
+        0.8,
+        0.6
+       ],
+       "color": "bad",
+       "fx": "collapse"
+      },
+      {
+       "id": "lb2",
+       "shape": "slab",
+       "at": [
+        1.8,
+        0.9,
+        0
+       ],
+       "size": [
+        2.7,
+        0.9,
+        0.6
+       ],
+       "color": "good",
+       "label": "Balancer 2"
+      },
+      {
+       "id": "p0",
+       "shape": "ball",
+       "at": [
+        0.1,
+        -0.7,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "base"
+      },
+      {
+       "id": "p1",
+       "shape": "ball",
+       "at": [
+        1,
+        -0.7,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "base"
+      },
+      {
+       "id": "p2",
+       "shape": "ball",
+       "at": [
+        1.9,
+        -0.7,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "base"
+      },
+      {
+       "id": "p3",
+       "shape": "ball",
+       "at": [
+        2.8,
+        -0.7,
+        0
+       ],
+       "size": [
+        0.65,
+        0.65,
+        0.65
+       ],
+       "color": "base"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -2.1,
+        0.6
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "lb2",
+       "to": "v0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v1",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "lb2",
+       "to": "v3",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "p0",
+       "to": "lb2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "p1",
+       "to": "lb2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "p2",
+       "to": "lb2",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "p3",
+       "to": "lb2",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "The cheapest line was holding up the others.",
+     "dur": 3.0,
+     "objects": [
+      {
+       "id": "v0",
+       "shape": "box",
+       "at": [
+        0.6,
+        0.55,
+        0
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v1",
+       "shape": "box",
+       "at": [
+        1.8,
+        0.55,
+        0
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v2",
+       "shape": "box",
+       "at": [
+        0.6,
+        1.75,
+        0
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "v3",
+       "shape": "box",
+       "at": [
+        1.8,
+        1.75,
+        0
+       ],
+       "size": [
+        1.1,
+        1.1,
+        0.8
+       ],
+       "color": "good"
+      },
+      {
+       "id": "lb",
+       "shape": "slab",
+       "at": [
+        1.2,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.6,
+        0.9,
+        0.6
+       ],
+       "color": "bad",
+       "label": "Balancer x1",
+       "fx": "shake"
+      },
+      {
+       "id": "bill",
+       "shape": "hero",
+       "at": [
+        -1.6,
+        -0.9,
+        0.6
+       ],
+       "size": [
+        4,
+        4,
+        4
+       ],
+       "color": "base",
+       "who": "bill-shock",
+       "mood": "flat"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "Six app servers sit behind one load balancer. Which single failure can cut off every user?",
+    "options": [
+     "The load balancer",
+     "Any one app server",
+     "None, because there are six servers"
+    ],
+    "answer": 0,
+    "why": "Spare servers cover each other, but all traffic passes through the one load balancer. Several reduce that risk and add complexity."
+   }
+  },
+  {
+   "id": "2026-12-23-bill-shock-3",
+   "type": "thread",
+   "topic": "sql-or-nosql-and-consistency",
+   "lesson": "After this, he will know that with asynchronous replication a crash can lose committed writes the replica never received, and that synchronous replication closes most of that gap by making commits wait longer.",
+   "hook": "Paid. Committed. Gone. Who did it?",
+   "caption": "A replica is a copy that may be slightly behind.",
+   "claims": [
+    {
+     "text": "PostgreSQL streaming replication is asynchronous by default, so if the primary crashes, committed writes that were not yet copied may be lost.",
+     "fact": "F10"
+    },
+    {
+     "text": "Synchronous replication closes most of that gap but makes commits wait longer.",
+     "fact": "F10"
+    },
+    {
+     "text": "If the primary goes down, a replica can be promoted to take its place.",
+     "fact": "F6"
+    }
+   ],
+   "with": [
+    "priya"
+   ],
+   "thread": [
+    {
+     "by": "priya",
+     "text": "Three paid orders. The database we have now has never heard of them.",
+     "mood": "angry"
+    },
+    {
+     "by": "bill-shock",
+     "text": "Not my crime. One replica, paid in full.",
+     "mood": "smug"
+    },
+    {
+     "by": "priya",
+     "text": "You bought a replica. For a made-up flower shop. Fine. Which setting?",
+     "mood": "shock"
+    },
+    {
+     "by": "bill-shock",
+     "text": "PostgreSQL's default. It was free.",
+     "mood": "happy"
+    },
+    {
+     "by": "priya",
+     "text": "It's asynchronous. The primary crashed before three committed writes were copied. Then we promoted your replica.",
+     "mood": "smug"
+    },
+    {
+     "by": "bill-shock",
+     "text": "Committed, and still gone? What does synchronous cost?",
+     "mood": "shock"
+    },
+    {
+     "by": "priya",
+     "text": "Commits wait longer.",
+     "mood": "flat"
+    },
+    {
+     "by": "bill-shock",
+     "text": "So a replica can be slightly behind, and closing most of that gap costs waiting. Keeping the receipt.",
+     "mood": "sad"
+    }
+   ],
+   "recall": {
+    "q": "The primary crashes just after a commit. Replication is asynchronous. Is that write safe on the replica?",
+    "options": [
+     "Yes, commit means every copy has it",
+     "Yes, once the replica is promoted",
+     "Not necessarily, it may not have been copied yet"
+    ],
+    "answer": 2,
+    "why": "Asynchronous replication does not wait for the copy, so a crash can lose committed writes. Synchronous closes most of that gap, but commits wait longer."
+   }
+  }
+ ]
+}

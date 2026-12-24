@@ -10,7 +10,9 @@ OUT, INDEX = ROOT / "audio", ROOT / "audio/index.json"
 
 def spoken(text):
     text = re.sub(r"\bO\((.+?)\)", lambda m: "O of " + m.group(1), text)
-    for a, b in ((r"\blog n\b", "log en"), (r"\bn\^2\b", "n squared"), (r"\bSQL\b", "sequel"), (r"\bNoSQL\b", "no sequel"), (r"(\d+)x\b", r"\1 times")):
+    for a, b in ((r"\blog n\b", "log en"), (r"\bn\^2\b", "n squared"), (r"\bPostgreSQL\b", "Postgres"), (r"\bMySQL\b", "my sequel"), (r"\bSQL\b", "sequel"),
+                 (r"(?i)\bidempotent\b", "eye dem potent"), (r"(?i)\bidempotency\b", "eye dem potency"), (r"(?i)\basync\b", "asynchronous"), (r"(?i)\bamortized\b", "ammer tized"),
+                 (r"\b([1-5])0([1-9])\b(?![,.]\d)", r"\1 oh \2"), (r"\b(\d):0([1-9])\b", r"\1 oh \2"), (r"\b(\d+):(\d\d)\b", r"\1 \2"), (r"\bNoSQL\b", "no sequel"), (r"(\d+)x\b", r"\1 times")):
         text = re.sub(a, b, text)
     return text.replace("->", " to ").replace("_", " ").strip()
 

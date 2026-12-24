@@ -1,0 +1,2533 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-larry-1",
+   "topic": "http-and-connections",
+   "type": "reel",
+   "lesson": "After this, he will know that the first HTTP had only GET, no headers and no status codes, so an error was just a page, and why a status code on the front is better.",
+   "hook": "How did anyone know it had failed?",
+   "caption": "The first HTTP sent errors as a page. A status code tells you before you read it.",
+   "claims": [
+    {
+     "text": "The first HTTP, later called 0.9, had only GET, no headers and no status codes",
+     "fact": "F8"
+    },
+    {
+     "text": "Errors came back as a page describing the problem",
+     "fact": "F8"
+    },
+    {
+     "text": "Codes starting with 4 are client errors, codes starting with 5 are server errors",
+     "fact": "F6"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "It says there's been a problem. Politely.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.5,
+        -0.8,
+        0.5
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        1.6,
+        -0.3,
+        0
+       ],
+       "size": [
+        2.5,
+        3.2,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": [
+        [
+         "There has been"
+        ],
+        [
+         "a problem."
+        ]
+       ]
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        0,
+        2.5,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base",
+       "fx": "pulse"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        0,
+        2.92,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        0,
+        3.25,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "This came from the first HTTP. One door. One word. GET.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "smug"
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.5,
+        0,
+        -0.5
+       ],
+       "size": [
+        2.9120000000000004,
+        5.2,
+        0.2
+       ],
+       "color": "base",
+       "label": "HTTP 0.9"
+      },
+      {
+       "id": "knob",
+       "shape": "ball",
+       "at": [
+        0.46,
+        -1.2,
+        -0.25
+       ],
+       "size": [
+        0.26,
+        0.26,
+        0.26
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "get",
+       "shape": "box",
+       "at": [
+        -0.7,
+        0.9,
+        0.6
+       ],
+       "size": [
+        1.3,
+        0.7,
+        0.3
+       ],
+       "color": "accent",
+       "label": "GET",
+       "fx": "pulse"
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2,
+        2.4,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2,
+        2.82,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2,
+        3.15,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "No headers. You just hoped.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.2,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        1.7,
+        0,
+        -0.5
+       ],
+       "size": [
+        2.9120000000000004,
+        5.2,
+        0.2
+       ],
+       "color": "base",
+       "fx": "shake"
+      },
+      {
+       "id": "knob",
+       "shape": "ball",
+       "at": [
+        0.6599999999999999,
+        -0.1,
+        -0.25
+       ],
+       "size": [
+        0.26,
+        0.26,
+        0.26
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "get",
+       "shape": "box",
+       "at": [
+        1.7,
+        0.4,
+        -0.1
+       ],
+       "size": [
+        0.8,
+        0.45,
+        0.3
+       ],
+       "color": "accent",
+       "label": "GET"
+      },
+      {
+       "id": "hdr",
+       "shape": "box",
+       "at": [
+        -2.6,
+        0.5,
+        0
+       ],
+       "size": [
+        1.6,
+        0.7,
+        0.3
+       ],
+       "color": "bad",
+       "label": "headers",
+       "fx": "collapse"
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2,
+        2.4,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2,
+        2.82,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2,
+        3.15,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Then a page slid out! I was delighted.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2,
+        -1,
+        0.5
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "happy",
+       "fx": "float"
+      },
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        2,
+        0.4,
+        -0.5
+       ],
+       "size": [
+        2.8000000000000003,
+        5,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "knob",
+       "shape": "ball",
+       "at": [
+        1.0,
+        0.30000000000000004,
+        -0.25
+       ],
+       "size": [
+        0.26,
+        0.26,
+        0.26
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        0.6,
+        -1.3,
+        0.7
+       ],
+       "size": [
+        1.9,
+        2.3,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": []
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2,
+        2.6,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2,
+        3.02,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2,
+        3.35,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "The page was the error.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.9,
+        -2.2,
+        0.5
+       ],
+       "size": [
+        1.5,
+        1.5,
+        1.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "shock"
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        0.7,
+        0,
+        1
+       ],
+       "size": [
+        4.6,
+        5.6,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": [
+        [
+         "There has been"
+        ],
+        [
+         "a problem."
+        ]
+       ],
+       "fx": "shake"
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2.9,
+        2.2,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2.9,
+        2.62,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2.9,
+        2.95,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 1
+    },
+    {
+     "say": "No code. No number. The envelope told you nothing.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.5,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "sad"
+      },
+      {
+       "id": "env",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        2.6,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "flap",
+       "shape": "box",
+       "at": [
+        1.3,
+        0.35,
+        1.1
+       ],
+       "size": [
+        3.8,
+        0.08,
+        0.1
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "q",
+       "shape": "box",
+       "at": [
+        1.3,
+        -0.8,
+        1.2
+       ],
+       "size": [
+        2,
+        0.9,
+        0.1
+       ],
+       "color": "bad",
+       "label": "no code",
+       "fx": "pulse"
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        1.3,
+        1.4,
+        0.3
+       ],
+       "size": [
+        2.6,
+        2.4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": []
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2.6,
+        2.4,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2.6,
+        2.82,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2.6,
+        3.15,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Today's reply wears a number on the front.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.5,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "env",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        2.6,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "flap",
+       "shape": "box",
+       "at": [
+        1.3,
+        0.35,
+        1.1
+       ],
+       "size": [
+        3.8,
+        0.08,
+        0.1
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "num",
+       "shape": "number",
+       "at": [
+        1.3,
+        -0.75,
+        1.3
+       ],
+       "size": [
+        2,
+        1.2,
+        0.1
+       ],
+       "color": "bad",
+       "value": 404
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        1.3,
+        1.4,
+        0.3
+       ],
+       "size": [
+        2.6,
+        2.4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": []
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2.6,
+        2.4,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2.6,
+        2.82,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2.6,
+        3.15,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "Starts with four, your side. Starts with five, theirs.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1.5,
+        0.5
+       ],
+       "size": [
+        2.3,
+        2.3,
+        2.3
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "num",
+       "shape": "number",
+       "at": [
+        -1.9,
+        0.8,
+        1
+       ],
+       "size": [
+        2,
+        1,
+        0.1
+       ],
+       "color": "bad",
+       "value": 404
+      },
+      {
+       "id": "num5",
+       "shape": "number",
+       "at": [
+        1.9,
+        0.8,
+        1
+       ],
+       "size": [
+        2,
+        1,
+        0.1
+       ],
+       "color": "accent",
+       "value": 500
+      },
+      {
+       "id": "srv",
+       "shape": "box",
+       "at": [
+        1.9,
+        -1.5,
+        0
+       ],
+       "size": [
+        1.9,
+        1.9,
+        1.2
+       ],
+       "color": "accent",
+       "label": "server",
+       "fx": "shake"
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        0,
+        2.9,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        0,
+        3.32,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        0,
+        3.65,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "You know how it went before you read a word.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.3,
+        -1.5,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "sad"
+      },
+      {
+       "id": "num",
+       "shape": "number",
+       "at": [
+        0.5,
+        1,
+        1.4
+       ],
+       "size": [
+        4,
+        2.3,
+        0.1
+       ],
+       "color": "bad",
+       "value": 404
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        1.4,
+        -1.7,
+        -0.3
+       ],
+       "size": [
+        1.8,
+        2,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": []
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        -2.6,
+        2.7,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "base"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        -2.6,
+        3.12,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        -2.6,
+        3.45,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "Fine. It's better. Good night.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.2,
+        -0.7,
+        0.5
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "angry"
+      },
+      {
+       "id": "page",
+       "shape": "bill",
+       "at": [
+        1.7,
+        -0.7,
+        0
+       ],
+       "size": [
+        2,
+        2.4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Dear visitor",
+       "rows": []
+      },
+      {
+       "id": "num",
+       "shape": "number",
+       "at": [
+        1.7,
+        1.3,
+        0.6
+       ],
+       "size": [
+        2,
+        0.9,
+        0.1
+       ],
+       "color": "bad",
+       "value": 404
+      },
+      {
+       "id": "lamp",
+       "shape": "ball",
+       "at": [
+        0,
+        2.6,
+        0.3
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "fx": "shake"
+      },
+      {
+       "id": "shade",
+       "shape": "disk",
+       "at": [
+        0,
+        3.02,
+        0.3
+       ],
+       "size": [
+        1.3,
+        0.3,
+        1.3
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cord",
+       "shape": "box",
+       "at": [
+        0,
+        3.35,
+        0.2
+       ],
+       "size": [
+        0.06,
+        0.9,
+        0.06
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 0.6
+    }
+   ],
+   "recall": {
+    "q": "In the first HTTP, how did a client learn that a request had failed?",
+    "options": [
+     "A 5xx status code",
+     "By reading the page that came back",
+     "An error header"
+    ],
+    "answer": 1,
+    "why": "It had no status codes and no headers. An error was an HTML page describing the problem."
+   }
+  },
+  {
+   "id": "2026-12-23-larry-2",
+   "topic": "http-and-connections",
+   "type": "reel",
+   "lesson": "After this, he will know that HTTP is stateless, with no link between two requests, and that cookies allow a session on top of it.",
+   "hook": "Same man. Same minute. Total stranger.",
+   "caption": "HTTP does not remember you. You carry the cookie.",
+   "claims": [
+    {
+     "text": "HTTP is stateless: nothing links one request to the next",
+     "fact": "F2"
+    },
+    {
+     "text": "Cookies allow a session on top of stateless HTTP",
+     "fact": "F2"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "He looks me in the eye and asks my name. Again.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1,
+        0.5
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "shock"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.5,
+        -0.96,
+        -0.3
+       ],
+       "size": [
+        1.8599999999999999,
+        1.7999999999999998,
+        1.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.5,
+        0.78,
+        -0.3
+       ],
+       "size": [
+        1.5,
+        1.62,
+        1.44
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.2,
+        0.96,
+        0.39000000000000007
+       ],
+       "size": [
+        0.21000000000000002,
+        0.27,
+        0.15000000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        1.8,
+        0.96,
+        0.39000000000000007
+       ],
+       "size": [
+        0.21000000000000002,
+        0.27,
+        0.15000000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.5,
+        1.56,
+        -0.3
+       ],
+       "size": [
+        1.08,
+        0.6000000000000001,
+        1.08
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.4,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      },
+      {
+       "id": "ask",
+       "shape": "box",
+       "at": [
+        1.5,
+        2.6,
+        0
+       ],
+       "size": [
+        2.1,
+        0.65,
+        0.2
+       ],
+       "color": "accent",
+       "label": "Your name?",
+       "fx": "pulse"
+      }
+     ]
+    },
+    {
+     "say": "I'd only turned round for my bag!",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1.1,
+        0.5
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "angry"
+      },
+      {
+       "id": "bag",
+       "shape": "box",
+       "at": [
+        -3.3,
+        -2.3,
+        1
+       ],
+       "size": [
+        1.1,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "bag"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.7,
+        -0.8759999999999999,
+        -0.3
+       ],
+       "size": [
+        1.736,
+        1.68,
+        1.26
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.7,
+        0.748,
+        -0.3
+       ],
+       "size": [
+        1.4,
+        1.512,
+        1.3439999999999999
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.42,
+        0.9159999999999999,
+        0.34400000000000003
+       ],
+       "size": [
+        0.196,
+        0.252,
+        0.13999999999999999
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        1.98,
+        0.9159999999999999,
+        0.34400000000000003
+       ],
+       "size": [
+        0.196,
+        0.252,
+        0.13999999999999999
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.7,
+        1.476,
+        -0.3
+       ],
+       "size": [
+        1.008,
+        0.5599999999999999,
+        1.008
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.7,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      },
+      {
+       "id": "name",
+       "shape": "box",
+       "at": [
+        1.7,
+        2.4,
+        0.2
+       ],
+       "size": [
+        1.7,
+        0.65,
+        0.2
+       ],
+       "color": "bad",
+       "label": "Larry",
+       "fx": "collapse"
+      }
+     ]
+    },
+    {
+     "say": "Larry, I said. Room four. Nothing.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.4,
+        -0.9,
+        0.5
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -0.8920000000000001,
+        -0.3
+       ],
+       "size": [
+        1.612,
+        1.56,
+        1.1700000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.9,
+        0.6160000000000001,
+        -0.3
+       ],
+       "size": [
+        1.3,
+        1.4040000000000001,
+        1.248
+       ],
+       "color": "accent",
+       "fx": "spin"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.64,
+        0.772,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        2.16,
+        0.772,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.9,
+        1.292,
+        -0.3
+       ],
+       "size": [
+        0.9359999999999999,
+        0.52,
+        0.9359999999999999
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.9,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      },
+      {
+       "id": "name",
+       "shape": "box",
+       "at": [
+        0.1,
+        2,
+        0.4
+       ],
+       "size": [
+        1.5,
+        0.6,
+        0.2
+       ],
+       "color": "accent",
+       "label": "Larry",
+       "fx": "float"
+      },
+      {
+       "id": "key",
+       "shape": "box",
+       "at": [
+        1.9,
+        -1.05,
+        0.9
+       ],
+       "size": [
+        0.95,
+        0.3,
+        0.15
+       ],
+       "color": "good",
+       "label": "room 4 key"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "It's a trick, isn't it?",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -0.7,
+        -0.3,
+        1.2
+       ],
+       "size": [
+        4.4,
+        4.4,
+        4.4
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "angry",
+       "fx": "shake"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        2.7,
+        -1.6139999999999999,
+        -0.3
+       ],
+       "size": [
+        1.054,
+        1.02,
+        0.765
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        2.7,
+        -0.628,
+        -0.3
+       ],
+       "size": [
+        0.85,
+        0.918,
+        0.816
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        2.5300000000000002,
+        -0.526,
+        0.09100000000000003
+       ],
+       "size": [
+        0.11900000000000001,
+        0.153,
+        0.085
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        2.87,
+        -0.526,
+        0.09100000000000003
+       ],
+       "size": [
+        0.11900000000000001,
+        0.153,
+        0.085
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        2.7,
+        -0.18600000000000005,
+        -0.3
+       ],
+       "size": [
+        0.612,
+        0.34,
+        0.612
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        2.7,
+        -2.2,
+        0.5
+       ],
+       "size": [
+        1.9,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      }
+     ]
+    },
+    {
+     "say": "No. He's HTTP. Every request, he meets you fresh.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.9,
+        -1.7,
+        0.5
+       ],
+       "size": [
+        1.7,
+        1.7,
+        1.7
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "shock"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        0,
+        -0.19200000000000006,
+        -0.3
+       ],
+       "size": [
+        1.612,
+        1.56,
+        1.1700000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        0,
+        1.316,
+        -0.3
+       ],
+       "size": [
+        1.3,
+        1.4040000000000001,
+        1.248
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        -0.26,
+        1.472,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        0.26,
+        1.472,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        0,
+        1.992,
+        -0.3
+       ],
+       "size": [
+        0.9359999999999999,
+        0.52,
+        0.9359999999999999
+       ],
+       "color": "base",
+       "label": "HTTP"
+      },
+      {
+       "id": "q1",
+       "shape": "box",
+       "at": [
+        -1.3,
+        -1.7,
+        0.6
+       ],
+       "size": [
+        1.5,
+        1,
+        0.5
+       ],
+       "color": "dim",
+       "label": "request 1"
+      },
+      {
+       "id": "q2",
+       "shape": "box",
+       "at": [
+        1.9,
+        -1.7,
+        0.6
+       ],
+       "size": [
+        1.5,
+        1,
+        0.5
+       ],
+       "color": "accent",
+       "label": "request 2",
+       "fx": "pulse"
+      }
+     ],
+     "links": [
+      {
+       "from": "q1",
+       "to": "q2",
+       "state": "dead"
+      }
+     ],
+     "pause": 0.5
+    },
+    {
+     "say": "So he hands me a token. Show it every time.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -0.792,
+        -0.3
+       ],
+       "size": [
+        1.612,
+        1.56,
+        1.1700000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.9,
+        0.716,
+        -0.3
+       ],
+       "size": [
+        1.3,
+        1.4040000000000001,
+        1.248
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.64,
+        0.8720000000000001,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        2.16,
+        0.8720000000000001,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.9,
+        1.3920000000000001,
+        -0.3
+       ],
+       "size": [
+        0.9359999999999999,
+        0.52,
+        0.9359999999999999
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.6,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      },
+      {
+       "id": "token",
+       "shape": "ball",
+       "at": [
+        -0.5,
+        -0.6,
+        1.2
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.216
+       ],
+       "color": "accent",
+       "label": "token",
+       "fx": "spin"
+      }
+     ]
+    },
+    {
+     "say": "Next visit, token down. Key over.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.1,
+        -1,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "happy"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.9,
+        -0.792,
+        -0.3
+       ],
+       "size": [
+        1.612,
+        1.56,
+        1.1700000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.9,
+        0.716,
+        -0.3
+       ],
+       "size": [
+        1.3,
+        1.4040000000000001,
+        1.248
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.64,
+        0.8720000000000001,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        2.16,
+        0.8720000000000001,
+        0.2980000000000001
+       ],
+       "size": [
+        0.18200000000000002,
+        0.23399999999999999,
+        0.13
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.9,
+        1.3920000000000001,
+        -0.3
+       ],
+       "size": [
+        0.9359999999999999,
+        0.52,
+        0.9359999999999999
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.6,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      },
+      {
+       "id": "token",
+       "shape": "ball",
+       "at": [
+        1.9,
+        -0.95,
+        1
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.162
+       ],
+       "color": "accent",
+       "label": "token"
+      },
+      {
+       "id": "key",
+       "shape": "box",
+       "at": [
+        -0.6,
+        -0.7,
+        1.2
+       ],
+       "size": [
+        0.95,
+        0.3,
+        0.15
+       ],
+       "color": "good",
+       "label": "room 4 key",
+       "fx": "float"
+      }
+     ]
+    },
+    {
+     "say": "He never learned to remember. I carry the reminder.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -0.5,
+        -0.5,
+        0.8
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "smug"
+      },
+      {
+       "id": "token",
+       "shape": "ball",
+       "at": [
+        1.4,
+        -0.9,
+        1.6
+       ],
+       "size": [
+        1.5,
+        1.5,
+        0.27
+       ],
+       "color": "accent",
+       "fx": "pulse"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.08600000000000008,
+        -1.5
+       ],
+       "size": [
+        1.054,
+        1.02,
+        0.765
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        2.9,
+        1.072,
+        -1.5
+       ],
+       "size": [
+        0.85,
+        0.918,
+        0.816
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        2.73,
+        1.174,
+        -1.109
+       ],
+       "size": [
+        0.11900000000000001,
+        0.153,
+        0.085
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        3.07,
+        1.174,
+        -1.109
+       ],
+       "size": [
+        0.11900000000000001,
+        0.153,
+        0.085
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        2.9,
+        1.514,
+        -1.5
+       ],
+       "size": [
+        0.612,
+        0.34,
+        0.612
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 0.7
+    },
+    {
+     "say": "That's a cookie. HTTP stays stateless, the session sits on top.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -2.5,
+        -1.3,
+        0.5
+       ],
+       "size": [
+        2.5,
+        2.5,
+        2.5
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "flat"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1,
+        -2.1,
+        0.2
+       ],
+       "size": [
+        3.8,
+        1.1,
+        0.8
+       ],
+       "color": "base",
+       "label": "HTTP"
+      },
+      {
+       "id": "token",
+       "shape": "ball",
+       "at": [
+        1,
+        -0.75,
+        0.4
+       ],
+       "size": [
+        1.4,
+        1.4,
+        0.252
+       ],
+       "color": "accent",
+       "label": "cookie"
+      },
+      {
+       "id": "sess",
+       "shape": "box",
+       "at": [
+        1,
+        0.75,
+        0.2
+       ],
+       "size": [
+        3,
+        1.1,
+        0.8
+       ],
+       "color": "good",
+       "label": "session",
+       "fx": "float"
+      }
+     ]
+    },
+    {
+     "say": "Tonight, it's in my other coat.",
+     "dur": 3,
+     "objects": [
+      {
+       "id": "larry",
+       "shape": "hero",
+       "at": [
+        -1.9,
+        -1,
+        0.5
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "larry",
+       "mood": "sad"
+      },
+      {
+       "id": "kbody",
+       "shape": "disk",
+       "at": [
+        1.5,
+        -0.96,
+        -0.3
+       ],
+       "size": [
+        1.8599999999999999,
+        1.7999999999999998,
+        1.35
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khead",
+       "shape": "ball",
+       "at": [
+        1.5,
+        0.78,
+        -0.3
+       ],
+       "size": [
+        1.5,
+        1.62,
+        1.44
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "eyeL",
+       "shape": "ball",
+       "at": [
+        1.2,
+        0.96,
+        0.39000000000000007
+       ],
+       "size": [
+        0.21000000000000002,
+        0.27,
+        0.15000000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "eyeR",
+       "shape": "ball",
+       "at": [
+        1.8,
+        0.96,
+        0.39000000000000007
+       ],
+       "size": [
+        0.21000000000000002,
+        0.27,
+        0.15000000000000002
+       ],
+       "color": "base"
+      },
+      {
+       "id": "khat",
+       "shape": "disk",
+       "at": [
+        1.5,
+        1.56,
+        -0.3
+       ],
+       "size": [
+        1.08,
+        0.6000000000000001,
+        1.08
+       ],
+       "color": "base"
+      },
+      {
+       "id": "desk",
+       "shape": "box",
+       "at": [
+        1.4,
+        -1.9,
+        0.5
+       ],
+       "size": [
+        3.6,
+        1.2,
+        0.7
+       ],
+       "color": "base"
+      }
+     ],
+     "pause": 0.5
+    }
+   ],
+   "recall": {
+    "q": "A site uses cookies to keep you logged in. What is true of HTTP itself?",
+    "options": [
+     "It is still stateless",
+     "It becomes stateful",
+     "It is stateful until the connection closes"
+    ],
+    "answer": 0,
+    "why": "There is no link between two requests, even on one connection. Cookies allow a session on top of that."
+   }
+  },
+  {
+   "id": "2026-12-23-larry-3",
+   "topic": "http-and-connections",
+   "type": "thread",
+   "with": [
+    "intern"
+   ],
+   "lesson": "After this, he will know that no-cache allows storing but requires a check with the server before each reuse, and that no-store is the one that forbids storing.",
+   "hook": "The header did its job. That's the problem.",
+   "caption": "no-cache: keep it, but ask first. no-store: do not keep it.",
+   "claims": [
+    {
+     "text": "no-cache allows storing but requires a check with the server before each reuse",
+     "fact": "F9"
+    },
+    {
+     "text": "no-store is the one that forbids storing",
+     "fact": "F9"
+    }
+   ],
+   "thread": [
+    {
+     "by": "intern",
+     "mood": "shock",
+     "text": "I told it no-cache. It kept a copy!"
+    },
+    {
+     "by": "larry",
+     "mood": "flat",
+     "text": "Sit. Tea. What does no-cache mean, kid?"
+    },
+    {
+     "by": "intern",
+     "mood": "angry",
+     "text": "Do not store! It's a private page, at Sniffle Clinic!"
+    },
+    {
+     "by": "larry",
+     "mood": "smug",
+     "text": "That's the name. Now read me the rule."
+    },
+    {
+     "by": "intern",
+     "mood": "shock",
+     "text": "You may keep it, but ask the server before each reuse. Who NAMED this?"
+    },
+    {
+     "by": "larry",
+     "mood": "flat",
+     "text": "Drink your tea. What did you want it to do?"
+    },
+    {
+     "by": "intern",
+     "mood": "happy",
+     "text": "Not store it. No... store. Wait. no-store! That one forbids it!"
+    },
+    {
+     "by": "larry",
+     "mood": "happy",
+     "text": "Not bad, kid."
+    }
+   ],
+   "recall": {
+    "q": "Which Cache-Control value forbids keeping a copy of a private page?",
+    "options": [
+     "no-cache",
+     "Leaving the header out",
+     "no-store"
+    ],
+    "answer": 2,
+    "why": "no-cache still allows storing, with a check before each reuse. Leaving the header out does not switch caching off either."
+   }
+  }
+ ]
+}

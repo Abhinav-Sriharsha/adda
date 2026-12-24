@@ -58,7 +58,7 @@ function postView(p) {
   // Cold open: only the creator and the hook, then the scene bursts in around them
   const lead = scenes[0].objects?.find(o => o.shape === 'hero' && o.who === p.creator);
   const opener = { cam: { x: 0, y: 0 }, objects: [{ id: lead?.id || 'opener', shape: 'hero', who: p.creator, mood: lead?.mood || 'smug', color: 'base', at: [0, -1.5, 0], size: [5.8, 5.8, 5.8] }] };
-  node.dataset.by = c.id;
+  node.dataset.by = c.id; node.classList.toggle('duo', chat);
   const openFor = chat ? 0 : Math.min(2.5, secs[0] * 0.5), hookFor = chat ? Math.min(2.8, secs[0]) : openFor;
   // Long scenes get a cut to the speaker's face and back
   const close = scenes.map((s, k) => !chat && secs[k] - (k ? 0 : openFor) > 4.2 && s.objects?.some(o => o.shape === 'hero' && o.who === (s.by || p.creator)));
@@ -72,7 +72,7 @@ function postView(p) {
     else { lastTap = Date.now(); player.pause(!paused); }
   } });
   const heart = el('div', { className: 'heart', ariaHidden: 'true' }), held = el('div', { className: 'held', ariaHidden: 'true', hidden: true });
-  const foot = el('div', { className: 'foot' }, el('p', {}, el('strong', { textContent: p.topicTitle })), el('div', {}, like, el('button', { textContent: 'Source', onclick: () => source(p) })));
+  const foot = el('div', { className: 'foot' }, el('p', {}, el('strong', { textContent: p.topicTitle }), p.type === 'quiz' ? null : el('span', { className: 'about', textContent: p.caption })), el('div', {}, like, el('button', { textContent: 'Source', onclick: () => source(p) })));
   node.append(who, hook, cap, tap, heart, held, foot, bar);
 
   let i = -1, group = '', t = 0, last = 0, frame = 0, paused = false, lastTap = 0, asked = false, voiced = false, near = false;

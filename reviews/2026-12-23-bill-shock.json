@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-bill-shock-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Scene 3 now shows a plain 10 over ten servers, with two servers in scene 2, matching 'were two, now ten'. No 'x10' remains.",
+    "'Sockdrawer. Made-up shop. Very long queue.' is quick and plants the ending. The caption matches the spoken lesson and fits on screen.",
+    "End card rendered separately: Cake, Database and Ink are all readable, with the AUDITED stamp below them and above the total.",
+    "Checked against scaling-and-its-cost F11: ten servers, ten links, one database, and 'can' keeps the hedge."
+   ]
+  },
+  {
+   "id": "2026-12-23-bill-shock-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Traced to scaling-and-its-cost F9: one load balancer is a single point of failure, several reduce the risk, and complexity is added. It never says the risk is gone. Four servers and one, then two, balancers match in speech, receipts and pictures.",
+    "'Okay. That was me.' is the strongest opening of the three, and the four 'fine' health checks followed by 'Nobody can reach them.' is a real turn.",
+    "Weakest line is 'Lampadaire, a lamp shop I made up.' It is short, and it stops being a repeat once bill-shock-1 is changed, so no fix is required."
+   ]
+  },
+  {
+   "id": "2026-12-23-bill-shock-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Priya's third line is now short and dry and still says the shop is made up. 'Keeping the receipt.' fits on one line, clear of everything else.",
+    "Checked against sql-or-nosql-and-consistency F10 and F6: asynchronous by default, uncopied committed writes lost in the crash, replica promoted, synchronous closes most of the gap and commits wait longer."
+   ]
+  }
+ ]
+}

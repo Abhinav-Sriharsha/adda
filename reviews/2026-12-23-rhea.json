@@ -1,0 +1,39 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-rhea-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Rechecked after repair. The second line is now a boast that sets up the break-in, and no scene has more than 15 words on screen.",
+    "The fix, scenes 7 to 11, takes about half of the estimated running time.",
+    "Matches F1, F2 and F3. No real input is shown or spoken, only labelled blocks, so nothing here works as an attack."
+   ]
+  },
+  {
+   "id": "2026-12-23-rhea-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "F6, F7, F11 and F13 are used correctly. 41 to 42 is one digit, and the stranger's name stays covered.",
+    "The only input is a receipt number at a made-up shop. No address, request or tool is shown.",
+    "The video has to end on the question, so the fix lives in the answer: lookup by number and owner, owner from the session, 42 not found. The caption repeats it.",
+    "'Don't look! That is not my receipt.' opens mid-story, and the unguessable-number option is a good trap."
+   ]
+  },
+  {
+   "id": "2026-12-23-rhea-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "F12 and F14 are right: client checks are easy to bypass, and the server checks every request.",
+    "No request is shown or described beyond 'I sent the request myself'.",
+    "From 'And who said yes?' to the end, the diagnosis and the fix take about half of the words, and the refused retry proves it.",
+    "Both voices are clear with the names hidden. The last line is long at 16 words, but every beat in it pays something off."
+   ]
+  }
+ ]
+}

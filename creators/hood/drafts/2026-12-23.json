@@ -1,0 +1,2124 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-hood-1",
+   "type": "reel",
+   "topic": "http-and-connections",
+   "lesson": "After this, he will know that a client can send an ETag back to check a stale copy, and that an unchanged resource gets a 304 with no body.",
+   "hook": "The reply was empty. The page is full.",
+   "caption": "Same ETag, so a 304 and no body. You already have the page.",
+   "claims": [
+    {
+     "text": "An ETag labels a version of a response",
+     "fact": "F7"
+    },
+    {
+     "text": "Once the copy is stale, the client sends the ETag back to check it",
+     "fact": "F7"
+    },
+    {
+     "text": "An unchanged resource gets a 304 with no body, so the stored copy is used",
+     "fact": "F7"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "I shook the server's reply. Nothing fell out.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -0.8,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      },
+      {
+       "id": "reply",
+       "shape": "slab",
+       "at": [
+        1.3,
+        1.4,
+        1.5
+       ],
+       "size": [
+        2,
+        1.3,
+        0.3
+       ],
+       "color": "accent",
+       "label": "reply",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "say": "But the page is all here.",
+     "dur": 2.3,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        -1.1,
+        0.2,
+        0
+       ],
+       "size": [
+        2.6219999999999994,
+        4.6,
+        0.2
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        1.5,
+        -1,
+        1
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "smug"
+      },
+      {
+       "id": "reply",
+       "shape": "slab",
+       "at": [
+        1.4,
+        1.6,
+        0.6
+       ],
+       "size": [
+        1.4,
+        0.9,
+        0.3
+       ],
+       "color": "dim",
+       "label": "empty"
+      }
+     ]
+    },
+    {
+     "say": "So where are the bytes?",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        0,
+        2.6,
+        0
+       ],
+       "size": [
+        1.14,
+        2,
+        0.2
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "floor1",
+       "shape": "slab",
+       "at": [
+        0,
+        1.2,
+        -1
+       ],
+       "size": [
+        4.6,
+        0.6,
+        1.6
+       ],
+       "color": "base",
+       "label": "screen"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.1,
+        1
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat",
+       "fx": "float"
+      }
+     ],
+     "pause": 0.2,
+     "cam": {
+      "zoom": 1.1
+     }
+    },
+    {
+     "say": "A stored copy. Gone stale.",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "floor1",
+       "shape": "slab",
+       "at": [
+        0,
+        2.6,
+        -1
+       ],
+       "size": [
+        4.6,
+        0.6,
+        1.6
+       ],
+       "color": "base",
+       "label": "screen"
+      },
+      {
+       "id": "copy",
+       "shape": "bill",
+       "at": [
+        -0.7,
+        0,
+        0
+       ],
+       "size": [
+        3.268,
+        3.8,
+        0.1
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "stale",
+       "shape": "slab",
+       "at": [
+        -0.6,
+        -1,
+        0.8
+       ],
+       "size": [
+        2.3,
+        0.8,
+        0.2
+       ],
+       "color": "bad",
+       "label": "stale",
+       "fx": "shake"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        1.5,
+        -0.8,
+        1
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "With a tag. An E tag. It names the version.",
+     "dur": 3.6,
+     "objects": [
+      {
+       "id": "copy",
+       "shape": "bill",
+       "at": [
+        -0.3,
+        0.9,
+        -2
+       ],
+       "size": [
+        2.924,
+        3.4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "tag",
+       "shape": "box",
+       "at": [
+        0.3,
+        0.7,
+        1.2
+       ],
+       "size": [
+        3,
+        1.5,
+        0.3
+       ],
+       "color": "accent",
+       "label": "ETag \"v7\"",
+       "fx": "pulse"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1,
+        -1.4,
+        2
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "The tag goes down the wire. Has this changed?",
+     "dur": 3.3,
+     "objects": [
+      {
+       "id": "copy",
+       "shape": "bill",
+       "at": [
+        0.5,
+        2.3,
+        0
+       ],
+       "size": [
+        1.462,
+        1.7,
+        0.1
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "tag",
+       "shape": "box",
+       "at": [
+        0.5,
+        0.1,
+        0.6
+       ],
+       "size": [
+        1.7,
+        0.85,
+        0.3
+       ],
+       "color": "accent",
+       "label": "v7"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0.3,
+        -2.4,
+        0
+       ],
+       "size": [
+        3.6,
+        0.9,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1.5,
+        -0.3,
+        1
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "copy",
+       "to": "server",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "The server checks. Same tag.",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0,
+        0.7,
+        -2
+       ],
+       "size": [
+        4.8,
+        3.8,
+        1
+       ],
+       "color": "base"
+      },
+      {
+       "id": "tag",
+       "shape": "box",
+       "at": [
+        -1.1,
+        1.4,
+        1.2
+       ],
+       "size": [
+        2,
+        1.0,
+        0.3
+       ],
+       "color": "good",
+       "label": "v7"
+      },
+      {
+       "id": "tag2",
+       "shape": "box",
+       "at": [
+        1.1,
+        1.4,
+        1.2
+       ],
+       "size": [
+        2,
+        1.0,
+        0.3
+       ],
+       "color": "good",
+       "label": "v7",
+       "fx": "pulse"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.1,
+        1
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ],
+     "pause": 0.6
+    },
+    {
+     "say": "It answers, three oh four. No body.",
+     "dur": 2.6,
+     "objects": [
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0,
+        -2.7,
+        -1
+       ],
+       "size": [
+        4.4,
+        0.8,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "code",
+       "shape": "number",
+       "at": [
+        0,
+        2,
+        1
+       ],
+       "size": [
+        1.9,
+        1.9,
+        0.1
+       ],
+       "color": "accent",
+       "value": 304
+      },
+      {
+       "id": "body",
+       "shape": "slab",
+       "at": [
+        1.3,
+        -0.2,
+        0.4
+       ],
+       "size": [
+        2,
+        1.3,
+        0.2
+       ],
+       "color": "dim",
+       "label": "no body",
+       "fx": "collapse"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1,
+        -0.7,
+        1
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Why send the same page twice?",
+     "dur": 2.3,
+     "objects": [
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0,
+        -2.4,
+        -1
+       ],
+       "size": [
+        4.4,
+        0.8,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "code",
+       "shape": "number",
+       "at": [
+        1.2,
+        2.1,
+        1
+       ],
+       "size": [
+        1,
+        1,
+        0.1
+       ],
+       "color": "accent",
+       "value": 304
+      },
+      {
+       "id": "body",
+       "shape": "box",
+       "at": [
+        -0.8,
+        -0.5,
+        -0.5
+       ],
+       "size": [
+        2.8,
+        2.8,
+        1.4
+       ],
+       "color": "base",
+       "label": "page"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        1.4,
+        -0.6,
+        1
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "smug"
+      }
+     ]
+    },
+    {
+     "say": "The bytes were in the copy all along.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        -1.4,
+        1.3,
+        -1
+       ],
+       "size": [
+        1.482,
+        2.6,
+        0.2
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "copy",
+       "shape": "bill",
+       "at": [
+        0.7,
+        0,
+        0.6
+       ],
+       "size": [
+        3.44,
+        4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ],
+       "fx": "pulse"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1.3,
+        -1.4,
+        1.4
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "say": "The shortest useful answer? You already have it.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        1.9,
+        1.3,
+        -1
+       ],
+       "size": [
+        1.3679999999999999,
+        2.4,
+        0.2
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "copy",
+       "shape": "bill",
+       "at": [
+        1.4,
+        -1,
+        0.4
+       ],
+       "size": [
+        2.064,
+        2.4,
+        0.1
+       ],
+       "color": "base",
+       "title": "Moth Weekly",
+       "rows": [
+        [
+         "Moths",
+         "9"
+        ],
+        [
+         "Lamps",
+         "2"
+        ]
+       ]
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -0.6,
+        -0.2,
+        1
+       ],
+       "size": [
+        4.2,
+        4.2,
+        4.2
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "smug"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Go on. Shake it again.",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -0.8,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      },
+      {
+       "id": "reply",
+       "shape": "slab",
+       "at": [
+        1.3,
+        1.4,
+        1.5
+       ],
+       "size": [
+        2,
+        1.3,
+        0.3
+       ],
+       "color": "accent",
+       "label": "reply"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "A stored page is stale, but it has not changed on the server. The client sends its ETag. What comes back?",
+    "options": [
+     "The whole page again, to be safe",
+     "A 304 with no body",
+     "An error, because the copy expired"
+    ],
+    "answer": 1,
+    "why": "The ETag still matches, so a 304 with no body is enough. The client uses the copy it already stored."
+   }
+  },
+  {
+   "id": "2026-12-23-hood-2",
+   "type": "reel",
+   "topic": "http-and-connections",
+   "lesson": "After this, he will know that HTTP/1.0 opened a connection per request by default, and that persistent connections save the repeated handshakes.",
+   "hook": "Eight pictures. Why all the hellos?",
+   "caption": "Keep the connection open, and skip the repeated handshakes.",
+   "claims": [
+    {
+     "text": "Under HTTP/1.0 defaults, each request opened its own connection, so eight pictures meant eight handshakes",
+     "fact": "F3"
+    },
+    {
+     "text": "HTTP/1.1 keeps connections open by default, so later requests can reuse one without a new handshake",
+     "fact": "F3"
+    },
+    {
+     "text": "One exchange is: open a connection, send a request, read the response, close or keep it",
+     "fact": "F1"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Stop. Nobody breathe.",
+     "dur": 1.5,
+     "objects": [
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        1.3,
+        1.2,
+        0.8
+       ],
+       "size": [
+        2.1,
+        2.1,
+        0.25
+       ],
+       "color": "accent",
+       "label": "photo 1"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        1.4,
+        -2.4,
+        -1
+       ],
+       "size": [
+        2,
+        0.8,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      }
+     ],
+     "links": [
+      {
+       "from": "server",
+       "to": "photo1",
+       "flow": false,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "Picture one of eight, halfway up the wire.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "page",
+       "shape": "phone",
+       "at": [
+        0,
+        2,
+        -0.5
+       ],
+       "size": [
+        1.7680000000000002,
+        2.6,
+        0.2
+       ],
+       "color": "base",
+       "title": "Waiting",
+       "rows": [
+        [
+         "Photos",
+         "0 of 8"
+        ]
+       ]
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        0,
+        -0.4,
+        0.8
+       ],
+       "size": [
+        1.4,
+        1.4,
+        0.25
+       ],
+       "color": "accent",
+       "label": "photo 1"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0,
+        -2.5,
+        0
+       ],
+       "size": [
+        3,
+        0.9,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1.7,
+        -0.6,
+        1
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "server",
+       "to": "page",
+       "flow": false,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "say": "But before it moved, a handshake. Hello. Hello.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        0,
+        0.4,
+        0
+       ],
+       "size": [
+        2.4,
+        3.8,
+        0.3
+       ],
+       "color": "base",
+       "label": "connection"
+      },
+      {
+       "id": "hi1",
+       "shape": "ball",
+       "at": [
+        -1.5,
+        1.7,
+        1
+       ],
+       "size": [
+        1.9,
+        1.9,
+        1.9
+       ],
+       "color": "base",
+       "label": "handshake",
+       "fx": "pulse"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1.4,
+        -1.2,
+        1.6
+       ],
+       "size": [
+        2.7,
+        2.7,
+        2.7
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "say": "Request. Picture. Goodbye. Connection gone.",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "door",
+       "shape": "slab",
+       "at": [
+        -0.3,
+        0.2,
+        0
+       ],
+       "size": [
+        2.6,
+        3.4,
+        0.3
+       ],
+       "color": "bad",
+       "fx": "collapse"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        0,
+        2.2,
+        0.8
+       ],
+       "size": [
+        1.2,
+        1.2,
+        0.25
+       ],
+       "color": "accent",
+       "label": "photo 1"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        0,
+        -2.6,
+        0
+       ],
+       "size": [
+        3,
+        0.9,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        1.4,
+        -0.8,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      }
+     ],
+     "pause": 0.3
+    },
+    {
+     "say": "Picture two. New connection. Hello, hello.",
+     "dur": 2.3,
+     "objects": [
+      {
+       "id": "door2",
+       "shape": "slab",
+       "at": [
+        0,
+        0.3,
+        0
+       ],
+       "size": [
+        2.4,
+        3.6,
+        0.3
+       ],
+       "color": "base",
+       "label": "connection",
+       "fx": "shake"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        -0.6,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo2",
+       "shape": "box",
+       "at": [
+        0.6,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "hi1",
+       "shape": "ball",
+       "at": [
+        -1.8,
+        1.5,
+        1
+       ],
+       "size": [
+        1.9,
+        1.9,
+        1.9
+       ],
+       "color": "base",
+       "label": "handshake"
+      },
+      {
+       "id": "hi2",
+       "shape": "ball",
+       "at": [
+        1.8,
+        1.5,
+        1
+       ],
+       "size": [
+        1.9,
+        1.9,
+        1.9
+       ],
+       "color": "base",
+       "label": "handshake"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1,
+        -1.2,
+        1.6
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "say": "Eight pictures. Eight handshakes. I came for the pictures.",
+     "dur": 3.3,
+     "objects": [
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        -1.8,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo2",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo3",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo4",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        2.6,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo5",
+       "shape": "box",
+       "at": [
+        -1.8,
+        1.7000000000000002,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo6",
+       "shape": "box",
+       "at": [
+        -0.6000000000000001,
+        1.7000000000000002,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo7",
+       "shape": "box",
+       "at": [
+        0.5999999999999999,
+        1.7000000000000002,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo8",
+       "shape": "box",
+       "at": [
+        1.7999999999999996,
+        1.7000000000000002,
+        0.8
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "hi1",
+       "shape": "ball",
+       "at": [
+        -1.9,
+        -2.1,
+        1.6
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "base",
+       "label": "1"
+      },
+      {
+       "id": "hi2",
+       "shape": "ball",
+       "at": [
+        -0.7,
+        -2.3,
+        1.6
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "base",
+       "label": "2"
+      },
+      {
+       "id": "hi3",
+       "shape": "ball",
+       "at": [
+        0.7,
+        -2.3,
+        1.6
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "base",
+       "label": "3"
+      },
+      {
+       "id": "hi4",
+       "shape": "ball",
+       "at": [
+        1.9,
+        -2.1,
+        1.6
+       ],
+       "size": [
+        1.4,
+        1.4,
+        1.4
+       ],
+       "color": "base",
+       "label": "4"
+      },
+      {
+       "id": "hi5",
+       "shape": "ball",
+       "at": [
+        -1.7,
+        -0.9,
+        1
+       ],
+       "size": [
+        1.3,
+        1.3,
+        1.3
+       ],
+       "color": "base",
+       "label": "5"
+      },
+      {
+       "id": "hi6",
+       "shape": "ball",
+       "at": [
+        1.7,
+        -0.9,
+        1
+       ],
+       "size": [
+        1.3,
+        1.3,
+        1.3
+       ],
+       "color": "base",
+       "label": "6"
+      },
+      {
+       "id": "hi7",
+       "shape": "ball",
+       "at": [
+        -1.8,
+        0.3,
+        1
+       ],
+       "size": [
+        1.2,
+        1.2,
+        1.2
+       ],
+       "color": "base",
+       "label": "7"
+      },
+      {
+       "id": "hi8",
+       "shape": "ball",
+       "at": [
+        1.8,
+        0.3,
+        1
+       ],
+       "size": [
+        1.2,
+        1.2,
+        1.2
+       ],
+       "color": "base",
+       "label": "8"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        0,
+        -0.8,
+        0
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "sad"
+      }
+     ],
+     "pause": 0.6
+    },
+    {
+     "say": "HTTP one point oh, by default, rebuilds the door every time.",
+     "dur": 3.9,
+     "objects": [
+      {
+       "id": "d0",
+       "shape": "slab",
+       "at": [
+        -0.25,
+        -2.7,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d1",
+       "shape": "slab",
+       "at": [
+        0.2,
+        -2.3800000000000003,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d2",
+       "shape": "slab",
+       "at": [
+        -0.1,
+        -2.06,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d3",
+       "shape": "slab",
+       "at": [
+        0.3,
+        -1.7400000000000002,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d4",
+       "shape": "slab",
+       "at": [
+        -0.25,
+        -1.4200000000000002,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d5",
+       "shape": "slab",
+       "at": [
+        0.2,
+        -1.1,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d6",
+       "shape": "slab",
+       "at": [
+        -0.1,
+        -0.7800000000000002,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "d7",
+       "shape": "slab",
+       "at": [
+        0.3,
+        -0.45999999999999996,
+        0
+       ],
+       "size": [
+        3.6,
+        0.24,
+        0.3
+       ],
+       "color": "bad"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        0,
+        1.1,
+        1
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "flat"
+      },
+      {
+       "id": "ver",
+       "shape": "box",
+       "at": [
+        0,
+        2.9,
+        -0.5
+       ],
+       "size": [
+        3,
+        0.8,
+        0.3
+       ],
+       "color": "base",
+       "label": "HTTP/1.0"
+      }
+     ]
+    },
+    {
+     "say": "One point one leaves it open by default.",
+     "dur": 2.9,
+     "objects": [
+      {
+       "id": "d0",
+       "shape": "slab",
+       "at": [
+        -1.6,
+        -0.4,
+        0
+       ],
+       "size": [
+        0.9,
+        4.2,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "d1",
+       "shape": "slab",
+       "at": [
+        1.7,
+        -0.4,
+        0
+       ],
+       "size": [
+        0.35,
+        4.2,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        0.2,
+        -0.7,
+        1
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "smug"
+      },
+      {
+       "id": "ver",
+       "shape": "box",
+       "at": [
+        0,
+        2.4,
+        -0.5
+       ],
+       "size": [
+        3.4,
+        0.8,
+        0.3
+       ],
+       "color": "good",
+       "label": "HTTP/1.1"
+      }
+     ]
+    },
+    {
+     "say": "So the next request can walk straight through. No new handshake.",
+     "dur": 3.9,
+     "objects": [
+      {
+       "id": "d0",
+       "shape": "slab",
+       "at": [
+        -1.4,
+        0,
+        0
+       ],
+       "size": [
+        0.3,
+        4,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "d1",
+       "shape": "slab",
+       "at": [
+        0.9,
+        0,
+        0
+       ],
+       "size": [
+        0.3,
+        4,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        -0.25,
+        -2.6,
+        0
+       ],
+       "size": [
+        3,
+        0.8,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        -0.75,
+        1.7,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo2",
+       "shape": "box",
+       "at": [
+        0.25,
+        0.95,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo3",
+       "shape": "box",
+       "at": [
+        -0.75,
+        0.19999999999999996,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo4",
+       "shape": "box",
+       "at": [
+        0.25,
+        -0.55,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "photo5",
+       "shape": "box",
+       "at": [
+        -0.75,
+        -1.3,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        1.9,
+        -0.8,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "say": "The door was never slow. Somebody kept rebuilding it.",
+     "dur": 3.3,
+     "objects": [
+      {
+       "id": "d0",
+       "shape": "slab",
+       "at": [
+        0.4,
+        0,
+        0
+       ],
+       "size": [
+        0.35,
+        4.4,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "d1",
+       "shape": "slab",
+       "at": [
+        2.4,
+        0,
+        0
+       ],
+       "size": [
+        0.35,
+        4.4,
+        0.3
+       ],
+       "color": "good"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        1.4,
+        1,
+        0.8
+       ],
+       "size": [
+        1.3,
+        1.3,
+        0.25
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -0.8,
+        -0.5,
+        1.5
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "smug"
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Keep it open. Now, breathe.",
+     "dur": 2.0,
+     "objects": [
+      {
+       "id": "hood",
+       "shape": "hero",
+       "at": [
+        -1,
+        -0.6,
+        1
+       ],
+       "size": [
+        3.8,
+        3.8,
+        3.8
+       ],
+       "color": "base",
+       "who": "hood",
+       "mood": "happy"
+      },
+      {
+       "id": "photo1",
+       "shape": "box",
+       "at": [
+        1.3,
+        1.2,
+        0.8
+       ],
+       "size": [
+        2.1,
+        2.1,
+        0.25
+       ],
+       "color": "accent",
+       "label": "photo 1",
+       "fx": "float"
+      },
+      {
+       "id": "server",
+       "shape": "box",
+       "at": [
+        1.4,
+        -2.4,
+        -1
+       ],
+       "size": [
+        2,
+        0.8,
+        1
+       ],
+       "color": "base",
+       "label": "server"
+      }
+     ],
+     "links": [
+      {
+       "from": "server",
+       "to": "photo1",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "A page needs several files over HTTP/1.1. What does a persistent connection save?",
+    "options": [
+     "Sending a request for each file",
+     "The body of each response",
+     "Repeating the handshake for each request"
+    ],
+    "answer": 2,
+    "why": "Each file still needs its own request and response. Reusing an open connection skips the new handshake."
+   }
+  },
+  {
+   "id": "2026-12-23-hood-3",
+   "type": "thread",
+   "topic": "big-o-in-practice",
+   "with": [
+    "teja"
+   ],
+   "lesson": "After this, he will know that list append is amortized O(1): one append can cost O(n) when the storage is resized, but the cost evens out over many.",
+   "hook": "Append is O(1). One just cost far more.",
+   "caption": "Append is amortized O(1). A rare one can cost O(n).",
+   "claims": [
+    {
+     "text": "Appending to a list is amortized O(1)",
+     "fact": "F2"
+    },
+    {
+     "text": "A single append can cost O(n) when the storage is resized",
+     "fact": "F2"
+    },
+    {
+     "text": "A list that grows reserves spare room, so the next few appends need no resize",
+     "fact": "F3"
+    }
+   ],
+   "thread": [
+    {
+     "by": "hood",
+     "text": "That one was different.",
+     "mood": "flat",
+     "pause": 0.1
+    },
+    {
+     "by": "teja",
+     "text": "No it wasn't! Append is O(1). They all cost the same. Box, box, box!",
+     "mood": "smug"
+    },
+    {
+     "by": "hood",
+     "text": "Keep going.",
+     "mood": "flat",
+     "pause": 0.7
+    },
+    {
+     "by": "teja",
+     "text": "Box, bo... shelf's full. Why's everything moving?",
+     "mood": "shock"
+    },
+    {
+     "by": "hood",
+     "text": "Bigger shelf. That one append can cost O(n). Happened before. You were shouting.",
+     "mood": "flat"
+    },
+    {
+     "by": "teja",
+     "text": "That's cheating! So O(1) was a lie?",
+     "mood": "angry"
+    },
+    {
+     "by": "hood",
+     "text": "No. One word short. The new shelf has spare room, so the next few are cheap. Over many, it evens out.",
+     "mood": "smug"
+    },
+    {
+     "by": "teja",
+     "text": "So, amortized O(1). Not every single one. Fine. We're enemies.",
+     "mood": "angry"
+    }
+   ],
+   "recall": {
+    "q": "Why is appending to a Python list called amortized O(1)?",
+    "options": [
+     "A rare resize can cost O(n), but spread over many appends it averages out",
+     "Every append takes exactly the same time",
+     "The list never needs to move its contents"
+    ],
+    "answer": 0,
+    "why": "When it must grow, a list reserves spare room. So the occasional expensive append is paid for by many cheap ones."
+   }
+  }
+ ]
+}

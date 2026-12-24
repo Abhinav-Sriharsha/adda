@@ -40,18 +40,22 @@
             "F1"
           ],
           "angle": "When the window moves, add what enters on the right and take away what leaves on the left.",
-          "beat": "First meeting: he has never seen Teja, so show who he is in one move. Teja races a rival who re-adds the whole window at every step. Teja only touches two boxes per move and is already bored at the finish line.",
-          "with": []
+          "beat": "Teja wants to win with a head start given away. The rival adds up the whole window again at every step. Lap one goes wrong: the window is only two boxes wide, so both touch two boxes a move and it is a dead heat. The turn: the window widens to a hundred boxes. The rival now touches a hundred per move, Teja still touches two, one in and one out. Payoff: he strolls past, and the last line sends him back to his shoelace.",
+          "opening": "The rival is already sprinting. Teja is still tying his shoe, on purpose.",
+          "with": [],
+          "seconds": 20
         },
         {
           "topic": "sliding-window",
-          "type": "swipe",
+          "type": "quiz",
           "facts": [
             "F3"
           ],
           "angle": "With both ends included, the window holds right - left + 1 elements.",
-          "beat": "Teja bets the viewer will count the window wrong by one. Each tap moves an edge and asks for a silent count before the boxes light up. Teja nearly falls into the same trap and pretends he did it on purpose.",
-          "with": []
+          "beat": "Teja ordered medals for everybody in lanes 3 to 6. He did 6 minus 3, bought three, and now a runner is staring at him. He blames the shop. How many should he have bought? The viewer answers before he does. Payoff: 6 - 3 + 1 is 4, because both end lanes count. Teja says he was testing us.",
+          "opening": "Medals are going round necks, and the last runner is left with a bare one.",
+          "with": [],
+          "seconds": 11
         },
         {
           "topic": "binary-search",
@@ -61,22 +65,26 @@
             "F2"
           ],
           "angle": "About 20 steps for about a million items, but only because the items are sorted.",
-          "beat": "Teja and The Interviewer meet. Teja brags about 20 steps against a million and forgets to mention the one condition. The Interviewer asks for it. Teja has to correct himself in public. Loss number one goes on the board.",
+          "beat": "Teja wants the trophy engraved: a million items, about 20 steps. The Interviewer will not let go of it. He shuffles the million cards and asks Teja to do it again. Teja starts, halves, and throws away the half that held the card. The turn is one word he left out: sorted. He has to say it in public. Loss number one goes on the board, the trophy goes home with The Interviewer, and Teja wants a rematch.",
+          "opening": "Teja is kissing his own trophy when a hand takes hold of the other end.",
           "with": [
             "interviewer"
-          ]
+          ],
+          "seconds": 25
         }
       ],
       "priya": [
         {
           "topic": "retries-and-cascading-failures",
-          "type": "swipe",
+          "type": "reel",
           "facts": [
             "F1"
           ],
           "angle": "A cascading failure feeds itself: one part failing makes the next failure more likely.",
-          "beat": "First meeting: Priya arrives after dark at Wobblepass, a made-up ticket shop, and opens the case that runs all week. A healthy diagram loses one part per tap. She lists three suspects by name only: an index build, a cache that restarted, and the retries. She accuses nobody yet.",
-          "with": []
+          "beat": "Wobblepass, a made-up ticket shop, is gone and Priya wants to know how. She runs the night backwards: all dark, then one alive, then two, then three healthy servers. Everyone assumes three separate accidents. The turn: played forward again, each fall made the next one more likely. It was one failure feeding itself. She pins three suspects by name only, an index build, a cache that restarted, and the retries, and accuses nobody. Do not say what started it, and say that the first minute of trouble is still unknown. Payoff: it was never three deaths, it was one that spread.",
+          "opening": "The third server light dies in front of Priya. She checks her watch: 9:41 p.m.",
+          "with": [],
+          "seconds": 26
         },
         {
           "topic": "caching",
@@ -85,8 +93,10 @@
             "F1"
           ],
           "angle": "Cache-aside, step by step: check the cache, on a miss read the database, store the result, return it.",
-          "beat": "Priya shows Wobblepass alive, one ordinary request on an ordinary afternoon, because you cannot read a crime scene until you know what normal looked like. She does not enjoy how healthy it looks.",
-          "with": []
+          "beat": "A stakeout at Wobblepass on an ordinary afternoon, before it died. Two customers ask for the same page. She tails the first: it checks the cache, finds nothing, reads the database, leaves a copy in the cache, returns. She waits at the database door for the second, and it never comes, yet that customer got the page. Where did the answer come from? The turn: the first one left a copy behind, and the second found it. Payoff: this is what normal looks like. She writes down that she does not trust it. Show the shop's app doing each step for the request. The cache never reads the database itself here.",
+          "opening": "Priya is tailing a request down a corridor, whispering into her recorder.",
+          "with": [],
+          "seconds": 22
         },
         {
           "topic": "retries-and-cascading-failures",
@@ -95,8 +105,10 @@
             "F9"
           ],
           "angle": "Never retry a permanent error or a malformed request, because it will never succeed.",
-          "beat": "A small side case at a made-up form service. A client has knocked on the same door all night with a malformed request. The viewer decides whether one more try could ever save it.",
-          "with": []
+          "beat": "An interrogation at Mumbleform, a made-up form service. The client has sent the same malformed request once a minute all night and begs for one more try. Would knock 481 work? Offer the tempting outs: wait longer, knock more softly, or stop and fix the request. Payoff: a broken request stays broken however often it is sent. Patience was never the problem.",
+          "opening": "A fist hits the door at 6 a.m. Knock number 480. Priya opens before it lands again.",
+          "with": [],
+          "seconds": 11
         }
       ],
       "interviewer": [
@@ -107,19 +119,23 @@
             "F14"
           ],
           "angle": "Why binary search picks the middle: it keeps the larger leftover piece as small as possible, so the worst case is best.",
-          "beat": "First meeting: an almost empty room, a row of face-down sorted cards, one polite man. He asks which card to turn first. Most people say the middle. Then comes his real question, which is why.",
-          "with": []
+          "beat": "Nine sorted cards, face down, ten seconds on the wall. The candidate has the right card and expects a nod. He asks one word: why? Eight seconds. Because everyone does it is not an answer. The viewer must pick the reason. He slides the choice near one end to show the large piece you could be stuck with, then back to the middle. Payoff: the middle makes the worst leftover as small as it can be. The clock stops at one.",
+          "opening": "Clock running. The candidate reaches for the middle card and his hand comes down on top of it.",
+          "with": [],
+          "seconds": 14
         },
         {
           "topic": "database-indexes",
-          "type": "swipe",
+          "type": "reel",
           "facts": [
             "F1",
             "F2"
           ],
           "angle": "In PostgreSQL an index is separate from the table, so an ordinary index scan reads the index and then the heap.",
-          "beat": "He asks where the row is. The candidate points at the index. He waits. Tap by tap the second trip appears: entries that sit close together, pointing at rows scattered across the heap.",
-          "with": []
+          "beat": "The candidate has just claimed that the row is in the index. He lets the claim stand and hands over the index entry for a customer, found by city. The card holds a city and a pointer. There is no address on it. The lie is caught, silently. The candidate has to get up and walk to the heap, a separate room, to fetch the row. Then he hands over four neighbouring cards. The entries sat together, and in this table their rows happen to be scattered all over the room. Payoff: the index told you where the row is, and an ordinary index scan still has to go and read it.",
+          "opening": "He pushes one small card across the table. 'Read me the customer's address.'",
+          "with": [],
+          "seconds": 24
         },
         {
           "topic": "caching",
@@ -128,8 +144,296 @@
             "F13"
           ],
           "angle": "Do not open a design answer with a cache. Show the bottleneck first, then put rough numbers on it.",
-          "beat": "A candidate walks in already drawing a cache. He removes it from the board without a word and keeps removing it until the candidate names a bottleneck and puts a number next to it. Only then does the box stay.",
-          "with": []
+          "beat": "A silent tug of war at a whiteboard. The candidate wants a cache in the design. Draw, erase. Draw it bigger, erase. Draw it with a lock on it, erase. The turn: the candidate puts the marker down and points at the crowd of reads piling up at the database, then writes a rough number beside it. Use small invented numbers and say they are the candidate's estimate. Now the cache is drawn again and the eraser stays on the table. Payoff: name the bottleneck, give it a number, and only then earn the box.",
+          "opening": "The candidate is still drawing the cache box, and he is already erasing it.",
+          "with": [],
+          "seconds": 23
+        }
+      ],
+      "boardroom": [
+        {
+          "topic": "sql-or-nosql-and-consistency",
+          "type": "reel",
+          "facts": [
+            "F4",
+            "F5"
+          ],
+          "angle": "When the network splits, you must put consistency or availability first, and each one costs something.",
+          "beat": "Turn five at a made-up theatre with two ticket counters. One seat is left, each counter has a customer, and the counters can no longer talk. Two moves, and each looks right until its cost shows. Move one: refuse to answer until the counters agree, and a customer walks away with nothing. Rewind the board. Move two: keep answering, and a counter may be promising a seat from old data. The player begs Boardroom for the third move that costs nothing. The turn: he turns the box over, and there is none, because networks fail and the split is not yours to refuse. Payoff: when it splits, choose which one you give up. He smiles, resets the board and will not say what he would do. Make him warm, and completely maddening.",
+          "opening": "Two hands reach for the last seat on the board, and the cable between them snaps.",
+          "with": [],
+          "seconds": 28
+        },
+        {
+          "topic": "scaling-and-its-cost",
+          "type": "quiz",
+          "facts": [
+            "F14"
+          ],
+          "angle": "A query that does not match the shard key generally has to check every shard and merge the answers.",
+          "beat": "A treasure hunt on the board. Four vaults, orders split between them by customer. Asking for one customer's orders was a single hop. Now the player wants all of Friday's orders. How many vaults must the courier visit? Let one vault look tempting. Payoff: all four, then merge what they return, because the split was by customer and the question was about a day. The early move sends its bill now. Say generally, as the note does.",
+          "opening": "A courier piece bangs on a locked vault, finds nothing, and looks up at three more.",
+          "with": [],
+          "seconds": 13
+        },
+        {
+          "topic": "sql-or-nosql-and-consistency",
+          "type": "thread",
+          "facts": [
+            "F1",
+            "F2",
+            "F3"
+          ],
+          "angle": "Choose SQL or NoSQL by naming what the data needs, not by crowning a winner.",
+          "beat": "An argument that ends a friendship for about a day. Bhai demands a winner and declares that SQL is finished because it cannot scale. Boardroom gently takes the belt back: replication and sharding are standard ways to scale a relational database. Bhai, stung, demands that he at least pick someone. Boardroom answers only with needs: joins, transactions and a strict schema lean SQL, while a flexible schema, no complex joins and very high throughput lean NoSQL. Payoff: Bhai realises there are two trophies and no final. He swears he will make Boardroom pick a side before the week is out. No later item depends on that. A lean is not a ban: never say or imply that NoSQL has no transactions.",
+          "opening": "Big O Bhai is raising NoSQL's glove as champion. The bell has not rung yet.",
+          "with": [
+            "big-o-bhai"
+          ],
+          "seconds": 26
+        }
+      ],
+      "hood": [
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F7"
+          ],
+          "angle": "An ETag lets a client check a stale copy, and an unchanged resource gets a 304 with no body.",
+          "beat": "The page on the screen is complete, but the reply that just came for it had no body. He wants to know where the bytes are right now, and goes down to find out. Layer one, the screen. Layer two, the stored copy, which has gone stale. Layer three, a small label on it, the ETag. Layer four, the wire, carrying a request with that label up to the server. Layer five, the server compares labels: same version. It answers 304 with no body. The turn: nothing was lost, because the page did not have to be sent again. The bytes were in the stored copy all along. Payoff, very quietly: the shortest useful answer is you already have it. He should be so calm about something so strange that you want him to look at everything next.",
+          "opening": "He tips the server's reply upside down and shakes it. Nothing falls out.",
+          "with": [],
+          "seconds": 27
+        },
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F3"
+          ],
+          "angle": "Under HTTP/1.0 defaults each request opened its own connection. Persistent connections save the repeated handshakes.",
+          "beat": "Time is slowed until every step can be seen. A made-up page wants eight pictures and a user is waiting. Under HTTP/1.0 defaults he sinks to the wire and watches a handshake, a request, a reply, a goodbye. Then the same handshake again. Eight pictures, eight handshakes. You expected to see pictures and you mostly see greetings. The turn: HTTP/1.1 keeps the connection open by default, so further requests can reuse it without a new handshake. Do not promise that every browser uses only one connection, and give no timings. Payoff: the door was never slow, somebody kept rebuilding it.",
+          "opening": "A photo hangs frozen halfway across the wire. Hood stops one moment and steps inside it.",
+          "with": [],
+          "seconds": 25
+        },
+        {
+          "topic": "big-o-in-practice",
+          "type": "thread",
+          "facts": [
+            "F2",
+            "F3"
+          ],
+          "angle": "Appending to a list is amortized O(1): a rare append can cost O(n) when the storage is resized.",
+          "beat": "Teja says append is O(1), so every single append must cost the same, and dares Hood to find one that does not. Hood lets him keep going and says nothing, box after box, until the shelf is full. The next box needs a bigger shelf, and that single append is expensive. Teja calls it cheating. The turn: Hood then defends him. The bigger shelf has spare room, so the next few boxes are cheap again, and over many appends the cost evens out. Payoff: O(1) was one word short, amortized, and 'every append costs the same' was wrong. Hood nods once. Teja decides they are enemies.",
+          "opening": "Teja is slapping boxes onto a shelf at speed. Hood quietly says, 'That one was different.'",
+          "with": [
+            "teja"
+          ],
+          "seconds": 24
+        }
+      ],
+      "larry": [
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F8"
+          ],
+          "angle": "The first HTTP had only GET, no headers and no status codes, so an error came back as a page.",
+          "beat": "A ghost story by lamplight. A traveller knocks on the door of the first HTTP, the one later called 0.9. There is one word he can say: GET. No headers. He gets a page back and is glad of it. The turn: the page itself describes a problem. No number, no code, nothing on the envelope. The only way to know was to read the letter. Larry waits for you to laugh, then sets today's reply beside it with a status code on the front. Payoff: he admits the new way is better, one small number that says how it went. Then he blows out the lamp, annoyed. No dates and no names, since the note gives none. Make him the grandfather you would miss.",
+          "opening": "Larry holds a page to the lamp. 'It says there has been a problem. Politely.'",
+          "with": [],
+          "seconds": 27
+        },
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F2"
+          ],
+          "angle": "HTTP is stateless: there is no link between two requests. Cookies allow a session on top of it.",
+          "beat": "Larry only wants his room key. He gives his name, turns to pick up his bag, turns back, and the innkeeper has never seen him before. Same door, same minute, same man. Larry is offended and suspects a trick. The turn: the innkeeper is not being rude, he remembers nothing between one request and the next, and that is how the house was built. He hands Larry a brass token to show every time. Next visit, the token goes on the desk and the key comes over. Payoff: the protocol did not learn to remember, you carry the reminder. Say that cookies allow this on top of a stateless protocol, never that they make HTTP stateful. The innkeeper stands for HTTP itself. Do not claim that a server can never store anything about you.",
+          "opening": "The innkeeper looks Larry in the eye and asks his name. Again.",
+          "with": [],
+          "seconds": 23
+        },
+        {
+          "topic": "http-and-connections",
+          "type": "thread",
+          "facts": [
+            "F9"
+          ],
+          "angle": "no-cache allows storing but demands a check with the server before each reuse. no-store is the one that forbids storing.",
+          "beat": "The Intern believes a header has lied to them, on a private page at a made-up clinic app. Larry pours tea and asks what they think the name means. Do not store, obviously. The turn: he makes them read out what no-cache really says, which is that you may keep it, but ask the server before each reuse. The Intern is furious at whoever named it. Then what do I write? Larry waits until they find no-store by themselves. Payoff: he says 'Not bad, kid', and the Intern is far too pleased. The start of the friendship. Do not name whoever chose the name.",
+          "opening": "The Intern storms in waving a printout. 'I told it no-cache. It kept a copy!'",
+          "with": [
+            "intern"
+          ],
+          "seconds": 24
+        }
+      ],
+      "intern": [
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F4",
+            "F5"
+          ],
+          "angle": "POST is not guaranteed to be idempotent, so sending it again can repeat the effect.",
+          "beat": "They were asked to order one sofa for the office and said yes, of course. The made-up shop's page froze, so they sent the order again. And again. Seven times. They wanted one sofa and were being careful. The turn, in the middle of the panic: they thought asking twice was the same as asking once. That holds when a method is idempotent, like PUT or DELETE. This shop takes orders by POST, and POST makes no such promise. Payoff, sitting on sofa number seven: before you send it again, ask whether twice means the same as once. Then the doorbell rings. Make them honest and very easy to root for. Say it can repeat, never that every POST does.",
+          "opening": "The Intern is filming from behind a wall of sofas. A seventh is coming through the door.",
+          "with": [],
+          "seconds": 26
+        },
+        {
+          "topic": "http-and-connections",
+          "type": "reel",
+          "facts": [
+            "F10"
+          ],
+          "angle": "401 means you must authenticate first. 403 means you lack access rights.",
+          "beat": "The Intern said yes to updating a report, and the page keeps refusing them. So they log in again. New password. Longer password. Still refused, and footsteps are getting closer. The turn: they finally read the number on the page. Not 401, which despite the name Unauthorized means authenticate first. It is 403, you lack access rights. Four perfect passwords, and none of them was the problem. Payoff: 401, sign in. 403, ask for access. The footsteps stop at the desk, and it is only somebody bringing the access form. Never say that a 403 proves the server knows who you are.",
+          "opening": "A whisper from under a desk: 'I've changed my password four times. Security has noticed.'",
+          "with": [],
+          "seconds": 22
+        },
+        {
+          "topic": "big-o-in-practice",
+          "type": "quiz",
+          "facts": [
+            "F14"
+          ],
+          "angle": "len() is O(1) on a list, because the count is stored in the object.",
+          "beat": "Somebody asked how long the list is, and the Intern volunteered to count it. There are a million items. The whole room is nodding, and nobody admits that they are not sure what Python does either. So the Intern asks out loud: does len walk through all of them? Every item, half of them, or none? Payoff: none. The list keeps its own count and len reads it. The room pretends it knew.",
+          "opening": "'...four hundred and eleven, four hundred and twelve...' Nobody in the meeting stops the Intern.",
+          "with": [],
+          "seconds": 12
+        }
+      ],
+      "rhea": [
+        {
+          "topic": "sql-injection-and-access-control",
+          "type": "reel",
+          "facts": [
+            "F1",
+            "F2"
+          ],
+          "angle": "A parameterized query fixes the SQL structure first and binds the values separately, so input cannot rewrite it.",
+          "beat": "A break-in at Crustoria, a made-up pizza app that boasts it has nothing worth stealing. She only typed in the search box. Show the query glued together from text, with her input as a plain coloured block that slides out of the value slot and becomes part of the command. The app asked for a pizza name and got new instructions. The owner's plan is to ban the quote mark, and she raises an eyebrow. The turn: she fixes it herself in one move, with the structure set first and the value bound separately. Same input, same box, and now it is only a pizza with a very strange name. No results. Payoff: she looks delighted to be locked out. Never show or read out what she typed, only the block. Spend at least half the time on the fix. Make her the most fun person you would never lend your phone to.",
+          "opening": "Rhea types something odd into a pizza search, and strangers' orders pour out of the screen.",
+          "with": [],
+          "seconds": 27
+        },
+        {
+          "topic": "sql-injection-and-access-control",
+          "type": "quiz",
+          "facts": [
+            "F7",
+            "F13"
+          ],
+          "angle": "Changing an ID and reaching someone else's object means the object-level authorization check is missing.",
+          "beat": "Spot the hole before she tells you. She is properly logged in to a made-up dry cleaner, looking at her own receipt, number 41. She asks for number 42 and the app is happy to help. The login worked. The page worked. So what is missing? Offer a stronger password, a faster server, and a check that this receipt is hers. Payoff: the app checked that she was somebody, and never checked that the receipt was hers. The fix gets half the time: look the receipt up by its number and its owner, with the owner taken from the session, and 42 comes back as not found. She hangs a stranger's coat back up.",
+          "opening": "Rhea changes 41 to 42 in the address bar, then covers a stranger's name with her hand.",
+          "with": [],
+          "seconds": 13
+        },
+        {
+          "topic": "sql-injection-and-access-control",
+          "type": "thread",
+          "facts": [
+            "F12",
+            "F14"
+          ],
+          "angle": "Hiding a button is not security. Client-side checks are easy to bypass, so the server must decide.",
+          "beat": "The Intern has secured a made-up cafe app by hiding the delete button. Rhea congratulates them, holding the only copy of the menu. But there is no button! She did not need one, she sent the request herself. The Intern offers to hide it harder. The turn: she asks who said yes when the request arrived. The server did, without asking anything. Payoff: the hidden button was good manners, and the server has to be the one that says no. The fix gets half the time: the same request arrives again, the server checks whether this user may delete, and refuses. Never show the request itself. She gives the menu back, and the Intern checks behind them for the rest of the day.",
+          "opening": "The Intern proudly points at the spot where the delete button used to be. Behind them, the menu vanishes.",
+          "with": [
+            "intern"
+          ],
+          "seconds": 23
+        }
+      ],
+      "big-o-bhai": [
+        {
+          "topic": "big-o-in-practice",
+          "type": "reel",
+          "facts": [
+            "F8"
+          ],
+          "angle": "Growth decides the winner: for a million items, n log n is about 20 million and n squared is a trillion.",
+          "beat": "The final, n log n against n squared. With ten items on the field it is about 33 steps against 100, and Bhai declares that nobody will ever notice the difference. He has called it early and he is wrong. The gates open and n keeps growing. He scrambles back to the microphone as the squared side's scoreboard runs out of room. The turn: at a million items it is about 20 million against a trillion, and the stadium goes silent. Payoff, the one calm line: the small game never told you who wins, the growth did. Then he is shouting again, back to the start. These are step counts, not seconds. Introduce him as pure joy at full volume.",
+          "opening": "'It's all over! Go home!' Bhai is packing up his microphone as the crowd starts doubling.",
+          "with": [],
+          "seconds": 25
+        },
+        {
+          "topic": "big-o-in-practice",
+          "type": "reel",
+          "facts": [
+            "F4",
+            "F10"
+          ],
+          "angle": "Taking from the front of a list is O(n), because every later element has to shift by one slot.",
+          "beat": "One person leaves the front, and ten thousand people pick up their bags and shuffle one place. Bhai calls it as the greatest team movement he has ever seen. Then the next one is served, and all of them shuffle again. He is losing his voice and the queue has barely changed. The turn: somebody leaves from the back, and nobody moves at all. Silence. He checks the replay. Payoff, calm: in a list, popping the front makes everyone behind it move, and popping the end moves nobody. For work at both ends the Python docs point to a deque. The match finished ten minutes ago and he missed it.",
+          "opening": "Bhai turns his back on the final to commentate on the tea queue. Someone just got served!",
+          "with": [],
+          "seconds": 24
+        },
+        {
+          "topic": "big-o-in-practice",
+          "type": "quiz",
+          "facts": [
+            "F5"
+          ],
+          "angle": "x in a list is O(n). x in a set is O(1) on average.",
+          "beat": "A photo finish, stopped before the finish. One guard holds the guest names as a list, the other holds the same names as a set. The gates let in a hundred times more guests. Whose search grows with the crowd? The viewer calls it before the replay. Payoff: the list guard may have to check every name, while the set guard's work stays about the same on average. Keep the words on average. Bhai had cheered for the wrong guard and denies it.",
+          "opening": "Two guards launch off the line to find one fan's name. The picture freezes on Bhai's scream.",
+          "with": [],
+          "seconds": 12
+        }
+      ],
+      "bill-shock": [
+        {
+          "topic": "scaling-and-its-cost",
+          "type": "reel",
+          "facts": [
+            "F11"
+          ],
+          "angle": "Adding app servers can move the problem downstream, where the database must handle more connections at once.",
+          "beat": "An audit of Sockdrawer, a made-up sock shop. Total first, reason later. App servers: were two, now ten. Approved, installed, celebrated with cake. The cake is also on the receipt. The site is still slow, and the owner wants to buy ten more. Bill runs a finger up the paper looking for the line that nobody read. The turn: Database, quantity one. Ten servers are now opening connections to the same database at the same time. They did not remove the queue, they moved it. Payoff: find where the queue is before you pay for more doors. He stamps the receipt and charges them for the ink. Count servers and give no prices. Say it can move the problem, not that it always does. Make him so dry that he is funny without one smile.",
+          "opening": "A receipt is printing past Bill's ankles. He reads the last line: 'Still slow.'",
+          "with": [],
+          "seconds": 26
+        },
+        {
+          "topic": "scaling-and-its-cost",
+          "type": "reel",
+          "facts": [
+            "F9"
+          ],
+          "angle": "A single load balancer is itself a single point of failure. Running several reduces the risk but adds complexity.",
+          "beat": "A confession, itemised. At Lampadaire, a made-up lamp shop, Bill was proud of a saving: four servers so that one could fail, and just one load balancer in front, because a second looked like a luxury. Tonight all four servers are healthy, and nobody can reach any of them. He reads out the health checks. Fine. Fine. Fine. Fine. The turn: the one box he saved on was the one that everything passed through. He signs for a second with visible pain, and a new line appears on the bill: complexity. Payoff: the cheapest line was holding up all the others. Say several reduce the risk, never that they remove it.",
+          "opening": "Every screen in the shop goes black. Bill raises one hand. 'That was me.'",
+          "with": [],
+          "seconds": 24
+        },
+        {
+          "topic": "sql-or-nosql-and-consistency",
+          "type": "thread",
+          "facts": [
+            "F10",
+            "F6"
+          ],
+          "angle": "A replica does not make every write safe: with asynchronous replication, a crash can lose committed writes not yet copied.",
+          "beat": "A trial at a made-up flower shop, Petalodge, running PostgreSQL. Priya prosecutes, and the charge is that Bill's savings lost three orders. Bill calmly produces a receipt: one replica, paid in full. For the first time Priya has the wrong crime, and she hates it. The turn: she asks which setting he used. The default, it was free. The default is asynchronous, the primary crashed, the replica was promoted, and those three committed writes had not been copied to it yet. Bill asks what synchronous costs, and she tells him that commits wait longer. He goes pale. Payoff: a replica is a copy that may be slightly behind, and closing most of that gap is paid for in waiting. Verdict: both are partly right, neither will say so, and he keeps the receipt. This is a separate case. Do not connect it to Wobblepass.",
+          "opening": "Priya drops three paid orders on the table. 'The database we have now has never heard of these.'",
+          "with": [
+            "priya"
+          ],
+          "seconds": 28
         }
       ]
     },
@@ -765,5 +1069,6 @@
     }
   },
   "approved": true,
-  "headNote": "Approved. I read all 63 items beside their facts. Each teaches one thing without its story, and no lesson is taught twice. The three arcs are settled by facts, not by drama, and every arc ends by Tuesday. Days differ in case, setting and who loses. Wording changed, no item replaced. Omkar's flags: (1) Friday, L + (R - L) / 2 is presented only for positive L and R, inside the same reel. (2) Monday, the L = -1 setup says nothing about overflow and keeps the midpoint formula off screen. (3) Sunday, the traffic test is now 'is this too much?', which goes from false to true as F7 and F12 need. (4) The abba reel, the negative L thread and the edges quiz each carry their own setup. I also did this for the other items that leaned on an earlier post. Claims tightened: Saturday's log search has a test that one minute can answer; Sunday's record quiz shows that the shrink loop changes too; Sunday's 64 needs every attempt to fail; Monday's revival follows the order in the note and keeps the textbook numbers away from Wobblepass; Monday's retry quiz names no layer as always right; Tuesday's budget caps retries, not first attempts. Supporting facts were added to an item's list where its beat uses them. The first or main fact is still the lesson. To creators: the limits written in a beat are part of the item. Change the joke, not the limit."
+  "todayApproved": true,
+  "headNote": "Approved, all seven days: the other six were read beside their facts earlier, and today's 30 items from 10 creators were checked again on their own. Today: overclaims were tightened in place, Rhea shows only the idea of a flaw and gives half the time to the fix, and nothing was replaced. Each teaches one thing without its story, and no lesson is taught twice. The three arcs are settled by facts, not by drama, and every arc ends by Tuesday. Days differ in case, setting and who loses. Wording changed, no item replaced. Omkar's flags: (1) Friday, L + (R - L) / 2 is presented only for positive L and R, inside the same reel. (2) Monday, the L = -1 setup says nothing about overflow and keeps the midpoint formula off screen. (3) Sunday, the traffic test is now 'is this too much?', which goes from false to true as F7 and F12 need. (4) The abba reel, the negative L thread and the edges quiz each carry their own setup. I also did this for the other items that leaned on an earlier post. Claims tightened: Saturday's log search has a test that one minute can answer; Sunday's record quiz shows that the shrink loop changes too; Sunday's 64 needs every attempt to fail; Monday's revival follows the order in the note and keeps the textbook numbers away from Wobblepass; Monday's retry quiz names no layer as always right; Tuesday's budget caps retries, not first attempts. Supporting facts were added to an item's list where its beat uses them. The first or main fact is still the lesson. To creators: the limits written in a beat are part of the item. Change the joke, not the limit."
 }

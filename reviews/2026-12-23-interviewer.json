@@ -6,11 +6,8 @@
    "facts": 5,
    "fun": 4,
    "reasons": [
-    "Repair holds. Quiz option 2 is now 'Any other first card could lose the target for good', which is clearly false, and the why answers it directly: 'any split still finds the target'.",
-    "Each other wrong option is false and answered in the why: nothing makes the middle likelier, and a lucky card 2 finishes in one turn, so 'always fewer turns' fails. Option 3 is the only right answer and the index points to it.",
-    "Counted for all nine first cards: larger leftover is 8, 7, 6, 5, 4, 5, 6, 7, 8. So 'seven can remain' after card 2 and 'four at most' after the middle are both exact, and only the middle gives 4. Matches F14.",
-    "Scenes agree: nine cards, the fifth lifts for the middle, then card 2 shows 8, below 31, and only card 1 dims. A quiz stops at its question, so there is no automatic loop.",
-    "The new caption gives the real reason, and the app hides it until the answer. Recall has one right option and its why holds. The 'Give me a reason not to' turn is still his."
+    "Matches binary-search F14. With nine cards, the second card leaves 1 and 7 and the middle leaves 4 and 4, in the picture and in the answer. Answer index 2 is right, and each wrong option is refuted correctly.",
+    "\"Why?\" and the silence after it are the hook. Cold and short, clearly him."
    ]
   },
   {
@@ -19,10 +16,8 @@
    "facts": 5,
    "fun": 4,
    "reasons": [
-    "Matches F1 and F2 and keeps the hedges: 'ordinary' index scan, entries 'usually' close together, rows that 'can be' anywhere. The heap is introduced as PostgreSQL's in both text and voice.",
-    "The picture agrees with the words: three neighboring Lima entries, one link to one row first, then three links to three rows apart in the heap (Ana, Ravi, Mei). The labels '1. index' and '2. heap' give the order. Recall has one right option and its why holds.",
-    "Optional: start the caption with 'In PostgreSQL,'. F1 is about PostgreSQL, and some other databases store the row inside an index. The topic title under the caption already says PostgreSQL, so this does not block.",
-    "'And?' alone on a silent stage is the best beat of the three posts, and it is his voice."
+    "Matches database-indexes F1 and F2. It says ordinary index scan and in this table, so nothing is overclaimed. Row 7 is the seventh box, and the four scattered rows match their four links.",
+    "He catches the lie with three words, \"City. Pointer. And?\", and the candidate's walk makes the second read easy to remember."
    ]
   },
   {
@@ -31,11 +26,9 @@
    "facts": 5,
    "fun": 4,
    "reasons": [
-    "Repair holds. Scene 6 now states the limit before the conclusion: 100 seconds of query time arrive each second, 'Say this database can do twenty', then 'That is a bottleneck'. 100 against 20 is five times over, so the conclusion follows from the example.",
-    "Traced: 200 ms is 0.2 s, times 500 a second is 100 seconds of query time per second. Voice, text and counters agree on 200 ms, 500/s, 100 s/s and max 20 s/s. The units match, so the two totals can be compared. 'Say' marks both the query and the limit as made up.",
-    "Scene 7 keeps 100 s/s beside max 20 s/s, so the number no longer reads as one slow query. It shows the load that justified the cache, and the post never claims a result after caching.",
-    "The cache is on the board in scenes 1, 3 and 7 and off it in 2, 4, 5 and 6, as the voice says. In the loop back, app, database, cache and both links keep their places, the counters fade and the database returns to its normal color. No stale number remains. Durations total 33 seconds.",
-    "Caption, claim, recall answer and why agree with F13. The removed cache and 'So may you' still carry his voice."
+    "Rechecked after repair, frame by frame. In scene 1 the cache box tips over and fades behind the eraser, with crumbs under it, as he says he has erased it.",
+    "Three erasures now hold: scenes 1, 3 and 5. After that the eraser stays down and the cache survives.",
+    "Matches caching F13. The 900 and 300 bars are to scale and called the candidate's guess. The recall is right."
    ]
   }
  ]

@@ -1,0 +1,4562 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-big-o-bhai-1",
+   "type": "reel",
+   "topic": "big-o-in-practice",
+   "lesson": "After this, he will know that a small input hides the gap: at a million items n log n is about 20 million steps and n squared is a trillion.",
+   "hook": "Worst call of my career. Watch the crowd.",
+   "caption": "Steps, not seconds: at a million items, about 20 million against a trillion.",
+   "claims": [
+    {
+     "text": "For a million items, n log2 n is about 20 million and n squared is a trillion. Growth decides the winner.",
+     "fact": "F8"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "It's all over! Go home, everybody!",
+     "dur": 2.2,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "smug",
+       "color": "base",
+       "at": [
+        1.3,
+        -1,
+        1
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ]
+      },
+      {
+       "id": "case",
+       "shape": "box",
+       "at": [
+        -1.4,
+        -2.2,
+        1.2
+       ],
+       "size": [
+        1.2,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "MIC",
+       "fx": "shake"
+      },
+      {
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        0,
+        2.3,
+        -1
+       ],
+       "size": [
+        5,
+        1.2,
+        0.2
+       ],
+       "color": "base",
+       "label": "MATCH OVER"
+      }
+     ]
+    },
+    {
+     "say": "Ten items, thirty-three steps against a hundred. Nobody'll ever notice!",
+     "dur": 3.4,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "happy",
+       "color": "base",
+       "at": [
+        -2.9,
+        -1.5,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ]
+      },
+      {
+       "id": "log",
+       "shape": "bar",
+       "at": [
+        -0.2,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.3,
+        0.277,
+        1
+       ],
+       "color": "good",
+       "label": "n log n"
+      },
+      {
+       "id": "sq",
+       "shape": "bar",
+       "at": [
+        2.4,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.5,
+        0.833,
+        1
+       ],
+       "color": "bad",
+       "label": "n squared"
+      },
+      {
+       "id": "ns10",
+       "shape": "number",
+       "at": [
+        -0.2,
+        -1.823,
+        0.6
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "base",
+       "value": 33,
+       "prefix": "~"
+      },
+      {
+       "id": "qs10",
+       "shape": "number",
+       "at": [
+        2.4,
+        -1.267,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "base",
+       "value": 100
+      },
+      {
+       "id": "i0",
+       "shape": "ball",
+       "at": [
+        -3.6,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i1",
+       "shape": "ball",
+       "at": [
+        -2.8,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i2",
+       "shape": "ball",
+       "at": [
+        -2.0,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i3",
+       "shape": "ball",
+       "at": [
+        -1.2,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i5",
+       "shape": "ball",
+       "at": [
+        0.4,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i6",
+       "shape": "ball",
+       "at": [
+        1.2,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i7",
+       "shape": "ball",
+       "at": [
+        2.0,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i8",
+       "shape": "ball",
+       "at": [
+        2.8,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i9",
+       "shape": "ball",
+       "at": [
+        3.6,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "n10",
+       "shape": "number",
+       "at": [
+        0,
+        3.3,
+        0
+       ],
+       "size": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "color": "accent",
+       "value": 10,
+       "prefix": "n = "
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "Wait. Who opened the gates?",
+     "dur": 1.9,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        -2.9,
+        -1.5,
+        1
+       ],
+       "size": [
+        2.6,
+        2.6,
+        2.6
+       ]
+      },
+      {
+       "id": "log",
+       "shape": "bar",
+       "at": [
+        -0.2,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.3,
+        0.277,
+        1
+       ],
+       "color": "good",
+       "label": "n log n"
+      },
+      {
+       "id": "sq",
+       "shape": "bar",
+       "at": [
+        2.4,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.5,
+        0.833,
+        1
+       ],
+       "color": "bad",
+       "label": "n squared"
+      },
+      {
+       "id": "i0",
+       "shape": "ball",
+       "at": [
+        -3.6,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i1",
+       "shape": "ball",
+       "at": [
+        -2.8,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i2",
+       "shape": "ball",
+       "at": [
+        -2.0,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i3",
+       "shape": "ball",
+       "at": [
+        -1.2,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i5",
+       "shape": "ball",
+       "at": [
+        0.4,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i6",
+       "shape": "ball",
+       "at": [
+        1.2,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i7",
+       "shape": "ball",
+       "at": [
+        2.0,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i8",
+       "shape": "ball",
+       "at": [
+        2.8,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i9",
+       "shape": "ball",
+       "at": [
+        3.6,
+        2.2,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i10",
+       "shape": "ball",
+       "at": [
+        -3.6,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i11",
+       "shape": "ball",
+       "at": [
+        -2.8,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i12",
+       "shape": "ball",
+       "at": [
+        -2.0,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i13",
+       "shape": "ball",
+       "at": [
+        -1.2,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i14",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i15",
+       "shape": "ball",
+       "at": [
+        0.4,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i16",
+       "shape": "ball",
+       "at": [
+        1.2,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i17",
+       "shape": "ball",
+       "at": [
+        2.0,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i18",
+       "shape": "ball",
+       "at": [
+        2.8,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "i19",
+       "shape": "ball",
+       "at": [
+        3.6,
+        1.45,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "accent"
+      }
+     ],
+     "pause": 0.3,
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "Twenty items, and n squared leaps to four hundred!",
+     "dur": 3.1,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        -2.9,
+        -1.5,
+        1
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ]
+      },
+      {
+       "id": "log",
+       "shape": "bar",
+       "at": [
+        -0.2,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.3,
+        0.72,
+        1
+       ],
+       "color": "good",
+       "label": "n log n"
+      },
+      {
+       "id": "sq",
+       "shape": "bar",
+       "at": [
+        2.4,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.5,
+        3.333,
+        1
+       ],
+       "color": "bad",
+       "label": "n squared"
+      },
+      {
+       "id": "ns20",
+       "shape": "number",
+       "at": [
+        -0.2,
+        -1.38,
+        0.6
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "base",
+       "value": 86,
+       "prefix": "~"
+      },
+      {
+       "id": "qs20",
+       "shape": "number",
+       "at": [
+        2.4,
+        1.233,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "base",
+       "value": 400
+      },
+      {
+       "id": "n20",
+       "shape": "number",
+       "at": [
+        -1.9,
+        3.2,
+        0
+       ],
+       "size": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "color": "accent",
+       "value": 20,
+       "prefix": "n = "
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "Forty! Sixteen hundred! He's through the roof!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        -3,
+        -1.9,
+        1
+       ],
+       "size": [
+        1.8,
+        1.8,
+        1.8
+       ]
+      },
+      {
+       "id": "log",
+       "shape": "bar",
+       "at": [
+        -0.2,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.3,
+        1.774,
+        1
+       ],
+       "color": "good",
+       "label": "n log n"
+      },
+      {
+       "id": "sq",
+       "shape": "bar",
+       "at": [
+        2.4,
+        -2.6,
+        0
+       ],
+       "size": [
+        1.5,
+        13.333,
+        1
+       ],
+       "color": "bad",
+       "label": "n squared",
+       "fx": "shake"
+      },
+      {
+       "id": "ns40",
+       "shape": "number",
+       "at": [
+        -0.2,
+        -0.326,
+        0.6
+       ],
+       "size": [
+        0.75,
+        0.75,
+        0.75
+       ],
+       "color": "base",
+       "value": 213,
+       "prefix": "~"
+      },
+      {
+       "id": "qs40",
+       "shape": "number",
+       "at": [
+        2.4,
+        0.6,
+        0.8
+       ],
+       "size": [
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "base",
+       "value": 1600
+      },
+      {
+       "id": "n40",
+       "shape": "number",
+       "at": [
+        -1.9,
+        3.2,
+        0
+       ],
+       "size": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "color": "accent",
+       "value": 40,
+       "prefix": "n = "
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "My mic! A thousand items, and he's at a million!",
+     "dur": 3.4,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "angry",
+       "color": "base",
+       "at": [
+        -1.6,
+        -1.7,
+        1.5
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ]
+      },
+      {
+       "id": "case",
+       "shape": "box",
+       "at": [
+        1.3,
+        -2.5,
+        1.5
+       ],
+       "size": [
+        1.2,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "MIC",
+       "fx": "collapse"
+      },
+      {
+       "id": "nsK",
+       "shape": "number",
+       "at": [
+        0,
+        0.9,
+        0
+       ],
+       "size": [
+        1,
+        1,
+        1
+       ],
+       "color": "base",
+       "value": 9966,
+       "prefix": "~"
+      },
+      {
+       "id": "qsK",
+       "shape": "number",
+       "at": [
+        0,
+        2.2,
+        0
+       ],
+       "size": [
+        1.3,
+        1.3,
+        1.3
+       ],
+       "color": "base",
+       "value": 1000000,
+       "fx": "shake"
+      },
+      {
+       "id": "n1000",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent",
+       "value": 1000,
+       "prefix": "n = "
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "A million items! n log n, about twenty million.",
+     "dur": 3.1,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0,
+        -1.7,
+        1.2
+       ],
+       "size": [
+        3,
+        3,
+        3
+       ]
+      },
+      {
+       "id": "ns",
+       "shape": "number",
+       "at": [
+        0,
+        1.4,
+        0
+       ],
+       "size": [
+        1.2,
+        1.2,
+        1.2
+       ],
+       "color": "base",
+       "value": 20000000,
+       "prefix": "~"
+      },
+      {
+       "id": "n1000000",
+       "shape": "number",
+       "at": [
+        0,
+        3.2,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent",
+       "value": 1000000,
+       "prefix": "n = "
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "n squared... a trillion.",
+     "dur": 1.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0,
+        -2.6,
+        -1
+       ],
+       "size": [
+        1.3,
+        1.3,
+        1.3
+       ]
+      },
+      {
+       "id": "ns",
+       "shape": "number",
+       "at": [
+        0,
+        -0.6,
+        0
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base",
+       "value": 20000000,
+       "prefix": "~"
+      },
+      {
+       "id": "qs",
+       "shape": "number",
+       "at": [
+        0,
+        1.2,
+        1
+       ],
+       "size": [
+        1.6,
+        1.6,
+        1.6
+       ],
+       "color": "base",
+       "value": 1000000000000
+      },
+      {
+       "id": "n1000000",
+       "shape": "number",
+       "at": [
+        0,
+        3.2,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent",
+       "value": 1000000,
+       "prefix": "n = "
+      }
+     ],
+     "pause": 1.3,
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "The small game hid the gap. The growth decides who wins.",
+     "dur": 3.7,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "flat",
+       "color": "base",
+       "at": [
+        0,
+        -0.9,
+        1.5
+       ],
+       "size": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "id": "ns",
+       "shape": "number",
+       "at": [
+        0,
+        2.5,
+        0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base",
+       "value": 20000000,
+       "prefix": "~"
+      },
+      {
+       "id": "qs",
+       "shape": "number",
+       "at": [
+        0,
+        3.4,
+        0
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "base",
+       "value": 1000000000000
+      }
+     ],
+     "pause": 0.6
+    },
+    {
+     "say": "Next match! Ten items! Oh, it's all over!",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "smug",
+       "color": "base",
+       "at": [
+        1.3,
+        -1,
+        1
+       ],
+       "size": [
+        3.4,
+        3.4,
+        3.4
+       ]
+      },
+      {
+       "id": "case",
+       "shape": "box",
+       "at": [
+        -1.4,
+        -2.2,
+        1.2
+       ],
+       "size": [
+        1.2,
+        0.8,
+        0.6
+       ],
+       "color": "accent",
+       "label": "MIC"
+      },
+      {
+       "id": "sign",
+       "shape": "slab",
+       "at": [
+        0,
+        2.3,
+        -1
+       ],
+       "size": [
+        5,
+        1.2,
+        0.2
+       ],
+       "color": "base",
+       "label": "MATCH OVER",
+       "fx": "shake"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "Going from 1,000 to 1,000,000 items, how much do n squared steps grow?",
+    "options": [
+     "A thousand times",
+     "About two thousand times",
+     "A million times"
+    ],
+    "answer": 2,
+    "why": "A thousand times more items means a thousand times a thousand more steps. n log n grows only about 2,000 times over the same jump."
+   }
+  },
+  {
+   "id": "2026-12-23-big-o-bhai-2",
+   "type": "reel",
+   "topic": "big-o-in-practice",
+   "lesson": "After this, he will know that popping the front of a list is O(n) because every later element shifts, while popping the end shifts nothing.",
+   "hook": "Why did ten thousand people move for tea?",
+   "caption": "pop(0) moves everyone behind it. For both ends, collections.deque.",
+   "claims": [
+    {
+     "text": "Popping the front of a list shifts every later element by one slot. Popping the end shifts nothing.",
+     "fact": "F4"
+    },
+    {
+     "text": "For adding and removing at both ends, the Python docs point to collections.deque.",
+     "fact": "F10"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Forget the final! Somebody just got served!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "happy",
+       "color": "base",
+       "at": [
+        1.7,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ]
+      },
+      {
+       "id": "fin",
+       "shape": "slab",
+       "at": [
+        1.8,
+        3.5,
+        -2
+       ],
+       "size": [
+        3.4,
+        1,
+        0.2
+       ],
+       "color": "dim",
+       "label": "THE FINAL"
+      },
+      {
+       "id": "deep",
+       "shape": "number",
+       "at": [
+        -1.2,
+        2.6,
+        0
+       ],
+       "size": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "color": "accent",
+       "value": 10000,
+       "suffix": " deep"
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b0",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.5,
+        2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "good",
+       "fx": "float"
+      },
+      {
+       "id": "h0",
+       "shape": "ball",
+       "at": [
+        -2.9,
+        -1.82,
+        2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    },
+    {
+     "say": "Nine thousand, nine hundred and ninety-nine people, all shuffling up one!",
+     "dur": 3.7,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "happy",
+       "color": "base",
+       "at": [
+        1.7,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ]
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "moves",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        0
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "value": 9999,
+       "suffix": " steps"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    },
+    {
+     "say": "Greatest team movement I've ever seen!",
+     "dur": 2.2,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "happy",
+       "color": "base",
+       "at": [
+        0.6,
+        -1.3,
+        2.5
+       ],
+       "size": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "moves",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        0
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "value": 9999,
+       "suffix": " steps",
+       "fx": "pulse"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    },
+    {
+     "say": "Next one's served, and... no. All of them, again!",
+     "dur": 3.1,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        1.7,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ]
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.5,
+        2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "good"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -2.9,
+        -1.82,
+        2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b8",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h8",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "moves",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        0
+       ],
+       "size": [
+        0.95,
+        0.95,
+        0.95
+       ],
+       "color": "accent",
+       "value": 19997,
+       "suffix": " steps"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    },
+    {
+     "say": "Two teas. Nearly twenty thousand steps.",
+     "dur": 2.2,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "sad",
+       "color": "base",
+       "at": [
+        0,
+        -1.7,
+        2.4
+       ],
+       "size": [
+        3.2,
+        3.2,
+        3.2
+       ]
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b8",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h8",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "moves",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        0
+       ],
+       "size": [
+        1.1,
+        1.1,
+        1.1
+       ],
+       "color": "accent",
+       "value": 19997,
+       "suffix": " steps",
+       "fx": "shake"
+      }
+     ],
+     "pause": 0.3,
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    },
+    {
+     "say": "Hang on. Someone's leaving from the back.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "flat",
+       "color": "base",
+       "at": [
+        0.2,
+        -1.6,
+        2
+       ],
+       "size": [
+        2.3,
+        2.3,
+        2.3
+       ]
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b8",
+       "shape": "box",
+       "at": [
+        4,
+        0.7,
+        0.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "good"
+      },
+      {
+       "id": "h8",
+       "shape": "ball",
+       "at": [
+        4,
+        1.38,
+        0.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      }
+     ],
+     "cam": {
+      "x": 1,
+      "y": 0.6,
+      "zoom": 1.12
+     }
+    },
+    {
+     "say": "Nobody moved.",
+     "dur": 1.4,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0.2,
+        -1.6,
+        2
+       ],
+       "size": [
+        2.3,
+        2.3,
+        2.3
+       ]
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "zero",
+       "shape": "number",
+       "at": [
+        1,
+        3.9,
+        0
+       ],
+       "size": [
+        1,
+        1,
+        1
+       ],
+       "color": "accent",
+       "value": 0,
+       "suffix": " steps"
+      }
+     ],
+     "pause": 1.1,
+     "cam": {
+      "x": 1,
+      "y": 0.6,
+      "zoom": 1.12
+     }
+    },
+    {
+     "say": "Check the replay. Nobody!",
+     "dur": 1.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0.6,
+        -1.4,
+        2
+       ],
+       "size": [
+        2.9,
+        2.9,
+        2.9
+       ]
+      },
+      {
+       "id": "rep",
+       "shape": "slab",
+       "at": [
+        1,
+        3.9,
+        0
+       ],
+       "size": [
+        2.8,
+        0.8,
+        0.2
+       ],
+       "color": "accent",
+       "label": "REPLAY",
+       "fx": "pulse"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b7",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h7",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b8",
+       "shape": "box",
+       "at": [
+        4,
+        0.7,
+        0.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "good"
+      },
+      {
+       "id": "h8",
+       "shape": "ball",
+       "at": [
+        4,
+        1.38,
+        0.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "good"
+      }
+     ],
+     "pause": 0.3,
+     "cam": {
+      "x": 1,
+      "y": 0.6,
+      "zoom": 1.12
+     }
+    },
+    {
+     "say": "In a list, pop the front and everyone behind it shifts. Pop the end, nobody does.",
+     "dur": 5.3,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "flat",
+       "color": "base",
+       "at": [
+        0,
+        -1.4,
+        1
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ]
+      },
+      {
+       "id": "code",
+       "shape": "code",
+       "at": [
+        0,
+        2.1,
+        0
+       ],
+       "size": [
+        6.4,
+        2.6,
+        0.1
+       ],
+       "color": "base",
+       "lines": [
+        "queue.pop(0)  # O(n), all shift",
+        "queue.pop()   # nobody shifts",
+        "collections.deque  # both ends"
+       ],
+       "hot": [
+        0,
+        1
+       ]
+      }
+     ],
+     "pause": 0.4
+    },
+    {
+     "say": "Working both ends? The Python docs say deque.",
+     "dur": 2.8,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "smug",
+       "color": "base",
+       "at": [
+        0,
+        -1.4,
+        1
+       ],
+       "size": [
+        3.6,
+        3.6,
+        3.6
+       ]
+      },
+      {
+       "id": "code",
+       "shape": "code",
+       "at": [
+        0,
+        2.1,
+        0
+       ],
+       "size": [
+        6.4,
+        2.6,
+        0.1
+       ],
+       "color": "base",
+       "lines": [
+        "queue.pop(0)  # O(n), all shift",
+        "queue.pop()   # nobody shifts",
+        "collections.deque  # both ends"
+       ],
+       "hot": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "say": "The final ended ten minutes ago?",
+     "dur": 2.2,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        1.7,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ]
+      },
+      {
+       "id": "fin",
+       "shape": "slab",
+       "at": [
+        1.8,
+        3.5,
+        -2
+       ],
+       "size": [
+        3.4,
+        1,
+        0.2
+       ],
+       "color": "bad",
+       "label": "THE FINAL",
+       "fx": "collapse"
+      },
+      {
+       "id": "tea",
+       "shape": "slab",
+       "at": [
+        -3.4,
+        1.3,
+        0.6
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.4
+       ],
+       "color": "accent",
+       "label": "TEA"
+      },
+      {
+       "id": "b0",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.5,
+        1.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h0",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.18,
+        1.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b1",
+       "shape": "box",
+       "at": [
+        -1.35,
+        -0.08,
+        0.5
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h1",
+       "shape": "ball",
+       "at": [
+        -1.35,
+        0.6,
+        0.5
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b2",
+       "shape": "box",
+       "at": [
+        -0.4,
+        0.34,
+        -0.2
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h2",
+       "shape": "ball",
+       "at": [
+        -0.4,
+        1.02,
+        -0.2
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b3",
+       "shape": "box",
+       "at": [
+        0.55,
+        0.76,
+        -0.9
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h3",
+       "shape": "ball",
+       "at": [
+        0.55,
+        1.44,
+        -0.9
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b4",
+       "shape": "box",
+       "at": [
+        1.5,
+        1.18,
+        -1.6
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h4",
+       "shape": "ball",
+       "at": [
+        1.5,
+        1.86,
+        -1.6
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b5",
+       "shape": "box",
+       "at": [
+        2.45,
+        1.6,
+        -2.3
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h5",
+       "shape": "ball",
+       "at": [
+        2.45,
+        2.28,
+        -2.3
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      },
+      {
+       "id": "b6",
+       "shape": "box",
+       "at": [
+        3.4,
+        2.02,
+        -3.0
+       ],
+       "size": [
+        0.6,
+        0.9,
+        0.45
+       ],
+       "color": "base"
+      },
+      {
+       "id": "h6",
+       "shape": "ball",
+       "at": [
+        3.4,
+        2.7,
+        -3.0
+       ],
+       "size": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "color": "base"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0.4
+     }
+    }
+   ],
+   "recall": {
+    "q": "A loop calls pop(0) on a long Python list until it is empty. What makes it slow?",
+    "options": [
+     "Every pop shifts all the items left",
+     "Every pop searches for the smallest item",
+     "Every pop sorts the list again"
+    ],
+    "answer": 0,
+    "why": "Each pop from the front is O(n), because every later element moves one slot. The docs point to collections.deque for work at both ends."
+   }
+  },
+  {
+   "id": "2026-12-23-big-o-bhai-3",
+   "type": "quiz",
+   "topic": "big-o-in-practice",
+   "lesson": "After this, he will know that x in a list is O(n), while x in a set is O(1) on average.",
+   "hook": "One guard will regret letting them in.",
+   "caption": "Same names, same question. Only one search grows with the crowd.",
+   "claims": [
+    {
+     "text": "x in a list is O(n). x in a set is O(1) on average.",
+     "fact": "F5"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "They're off! Two guards, hunting for one fan's name!",
+     "dur": 3.1,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "happy",
+       "color": "base",
+       "at": [
+        0,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.8,
+        2.8,
+        2.8
+       ]
+      },
+      {
+       "id": "ab",
+       "shape": "box",
+       "at": [
+        -2.2,
+        1,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "accent",
+       "label": "LIST"
+      },
+      {
+       "id": "ah",
+       "shape": "ball",
+       "at": [
+        -2.2,
+        2.25,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cb",
+       "shape": "box",
+       "at": [
+        2.2,
+        1,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "good",
+       "label": "SET"
+      },
+      {
+       "id": "ch",
+       "shape": "ball",
+       "at": [
+        2.2,
+        2.25,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "good"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "One's got a list. The other's got the same names in a set.",
+     "dur": 4.3,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "smug",
+       "color": "base",
+       "at": [
+        0,
+        -2.1,
+        2
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ]
+      },
+      {
+       "id": "ab",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.6,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "accent",
+       "label": "LIST"
+      },
+      {
+       "id": "ah",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.65,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cb",
+       "shape": "box",
+       "at": [
+        2.3,
+        -0.6,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "good",
+       "label": "SET"
+      },
+      {
+       "id": "ch",
+       "shape": "ball",
+       "at": [
+        2.3,
+        0.65,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "good"
+      },
+      {
+       "id": "l0",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        3.4,
+        0
+       ],
+       "size": [
+        2.2,
+        0.32,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "l1",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        2.98,
+        0
+       ],
+       "size": [
+        2.2,
+        0.32,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "l2",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        2.56,
+        0
+       ],
+       "size": [
+        2.2,
+        0.32,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "l3",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        2.14,
+        0
+       ],
+       "size": [
+        2.2,
+        0.32,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "l4",
+       "shape": "slab",
+       "at": [
+        -2.2,
+        1.72,
+        0
+       ],
+       "size": [
+        2.2,
+        0.32,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s0",
+       "shape": "slab",
+       "at": [
+        1.6,
+        3.3,
+        0
+       ],
+       "size": [
+        1,
+        0.36,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s1",
+       "shape": "slab",
+       "at": [
+        2.8,
+        3.3,
+        0
+       ],
+       "size": [
+        1,
+        0.36,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s2",
+       "shape": "slab",
+       "at": [
+        1.6,
+        2.68,
+        0
+       ],
+       "size": [
+        1,
+        0.36,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s3",
+       "shape": "slab",
+       "at": [
+        2.8,
+        2.68,
+        0
+       ],
+       "size": [
+        1,
+        0.36,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "s4",
+       "shape": "slab",
+       "at": [
+        2.2,
+        2.06,
+        0
+       ],
+       "size": [
+        1,
+        0.36,
+        0.2
+       ],
+       "color": "base"
+      },
+      {
+       "id": "g",
+       "shape": "number",
+       "at": [
+        0,
+        0.2,
+        0
+       ],
+       "size": [
+        0.55,
+        0.55,
+        0.55
+       ],
+       "color": "base",
+       "value": 5,
+       "suffix": " names"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "Here come a hundred times more guests!",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0,
+        -1.9,
+        2
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ]
+      },
+      {
+       "id": "ab",
+       "shape": "box",
+       "at": [
+        -2.3,
+        -0.6,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "accent",
+       "label": "LIST"
+      },
+      {
+       "id": "ah",
+       "shape": "ball",
+       "at": [
+        -2.3,
+        0.65,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cb",
+       "shape": "box",
+       "at": [
+        2.3,
+        -0.6,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "good",
+       "label": "SET"
+      },
+      {
+       "id": "ch",
+       "shape": "ball",
+       "at": [
+        2.3,
+        0.65,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "good"
+      },
+      {
+       "id": "g",
+       "shape": "number",
+       "at": [
+        0,
+        3.6,
+        1
+       ],
+       "size": [
+        1.2,
+        1.2,
+        1.2
+       ],
+       "color": "base",
+       "value": 500,
+       "suffix": " names",
+       "fx": "pulse"
+      },
+      {
+       "id": "f0",
+       "shape": "ball",
+       "at": [
+        -3.3,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f1",
+       "shape": "ball",
+       "at": [
+        -2.0,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f2",
+       "shape": "ball",
+       "at": [
+        -0.7,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f3",
+       "shape": "ball",
+       "at": [
+        0.6,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f4",
+       "shape": "ball",
+       "at": [
+        1.9,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f5",
+       "shape": "ball",
+       "at": [
+        3.2,
+        2.6,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f6",
+       "shape": "ball",
+       "at": [
+        -3.3,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f7",
+       "shape": "ball",
+       "at": [
+        -2.0,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f8",
+       "shape": "ball",
+       "at": [
+        -0.7,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f9",
+       "shape": "ball",
+       "at": [
+        0.6,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f10",
+       "shape": "ball",
+       "at": [
+        1.9,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      },
+      {
+       "id": "f11",
+       "shape": "ball",
+       "at": [
+        3.2,
+        1.8,
+        -0.5
+       ],
+       "size": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "color": "base"
+      }
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "say": "Come on, list man, come on! Stop the tape!",
+     "dur": 3.1,
+     "objects": [
+      {
+       "id": "bhai",
+       "shape": "hero",
+       "who": "big-o-bhai",
+       "mood": "shock",
+       "color": "base",
+       "at": [
+        0,
+        -1.4,
+        2.2
+       ],
+       "size": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "id": "g",
+       "shape": "number",
+       "at": [
+        0,
+        3.7,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "base",
+       "value": 500,
+       "suffix": " names"
+      },
+      {
+       "id": "ab",
+       "shape": "box",
+       "at": [
+        -2.6,
+        1.5,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "accent",
+       "label": "LIST",
+       "fx": "shake"
+      },
+      {
+       "id": "ah",
+       "shape": "ball",
+       "at": [
+        -2.6,
+        2.75,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "cb",
+       "shape": "box",
+       "at": [
+        2.6,
+        1.5,
+        0
+       ],
+       "size": [
+        1.5,
+        1.6,
+        0.6
+       ],
+       "color": "good",
+       "label": "SET"
+      },
+      {
+       "id": "ch",
+       "shape": "ball",
+       "at": [
+        2.6,
+        2.75,
+        0
+       ],
+       "size": [
+        0.9,
+        0.9,
+        0.9
+       ],
+       "color": "good"
+      }
+     ],
+     "pause": 0.3,
+     "cam": {
+      "x": 0,
+      "y": 0
+     }
+    }
+   ],
+   "quiz": {
+    "q": "100 times more names. Whose search grows with the crowd, on average?",
+    "options": [
+     "Both, by about 100 times",
+     "Only the list guard",
+     "Only the set guard",
+     "Neither, it is still one name"
+    ],
+    "answer": 1,
+    "why": "The list guard may have to check every name, so x in a list is O(n). The set guard's work stays about the same: O(1) on average. Bhai denies ever cheering for the list man."
+   },
+   "recall": {
+    "q": "You check \"x in names\" often and names keeps growing. Which claim is right?",
+    "options": [
+     "A set makes it O(1) on average",
+     "A list makes it O(1) on average",
+     "A list and a set are both O(n) on average"
+    ],
+    "answer": 0,
+    "why": "Membership in a list is O(n). Membership in a set is O(1) on average."
+   }
+  }
+ ]
+}

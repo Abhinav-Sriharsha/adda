@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": "2026-12-23-big-o-bhai-1",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Rechecked after repair. Bars and labels agree at n = 10, 20 and 40 on one scale of 120 steps per unit. Scene 3 shows no n or step count while the crowd grows.",
+    "About 9,966 against a million and about 20 million against a trillion are right, and so are the recall ratios. Matches F8.",
+    "The payoff now agrees with the race: the small game hid the gap, the growth decides. The trillion fits on screen."
+   ]
+  },
+  {
+   "id": "2026-12-23-big-o-bhai-2",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "Rechecked after repair. The code board now shows O(n) next to pop(0) in scenes 9 and 10.",
+    "Counts recomputed: 9,999 shifts, then 9,998, total 19,997, then 0 from the back. Matches F4, and deque matches F10. The recall is right.",
+    "The tea queue, the silence and the missed final still work."
+   ]
+  },
+  {
+   "id": "2026-12-23-big-o-bhai-3",
+   "verdict": "pass",
+   "facts": 5,
+   "fun": 4,
+   "reasons": [
+    "F5 is right, and 'on average' is kept in the question, the answer and the recall. 5 names to 500 is exactly a hundred times more.",
+    "The answer is not given away before the question, and only one option is right.",
+    "Backing the wrong guard and then denying it is pure Bhai."
+   ]
+  }
+ ]
+}
