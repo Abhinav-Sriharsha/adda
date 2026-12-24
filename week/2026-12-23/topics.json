@@ -1,0 +1,10 @@
+{
+  "week": "2026-12-23",
+  "topics": [
+    "sliding-window",
+    "binary-search",
+    "retries-and-cascading-failures",
+    "caching",
+    "database-indexes"
+  ]
+}

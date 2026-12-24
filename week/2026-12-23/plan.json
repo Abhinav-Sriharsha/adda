@@ -1,0 +1,769 @@
+{
+  "week": "2026-12-23",
+  "theme": "Check the edges first: one cocky racer, one dead ticket shop and one man who is never impressed.",
+  "arcs": [
+    {
+      "title": "The Losing Streak",
+      "who": [
+        "teja",
+        "interviewer"
+      ],
+      "story": "The Interviewer beats Teja four times, always on something he skipped: sorted input on Wednesday, a stale index on Thursday, a negative L on Friday, negative numbers in a sum window on Sunday. On Monday Teja trains on the edges and gets a follow-up right, and The Interviewer refuses to count it. On Tuesday he states the invariant before he moves, answers both edges, and ends the streak.",
+      "payoff": "Name what stays true at L and R first, then the edges. A search with a stated invariant leaves the examiner nothing to catch (binary-search F12, F13, F6)."
+    },
+    {
+      "title": "Who Killed Wobblepass?",
+      "who": [
+        "priya",
+        "teja"
+      ],
+      "story": "A made-up ticket shop goes dark and Priya has three suspects. Thursday clears the index build of the failed reads. Friday shows that the empty cache started the trouble but cannot explain why it lasted. Sunday reveals the stacked retries. Monday brings the shop back slowly after a failed first attempt. Tuesday closes the case with a sentence.",
+      "payoff": "The trigger and the killer are not the same thing. An empty cache can start an overload, retries at several layers multiply it, and a retry budget caps it (caching F11, retries-and-cascading-failures F4, F6)."
+    },
+    {
+      "title": "The Minute of Death",
+      "who": [
+        "teja",
+        "priya"
+      ],
+      "story": "Priya cannot read the whole log and Teja needs a win. On Saturday his first test fails because health went up and down that night, and her better question finds the exact minute. On Sunday they search again with no array at all, for the traffic a reopened Wobblepass can take. On Tuesday he comes to collect his credit.",
+      "payoff": "Binary search needs only a yes or no test that flips at most once, over positions or over values (binary-search F7, F8)."
+    }
+  ],
+  "days": {
+    "2026-12-23": {
+      "teja": [
+        {
+          "topic": "sliding-window",
+          "type": "reel",
+          "facts": [
+            "F1"
+          ],
+          "angle": "When the window moves, add what enters on the right and take away what leaves on the left.",
+          "beat": "First meeting: he has never seen Teja, so show who he is in one move. Teja races a rival who re-adds the whole window at every step. Teja only touches two boxes per move and is already bored at the finish line.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F3"
+          ],
+          "angle": "With both ends included, the window holds right - left + 1 elements.",
+          "beat": "Teja bets the viewer will count the window wrong by one. Each tap moves an edge and asks for a silent count before the boxes light up. Teja nearly falls into the same trap and pretends he did it on purpose.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "thread",
+          "facts": [
+            "F1",
+            "F2"
+          ],
+          "angle": "About 20 steps for about a million items, but only because the items are sorted.",
+          "beat": "Teja and The Interviewer meet. Teja brags about 20 steps against a million and forgets to mention the one condition. The Interviewer asks for it. Teja has to correct himself in public. Loss number one goes on the board.",
+          "with": [
+            "interviewer"
+          ]
+        }
+      ],
+      "priya": [
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "swipe",
+          "facts": [
+            "F1"
+          ],
+          "angle": "A cascading failure feeds itself: one part failing makes the next failure more likely.",
+          "beat": "First meeting: Priya arrives after dark at Wobblepass, a made-up ticket shop, and opens the case that runs all week. A healthy diagram loses one part per tap. She lists three suspects by name only: an index build, a cache that restarted, and the retries. She accuses nobody yet.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "reel",
+          "facts": [
+            "F1"
+          ],
+          "angle": "Cache-aside, step by step: check the cache, on a miss read the database, store the result, return it.",
+          "beat": "Priya shows Wobblepass alive, one ordinary request on an ordinary afternoon, because you cannot read a crime scene until you know what normal looked like. She does not enjoy how healthy it looks.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "quiz",
+          "facts": [
+            "F9"
+          ],
+          "angle": "Never retry a permanent error or a malformed request, because it will never succeed.",
+          "beat": "A small side case at a made-up form service. A client has knocked on the same door all night with a malformed request. The viewer decides whether one more try could ever save it.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "binary-search",
+          "type": "quiz",
+          "facts": [
+            "F14"
+          ],
+          "angle": "Why binary search picks the middle: it keeps the larger leftover piece as small as possible, so the worst case is best.",
+          "beat": "First meeting: an almost empty room, a row of face-down sorted cards, one polite man. He asks which card to turn first. Most people say the middle. Then comes his real question, which is why.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "swipe",
+          "facts": [
+            "F1",
+            "F2"
+          ],
+          "angle": "In PostgreSQL an index is separate from the table, so an ordinary index scan reads the index and then the heap.",
+          "beat": "He asks where the row is. The candidate points at the index. He waits. Tap by tap the second trip appears: entries that sit close together, pointing at rows scattered across the heap.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "reel",
+          "facts": [
+            "F13"
+          ],
+          "angle": "Do not open a design answer with a cache. Show the bottleneck first, then put rough numbers on it.",
+          "beat": "A candidate walks in already drawing a cache. He removes it from the board without a word and keeps removing it until the candidate names a bottleneck and puts a number next to it. Only then does the box stay.",
+          "with": []
+        }
+      ]
+    },
+    "2026-12-24": {
+      "teja": [
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F5",
+            "F6"
+          ],
+          "angle": "Longest substring without repeats: remember where each character was last seen, and jump left to one past it when the copy is inside the window.",
+          "beat": "Teja wants to win back the room after Wednesday. He skips the slow crawl of the left edge and teleports it in one jump. He does mention the condition, that the copy must be inside the window, but rushes past it as if nobody will ever need it. The condition must be correct on screen.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "reel",
+          "facts": [
+            "F6",
+            "F8"
+          ],
+          "angle": "A last seen index smaller than left is stale: that copy is already outside the window, so ignore it. Left never moves back.",
+          "beat": "The Interviewer hands Teja one short word, abba, and says nothing else. First show the rule in one scene, so the post stands alone: when a letter was seen before, jump left to one past that copy, but only if the copy is at or after left. Teja skips the only if. The jump then drags the left edge backwards on the last a, whose first copy is already outside. He hates it, adds the missing check and the word passes. Loss number two.",
+          "with": [
+            "interviewer"
+          ]
+        },
+        {
+          "topic": "binary-search",
+          "type": "quiz",
+          "facts": [
+            "F3"
+          ],
+          "angle": "Lower bound is the first element at least k. Upper bound is the first element strictly greater than k.",
+          "beat": "Teja lays out a sorted row with several equal values and bets the viewer will point at the wrong end for upper bound. Put a larger value after the equal ones, so the upper bound is an element he can point at. He is a little too loud today.",
+          "with": []
+        }
+      ],
+      "priya": [
+        {
+          "topic": "database-indexes",
+          "type": "reel",
+          "facts": [
+            "F9"
+          ],
+          "angle": "A plain CREATE INDEX blocks inserts, updates and deletes until it finishes, but reads still work.",
+          "beat": "Wobblepass case, suspect one. An index build began minutes before the end and everybody blames it. Priya checks the body: the pages that failed were reads. This lock stops writes and lets reads through, so it did harm but does not explain the failed reads. Cleared as the killer. Two suspects left.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "quiz",
+          "facts": [
+            "F10"
+          ],
+          "angle": "A long queue hides overload as latency: 100 ms of work behind a full queue 10 times the thread count takes about 1.1 seconds.",
+          "beat": "A quiet death at a made-up photo service. No errors in the log, only a line at the door. Priya gives the work time and the queue size, and the viewer estimates how long the last person in line waits.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "swipe",
+          "facts": [
+            "F6"
+          ],
+          "angle": "A cache stampede: a popular key expires, many requests miss together, and the database takes the burst.",
+          "beat": "A made-up concert page, one very popular key, one clock running down. Every tap moves time forward one beat. Nothing is broken in any frame until the crowd turns to the database at the same moment.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "caching",
+          "type": "thread",
+          "facts": [
+            "F8"
+          ],
+          "angle": "In-process cache: nanoseconds, but not shared between instances. External cache: shared, but about 1 ms of network hop.",
+          "beat": "Priya brings a design with caches everywhere, just in case. The Interviewer asks what each one buys her. She has to give the price of both kinds, and discovers that she cannot defend having all of them. She does not remove any.",
+          "with": [
+            "priya"
+          ]
+        },
+        {
+          "topic": "caching",
+          "type": "reel",
+          "facts": [
+            "F4"
+          ],
+          "angle": "LRU evicts what has gone longest without access. LFU evicts what is accessed least often.",
+          "beat": "One shelf, one free place needed, two items at risk. One was popular but has not been touched for a long time. The other was touched just now, for the first time. He changes one letter in the policy and the other item goes.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "quiz",
+          "facts": [
+            "F4"
+          ],
+          "angle": "A multicolumn B-tree works best when the query constrains its leading, leftmost columns.",
+          "beat": "One index on two columns stands in the room. Several queries queue up in front of it. The viewer picks the one it serves best. Keep the wording at works best, because he returns to this index on Tuesday.",
+          "with": []
+        }
+      ]
+    },
+    "2026-12-25": {
+      "teja": [
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F9",
+            "F10"
+          ],
+          "angle": "(L + R) / 2 can overflow a fixed-width integer when both are large. The bug sat in the JDK for about 9 years.",
+          "beat": "Teja finally has a trap that somebody else fell into. Two large positions are added, the counter runs past its limit and the midpoint lands somewhere absurd. He is delighted and shows L + (R - L) / 2 as his own flawless fix. The same scene must say, on screen or in voice, that this fix holds when L and R are positive. Never call it safe for every L and R, and do not leave the correction to another post.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F4"
+          ],
+          "angle": "A loop inside a loop can still be O(N) in total, because each element enters and leaves at most once.",
+          "beat": "Somebody has called Teja's nested loop slow. He gives each box two tickets, one in and one out, and lets the viewer tap until the tickets are gone. He must admit the condition: each state update takes constant time, at least on average.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "thread",
+          "facts": [
+            "F9",
+            "F10"
+          ],
+          "angle": "L + (R - L) / 2 avoids the overflow when L and R are positive, but it can still overflow if L is negative.",
+          "beat": "Stand alone: open by restating that (L + R) / 2 can overflow when both are large, and that Teja uses L + (R - L) / 2 instead. The Interviewer asks Teja to say the condition out loud, then makes L a large negative number while R stays large. R - L is now too big for the integer. Teja corrects himself. Say it can overflow, never that every negative L does. Loss number three.",
+          "with": [
+            "interviewer"
+          ]
+        }
+      ],
+      "priya": [
+        {
+          "topic": "database-indexes",
+          "type": "swipe",
+          "facts": [
+            "F10"
+          ],
+          "angle": "A failed CREATE INDEX CONCURRENTLY can leave an invalid index that queries ignore but writes still pay for.",
+          "beat": "A side case at a made-up library. Something in the building does no work and still sends a bill with every write. Tap by tap Priya follows the cost to an index that never finished being born.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "reel",
+          "facts": [
+            "F11"
+          ],
+          "angle": "An empty cache after a restart can send enough traffic to the database to overload it.",
+          "beat": "Wobblepass case, suspect two. The cache restarted and came back empty, and the full crowd went straight to the database. Priya can prove that it started the trouble. But the cache filled up again and the shop stayed dead, so something kept killing it. She needs the exact minute and the log is enormous. End on that.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "quiz",
+          "facts": [
+            "F9"
+          ],
+          "angle": "A good overall hit rate can hide a hot key that overloads the single node holding it.",
+          "beat": "The dashboard at a made-up shoe shop says the patient is healthy. One node is on the floor. Priya shows the average, then the nodes one by one, and the viewer names what the average was hiding.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "caching",
+          "type": "quiz",
+          "facts": [
+            "F5"
+          ],
+          "angle": "A TTL says when a key expires. It is not an eviction policy on its own and is usually combined with LRU or LFU.",
+          "beat": "He says the cache is full and asks for an eviction policy. The candidate answers with a time limit. He repeats the answer back, flat. The viewer decides which question the candidate really answered.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "swipe",
+          "facts": [
+            "F5"
+          ],
+          "angle": "Equality on the leading columns plus an inequality on the first column without equality always limits how much of the B-tree is scanned.",
+          "beat": "A B-tree index on three columns, with the columns shown in order on the first card. He starts at the leftmost column and changes one constraint per tap, first an equals, then a range, and the lit part of the index shrinks each time in this example. The claim is only that these constraints always limit the scan, not by how much. He stops at the first range and says nothing about what comes after it, and neither should the post.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F3",
+            "F11"
+          ],
+          "angle": "A lower bound is not proof that k exists. Check that the element found there equals k.",
+          "beat": "He asks for a number that is not in the row. The search stops politely at a position and the candidate declares it found. He asks what is written on that card. Say in one line that a lower bound is the first element at least k. Pick a missing k smaller than the last card, so there is a card to read.",
+          "with": []
+        }
+      ]
+    },
+    "2026-12-26": {
+      "teja": [
+        {
+          "topic": "binary-search",
+          "type": "swipe",
+          "facts": [
+            "F3",
+            "F4"
+          ],
+          "angle": "Lower and upper bound together mark the block of elements equal to k. If k is missing, that block is empty.",
+          "beat": "Teja places two flags and the block between them lights up. Then he asks for a value that is not there and both flags land on the same spot. He is trying to be careful this weekend and it shows. Label the flags with their meaning: first element at least k, first element greater than k.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F7"
+          ],
+          "angle": "Binary search needs no number to compare, only a yes or no test that flips at most once, from false to true.",
+          "beat": "The collab. Priya needs the minute Wobblepass began to die and the log is enormous. Teja asks whether each minute is healthy, but she warns him that health went up and down that night, so that test flips more than once. She gives him a better one: has the first failure happened yet? In this made-up log each minute carries a running count of failures, so one look at a minute answers it. That goes from no to yes once, and the search lands on the minute. It is the minute the cache came back empty.",
+          "with": [
+            "priya"
+          ]
+        },
+        {
+          "topic": "sliding-window",
+          "type": "quiz",
+          "facts": [
+            "F10"
+          ],
+          "angle": "Shrinking once with an if may not be enough. Minimum-window and counting problems need a while.",
+          "beat": "Teja shows the row 1, 1, 1, 10 and wants the shortest run that adds up to at least 10. One removal leaves the window too long. The viewer picks the single word in the code that has to change. Say the window is not the shortest yet, not that it is invalid: its sum is still at least 10.",
+          "with": []
+        }
+      ],
+      "priya": [
+        {
+          "topic": "caching",
+          "type": "reel",
+          "facts": [
+            "F6",
+            "F7"
+          ],
+          "angle": "Request coalescing: one request rebuilds the entry while the others wait for it.",
+          "beat": "Priya goes back to Thursday's stampede at the concert page and runs the night again with one change. The same crowd misses at the same moment, one goes to the database and the rest wait. The database gets through it. She finds this suspicious. Open with one line on what the stampede was, and say coalescing limits a stampede, not that it ends all of them.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "quiz",
+          "facts": [
+            "F12"
+          ],
+          "angle": "Writes usually reach the database first, so there is a window in which the cache still serves the old value.",
+          "beat": "A made-up bakery changes a price. One customer still sees the old one. Two witnesses disagree and neither is lying. The viewer explains how both can be honest. The Interviewer asks for the cure on Sunday, so do not give it here.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "swipe",
+          "facts": [
+            "F2"
+          ],
+          "angle": "Losing one cluster can sink another: the survivor can end up serving less than it did before the extra load.",
+          "beat": "Two made-up clusters, side by side. One dies and its traffic walks over to the other. The viewer expects the survivor to do more work. Priya makes them watch it do less than before. Say this can happen, not that it always does.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "database-indexes",
+          "type": "swipe",
+          "facts": [
+            "F8"
+          ],
+          "angle": "A partial index has a WHERE condition and holds entries only for the rows that match it.",
+          "beat": "He puts a whole table on the stage and asks which rows the team ever looks for. It is a small group. He puts a full index beside one built with a WHERE condition. Tap by tap the second one fills with only the matching rows. Do not show entries being removed from a live index. He counts both, and he looks almost satisfied. Almost.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "reel",
+          "facts": [
+            "F2",
+            "F6"
+          ],
+          "angle": "An index-only scan answers from the index when the index type supports it and every column the query needs is stored there.",
+          "beat": "Show the ordinary two trips in one scene, index then heap. He asks how to make only one. Columns are lifted out of the query one at a time until everything it needs is already in the index and the second trip fades. Say that it can answer from the index, never that it always skips the heap.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "quiz",
+          "facts": [
+            "F9",
+            "F15"
+          ],
+          "angle": "For a hot key, copy it to several nodes and spread the reads, or keep it in a local in-process cache.",
+          "beat": "One very popular key is overloading the single node that holds it. State that in the question, because not everyone saw Priya's Friday quiz. He asks what the candidate would do now. The follow-up to the diagnosis is the treatment, and more than one treatment is real.",
+          "with": []
+        }
+      ]
+    },
+    "2026-12-27": {
+      "teja": [
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F7"
+          ],
+          "angle": "Minimum of every fixed-size window: keep a deque in nondecreasing order. The front is the minimum, and all windows take O(n) together.",
+          "beat": "A line outside a club where Teja is the doorman. When a smaller value arrives, larger ones waiting at the back have no future and leave. The one at the front is always the current minimum, until it slides out of the window.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F7",
+            "F8",
+            "F12"
+          ],
+          "angle": "Binary search on the answer: if you can test whether the answer is at least some value, search over values instead of positions.",
+          "beat": "The second half of the collab. Priya wants to reopen Wobblepass and asks how much traffic it can take. There is no array anywhere. Teja builds one test on a made-up rehearsal copy: is this much traffic too much? Low numbers say no, high numbers say yes, and it flips once, from false to true, as the facts require. A no means the copy can take at least that much. He searches over the numbers until the last no and the first yes are neighbors, and the last no is the answer. Never show the test as can it take this much, because that runs from true to false. She takes the result and trusts none of it.",
+          "with": [
+            "priya"
+          ]
+        },
+        {
+          "topic": "sliding-window",
+          "type": "thread",
+          "facts": [
+            "F9"
+          ],
+          "angle": "Sum-based windows that grow and shrink often rely on non-negative values. A negative number can make the pointers skip a valid answer.",
+          "beat": "Fresh from solving a real case, Teja says his window handles any list. The Interviewer offers two numbers, -5 and 5, and asks for a run that sums to at least 5. The 5 alone is an answer, but the window holding both sums to 0, never shrinks and walks past it. Teja names the reason himself this time, but too late. Loss number four.",
+          "with": [
+            "interviewer"
+          ]
+        }
+      ],
+      "priya": [
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "reel",
+          "facts": [
+            "F4"
+          ],
+          "angle": "Retries multiply across layers: three layers with up to 4 attempts each can turn one user action into 64 attempts on the database.",
+          "beat": "Wobblepass case, the reveal. Teja's minute on Saturday was when the cache came back empty. Priya follows one tap from one customer downwards from that minute. There are three layers, each makes up to 4 attempts, and when every attempt fails the counter climbs to 64 at the database. Show 4 x 4 x 4. The empty cache started it. The retries, suspect three, kept it dead. Everybody was only trying to help.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "quiz",
+          "facts": [
+            "F5"
+          ],
+          "angle": "Exponential backoff needs randomness. Without it, retries can line up and hit the server in waves.",
+          "beat": "At a made-up weather service the clients were polite. They all backed off, and they all came back together, again and again. The viewer looks at the pattern of waves and names the missing ingredient.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "swipe",
+          "facts": [
+            "F10"
+          ],
+          "angle": "Cache warming before expiry helps against stampedes when keys expire by TTL. It does not prevent them when writes invalidate the keys.",
+          "beat": "Priya over-protects a made-up museum page by refreshing its key before the clock runs out. It works, and she nearly relaxes. Then someone edits the page, the key is thrown out early and the crowd is back. Say in one line what a stampede is: many requests miss together and hit the database. Same crowd, different door.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "caching",
+          "type": "swipe",
+          "facts": [
+            "F12",
+            "F14"
+          ],
+          "angle": "For stale data, a common answer is to delete the cache entry after the database update, or to use a short TTL if some staleness is acceptable.",
+          "beat": "A made-up bakery changed a price in the database and the cache still serves the old one. Show that first. He asks what the candidate would do. Tap by tap he tries two of them. Then he asks the question behind it: how much staleness can this business accept? These are common answers. Do not promise that either one removes every stale read.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "reel",
+          "facts": [
+            "F7",
+            "F12"
+          ],
+          "angle": "INCLUDE stores extra columns so a frequent query may avoid the heap, but wide ones duplicate table data, grow the index and can slow searches.",
+          "beat": "The candidate has learned Saturday's lesson and packs one more column into the index. Correct. Then another. Then a very wide one. He lets the suitcase swell on the table until the candidate asks about the price.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "quiz",
+          "facts": [
+            "F12"
+          ],
+          "angle": "Longest window: record after shrinking has made it valid. Smallest window: record while it is still valid, before each shrink.",
+          "beat": "He gives the viewer finished code with one line missing, the line that saves the best answer. He asks where it goes for the longest window. Then he changes one word in the task, longest to smallest, and the line has to move. The shrink loop changes too: the longest shrinks while the window is invalid, the smallest shrinks while it is valid. Show both loops, never the same loop with only the line moved.",
+          "with": []
+        }
+      ]
+    },
+    "2026-12-28": {
+      "teja": [
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F5"
+          ],
+          "angle": "Start with L = -1 and R = n, both outside the array, and loop while R - L > 1. Those two positions are never read.",
+          "beat": "Four losses, all on edges. The final round is tomorrow, so Teja trains alone and puts his two pointers where he never looks: outside the row. He runs the smallest rows he can find and neither outside position is ever read. For once he starts with the edges. Friday's lesson was about overflow with a negative L, and this setup has L = -1. The note says nothing about that combination, so neither may the post: do not call it safe, do not call it risky, and do not bring up overflow. Show M as the middle position and leave the midpoint formula off screen.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "quiz",
+          "facts": [
+            "F11"
+          ],
+          "angle": "If the size of the frequency map is your distinct count, delete keys that reach zero or the count is wrong.",
+          "beat": "Training continues. Teja's counter claims there are more kinds of box in the window than anyone can see. A name on the list has a zero beside it. The viewer finds the ghost before he does.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F11",
+            "F13"
+          ],
+          "angle": "Windows with exactly K distinct values: compute atMost(K) - atMost(K - 1).",
+          "beat": "Teja is asked for exactly K and refuses to count it directly. He counts one pile with at most K, another with at most K - 1, and lets the viewer tap the smaller pile away. What remains is the answer. Use a small row so the viewer can check the count. If the code shows a frequency map, it deletes keys that reach zero, in this post and not by pointing at the quiz.",
+          "with": []
+        }
+      ],
+      "priya": [
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "quiz",
+          "facts": [
+            "F7"
+          ],
+          "angle": "Deadline propagation passes one absolute deadline down the chain: start with 30 seconds, spend 7, and the next call has 23 left.",
+          "beat": "A made-up courier carries one stopwatch through a chain of services. Priya shows how much the first one spent. The viewer says how much time the next one really has.",
+          "with": []
+        },
+        {
+          "topic": "caching",
+          "type": "swipe",
+          "facts": [
+            "F3"
+          ],
+          "angle": "Write-behind confirms from the cache and updates the database later in batches. It is fast, but a cache crash can lose what was not flushed.",
+          "beat": "A made-up arcade saves high scores very quickly. Every player gets a confirmation. Tap by tap the batch waits for its turn, and then the cache goes dark. Priya reads out the names of the scores that never arrived.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "reel",
+          "facts": [
+            "F14",
+            "F15"
+          ],
+          "angle": "When servers keep crashing and nothing milder works: fix the trigger, cut traffic hard, let most servers become healthy, then ramp up gradually.",
+          "beat": "Wobblepass case, the revival. The team fixes the trigger, then lowers traffic only to the level the shop used to handle, and the servers keep crashing. Restoring the old level was not enough. Priya shows a textbook example, and never as Wobblepass's own numbers: a service that broke at 11,000 QPS may need about 1,000 if only 10% of its servers are healthy. Then she cuts traffic hard, waits until most servers are healthy and opens the door slowly. If Sunday's traffic number comes up, it was measured on a healthy rehearsal copy, so it is no promise while most servers are down. It hurts users and she says so: a last resort. The shop is breathing at the end.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "database-indexes",
+          "type": "reel",
+          "facts": [
+            "F9",
+            "F14"
+          ],
+          "angle": "For a busy production table, offer CREATE INDEX CONCURRENTLY: it allows writes, but does more total work and takes significantly longer.",
+          "beat": "He brings in the first suspect of the Wobblepass case, the plain index build that blocked inserts, updates and deletes on its table until it finished. Say so in one line. The table is busy and the index is still needed. The candidate gets one more word to add to the command, and must then name its price without being asked.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "quiz",
+          "facts": [
+            "F4",
+            "F13"
+          ],
+          "angle": "Asked where retries belong, do not say everywhere. Pick the level that needs them and avoid retrying at several layers.",
+          "beat": "A test of Sunday's reveal. He draws three layers, each making up to 4 attempts, and asks where the candidate would put the retries. Retrying at every layer sounds the safest and is what killed the shop. The right option is one level, the one that needs them. Do not claim that a particular layer is always the right one.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "thread",
+          "facts": [
+            "F9",
+            "F14"
+          ],
+          "angle": "A fixed-size window still works with negative numbers, because its movement does not depend on the sum.",
+          "beat": "He recalls in one line that negatives broke Teja's grow and shrink sum window. Then he changes one constraint: the window size is now fixed. He expects Teja to panic about negatives. Teja stops, thinks and gives the right answer with the reason. The Interviewer refuses to mark it as a win and will not discuss it. He names tomorrow for the final round.",
+          "with": [
+            "teja"
+          ]
+        }
+      ]
+    },
+    "2026-12-29": {
+      "teja": [
+        {
+          "topic": "binary-search",
+          "type": "reel",
+          "facts": [
+            "F12"
+          ],
+          "angle": "Name the invariant of a flip search: whenever L or R sits inside the range, the test is false at L and true at R, and the search stops when they are neighbors.",
+          "beat": "The final round. The Interviewer asks for a search, and for the first time Teja does not start moving. He says what stays true at both pointers before he touches them, then runs it, and every step keeps the promise. There is nothing to catch. The Interviewer reaches for one more question, about the edges. Cut there.",
+          "with": [
+            "interviewer"
+          ]
+        },
+        {
+          "topic": "binary-search",
+          "type": "quiz",
+          "facts": [
+            "F5",
+            "F12",
+            "F13"
+          ],
+          "angle": "The edges of a flip search: if the test is never true, L ends at n - 1. If it is always true, L ends at -1.",
+          "beat": "Stand alone: the first scene shows the setup, L = -1 and R = n outside the row, and a yes or no test that flips at most once from false to true, with L moving on false and R on true. Then the question: where does L end if the test is never true? The viewer answers first. Then Teja answers both edges, never and always, without being chased. The edge cases that beat him all week are now the part he knows best.",
+          "with": []
+        },
+        {
+          "topic": "sliding-window",
+          "type": "swipe",
+          "facts": [
+            "F2"
+          ],
+          "angle": "Before you slide anything, check the fit: a contiguous range, and both edges only ever move forward.",
+          "beat": "Teja used to start every problem already moving. Now he holds a short checklist at the door, and each tap brings a new problem that has to pass it. He turns one away himself because its elements are not contiguous. Do not let a grow and shrink sum problem with negative numbers through the door.",
+          "with": []
+        }
+      ],
+      "priya": [
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "swipe",
+          "facts": [
+            "F8"
+          ],
+          "angle": "Load shedding: turn away some work as a server nears overload, for example with HTTP 503 when too many requests are in flight.",
+          "beat": "The door policy of a made-up night train. Priya shows the train that lets everybody in, then the one that turns some people away early. Land it on a server: too many requests in flight, so some get an HTTP 503. The refusal looks cruel, and it is deliberate.",
+          "with": []
+        },
+        {
+          "topic": "retries-and-cascading-failures",
+          "type": "reel",
+          "facts": [
+            "F6"
+          ],
+          "angle": "A retry budget caps retries for a whole process, 60 a minute in the book example. Once it is spent, the request simply fails.",
+          "beat": "Wobblepass case closed. The verdict in order: the index build cleared of the failed reads, the empty cache was the trigger, the stacked retries were the killer. The sentence is a budget. Priya runs the retry counter down to zero. The next request that fails is not retried, on purpose. The budget caps retries, not first attempts, so do not show every request being refused. Teja drops by because he found the minute, and expects a share of the credit.",
+          "with": [
+            "teja"
+          ]
+        },
+        {
+          "topic": "database-indexes",
+          "type": "quiz",
+          "facts": [
+            "F6",
+            "F11"
+          ],
+          "angle": "An index-only scan can still visit the heap: if a page is not marked all-visible, PostgreSQL must check the row there.",
+          "beat": "Priya never believed the word only. She follows an index-only scan, one that has every column the query needs in the index, and finds footprints leading to the heap. The viewer names the reason for the extra visit. For once her paranoia is simply correct.",
+          "with": []
+        }
+      ],
+      "interviewer": [
+        {
+          "topic": "database-indexes",
+          "type": "reel",
+          "facts": [
+            "F15"
+          ],
+          "angle": "Do not index every combination of columns. The PostgreSQL docs say a single-column index is enough in most situations.",
+          "beat": "A nervous candidate covers the table with an index for every combination. He asks which ones the queries need and hands over the eraser. The candidate removes the rest one by one until a single-column index is left standing. Say in most situations, because this is not a rule for every table.",
+          "with": []
+        },
+        {
+          "topic": "database-indexes",
+          "type": "quiz",
+          "facts": [
+            "F13"
+          ],
+          "angle": "Can an index on (x, y) help a query on y alone? Sometimes. Current PostgreSQL may use a skip scan, generally only when x has few distinct values.",
+          "beat": "One index on (x, y), shown on screen, and a query that only constrains y. On Thursday he said works best, not works only. Yes gets a candidate rejected. No gets a candidate rejected too. He waits for the third word.",
+          "with": []
+        },
+        {
+          "topic": "binary-search",
+          "type": "thread",
+          "facts": [
+            "F5",
+            "F6"
+          ],
+          "angle": "With L = -1, R = n and R moving when k < A[M], the search ends with R at the upper bound and L at the last element that is at most k.",
+          "beat": "The room is empty and the board shows four losses. Show the setup first: L = -1, R = n, and R moves when k < A[M]. Use a row with elements on both sides of the split, so both answers are real positions. He has one last question for Teja: when it stops, where is each pointer? Teja names both places, exactly, with no hurry. The Interviewer puts the board away. No praise, but the losing streak is over and both of them know it.",
+          "with": [
+            "teja"
+          ]
+        }
+      ]
+    }
+  },
+  "approved": true,
+  "headNote": "Approved. I read all 63 items beside their facts. Each teaches one thing without its story, and no lesson is taught twice. The three arcs are settled by facts, not by drama, and every arc ends by Tuesday. Days differ in case, setting and who loses. Wording changed, no item replaced. Omkar's flags: (1) Friday, L + (R - L) / 2 is presented only for positive L and R, inside the same reel. (2) Monday, the L = -1 setup says nothing about overflow and keeps the midpoint formula off screen. (3) Sunday, the traffic test is now 'is this too much?', which goes from false to true as F7 and F12 need. (4) The abba reel, the negative L thread and the edges quiz each carry their own setup. I also did this for the other items that leaned on an earlier post. Claims tightened: Saturday's log search has a test that one minute can answer; Sunday's record quiz shows that the shrink loop changes too; Sunday's 64 needs every attempt to fail; Monday's revival follows the order in the note and keeps the textbook numbers away from Wobblepass; Monday's retry quiz names no layer as always right; Tuesday's budget caps retries, not first attempts. Supporting facts were added to an item's list where its beat uses them. The first or main fact is still the lesson. To creators: the limits written in a beat are part of the item. Change the joke, not the limit."
+}
