@@ -1,3 +1,4 @@
+import { makeHud, CAMERA } from './worlds.js';
 const $ = s => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(k => k != null)); return n; };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem('adda.' + k)) ?? d; } catch { return d; } };
@@ -22,12 +23,13 @@ function chatScenes(p) {
 }
 
 // Captions: a few words at a time, the spoken one lit up. Timing follows word length and pauses.
-function captions(text, secs) {
+function captions(text, secs, heard) {
   const words = String(text || '').trim().split(/\s+/).filter(Boolean), groups = []; let g = [];
   const weigh = w => Math.max(2, w.replace(/[^\p{L}\p{N}]/gu, '').length) + (/[.?!]$/.test(w) ? 5 : /[,:;]$/.test(w) ? 2.5 : 0) + (/^\d/.test(w) ? 3 : 0);
   const total = words.reduce((n, w) => n + weigh(w), 0); let at = 0;
-  for (const w of words) {
-    const start = at / total * secs; at += weigh(w); g.push({ w, start, end: at / total * secs });
+  const real = heard?.length === words.length ? heard : null;
+  for (const [k, w] of words.entries()) {
+    const start = real ? real[k] : at / total * secs; at += weigh(w); g.push({ w, start, end: real ? real[k + 1] ?? secs : at / total * secs });
     if (g.length === 4 || /[.?!,:;]$/.test(w) || g.map(x => x.w).join(' ').length > 17) { groups.push(g); g = []; }
   }
   if (g.length) groups.push(g); return groups;
@@ -52,10 +54,11 @@ function postView(p) {
   const spoken = s => String(s.say || s.text || '').split(/\s+/).length * 0.31;
   const secs = track?.secs || scenes.map(s => Math.max(1.4, spoken(s) + 0.3)), said = track?.said || scenes.map(spoken);
   const starts = secs.map((_, i) => secs.slice(0, i).reduce((x, y) => x + y, 0)), total = secs.reduce((x, y) => x + y, 0);
-  const subs = scenes.map((s, i) => captions(s.say || s.text, said[i] || secs[i] * 0.9));
+  const subs = scenes.map((s, i) => captions(s.say || s.text, said[i] || secs[i] * 0.9, track?.words?.[i]));
   // Cold open: only the creator and the hook, then the scene bursts in around them
   const lead = scenes[0].objects?.find(o => o.shape === 'hero' && o.who === p.creator);
   const opener = { cam: { x: 0, y: 0 }, objects: [{ id: lead?.id || 'opener', shape: 'hero', who: p.creator, mood: lead?.mood || 'smug', color: 'base', at: [0, -1.5, 0], size: [5.8, 5.8, 5.8] }] };
+  node.dataset.by = c.id;
   const openFor = chat ? 0 : Math.min(2.5, secs[0] * 0.5), hookFor = chat ? Math.min(2.8, secs[0]) : openFor;
   // Long scenes get a cut to the speaker's face and back
   const close = scenes.map((s, k) => !chat && secs[k] - (k ? 0 : openFor) > 4.2 && s.objects?.some(o => o.shape === 'hero' && o.who === (s.by || p.creator)));
@@ -76,7 +79,7 @@ function postView(p) {
   const player = {
     post: p,
     start() {
-      try { stage?.mount(node, c.look); } catch (e) { console.warn(e); stage = null; }
+      try { stage?.mount(node, c.look, c.id); setHud(c.id); } catch (e) { console.warn(e); stage = null; }
       i = -1; t = 0; group = ''; paused = false; asked = false; held.hidden = true; node.querySelector('.ask')?.remove(); tap.hidden = hook.hidden = false; player.began = Date.now();
       player.voice(); last = performance.now(); cancelAnimationFrame(frame); frame = requestAnimationFrame(loop);
     },
@@ -95,6 +98,8 @@ function postView(p) {
     },
     seek(x) { t = x; if (voiced) audio.currentTime = x; draw(); }
   };
+  let hud = null, hudOf = '';
+  function setHud(id) { if (hudOf === id && node.querySelector('.hud')) return; node.querySelector('.hud')?.remove(); hudOf = id; node.dataset.by = id; hud = makeHud(id, node, p); }
   function loop(ms) {
     frame = requestAnimationFrame(loop); const dt = Math.min(0.1, (ms - last) / 1000); last = ms;
     if (paused || asked) return;
@@ -111,18 +116,18 @@ function postView(p) {
     const shot = n === 0 && t < openFor ? 'open' : 'scene ' + n;
     if (shot !== i) {
       const first = i === -1; i = shot; near = false; stage?.show(shot === 'open' ? opener : scenes[n], first);
-      const by = creator(scenes[n].by || p.creator); if (chat) { paint(node, by.look); stage?.relight(by.look); }
+      const by = creator(scenes[n].by || p.creator); if (chat) { paint(node, by.look); stage?.relight(by.look, by.id); setHud(by.id); }
     }
     hook.classList.toggle('off', t > hookFor);
     const x = t - starts[n]; if (stage) { stage.talking = x < said[n] ? scenes[n].by || p.creator : null; stage.along = x / secs[n]; }
     if (close[n] && shot !== 'open') {
-      const from = n ? 0 : openFor, q = (x - from) / (secs[n] - from), want = q > 0.42 && q < 0.68;
+      const film = CAMERA[scenes[n].by || p.creator], from = n ? 0 : openFor, q = (x - from) / (secs[n] - from), want = q > film.face[0] && q < film.face[1];
       if (want !== near) { near = want; stage?.focus(want ? scenes[n].by || p.creator : null); }
     }
     const gi = Math.max(0, subs[n].findLastIndex(g => x >= g[0].start)), g = subs[n][gi], key = n + ':' + gi;
     if (g && key !== group) { group = key; cap.replaceChildren(...g.map(w => el('span', { textContent: w.w }))); }
     if (g) [...cap.children].forEach((e, k) => { e.classList.toggle('on', x >= g[k].start && x < g[k].end); e.classList.toggle('in', x >= g[k].start - 0.05); });
-    bar.firstChild.style.transform = `scaleX(${Math.min(1, t / total)})`;
+    hud?.(t, total, n); bar.firstChild.style.transform = `scaleX(${Math.min(1, t / total)})`;
   }
   function question() {
     asked = true; hush(); cap.replaceChildren(); tap.hidden = hook.hidden = true;
@@ -179,7 +184,7 @@ function profile(c) {
     el('p', { textContent: posts.length ? c.beat : `${c.beat}. Nothing posted yet.` })), c.look),
     ...posts.map((p, i) => paint(el('button', { className: 'card', onclick: () => build(posts.slice(i)) }, el('b', { textContent: p.hook }), el('span', { textContent: `${p.topicTitle}, ${p.date}` })), creator(p.creator).look)));
   tab('people'); people.scrollTop = 0;
-  try { stage?.mount(poster, c.look); stage?.show({ objects: [{ id: 'me', shape: 'hero', who: c.id, mood: 'happy', color: 'base', at: [0, 0, 0], size: [8, 8, 8] }] }); } catch (e) { console.warn(e); }
+  try { stage?.mount(poster, c.look, c.id); stage?.show({ objects: [{ id: 'me', shape: 'hero', who: c.id, mood: 'happy', color: 'base', at: [0, 0, 0], size: [8, 8, 8] }] }); } catch (e) { console.warn(e); }
 }
 function tab(name) {
   people.hidden = name !== 'people'; feed.style.visibility = name === 'feed' ? '' : 'hidden';

@@ -48,6 +48,7 @@ function checkScene(s, i, bad) {
   const n = `scene ${i + 1}`;
   if (words(s.text).length > 15) bad(`${n}: more than 15 words on screen`);
   if (words(s.say).length > 40) bad(`${n}: voice line over 40 words`);
+  if (s.pause !== undefined && !num(s.pause, 0, 1.5)) bad(`${n}: pause must be 0 to 1.5`);
   if (!num(s.dur, 1, 9)) bad(`${n}: dur must be 1 to 9`);
   if (s.cam && ((s.cam.zoom !== undefined && !num(s.cam.zoom, 0.6, 2.5)) || (s.cam.tilt !== undefined && !num(s.cam.tilt, -40, 40)) ||
     (s.cam.x !== undefined && !num(s.cam.x, -6, 6)) || (s.cam.y !== undefined && !num(s.cam.y, -12, 12)))) bad(`${n}: camera out of range`);
@@ -56,6 +57,7 @@ function checkScene(s, i, bad) {
   for (const o of objects) {
     if (!o.id || ids.has(o.id)) bad(`${n}: object ids must exist and be unique`);
     ids.add(o.id);
+    if (o.fx !== undefined && !['shake', 'pulse', 'spin', 'float', 'collapse'].includes(o.fx)) bad(`${n}: ${o.id} has an unknown fx: ${o.fx}`);
     checkShape(o, m => bad(`${n}: ${o.id} ${m}`));
     if (!['base', 'accent', 'good', 'bad', 'dim'].includes(o.color)) bad(`${n}: unknown color ${o.color}`);
     if (!triple(o.at, -14, 14)) bad(`${n}: ${o.id} needs "at" as three numbers`);

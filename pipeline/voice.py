@@ -4,8 +4,8 @@ import datetime, hashlib, json, pathlib, re, shutil, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEEP_DAYS, MAX_POSTS = 30, 90   # older posts stay, silently. The cap keeps one build short.
-MIX = 3   # raise this to record everything again after changing the sound
-RATE, GAP = 24000, 0.14
+MIX = 4   # raise this to record everything again after changing the sound
+RATE, MUSIC = 24000, 0.085   # the music sits well under the voice
 OUT, INDEX = ROOT / "audio", ROOT / "audio/index.json"
 
 def spoken(text):
@@ -14,19 +14,28 @@ def spoken(text):
         text = re.sub(a, b, text)
     return text.replace("->", " to ").replace("_", " ").strip()
 
-def tight(np, wave):
-    """Cuts the silence around a line, so one scene runs into the next."""
-    loud = np.flatnonzero(np.abs(wave) > 0.012)
-    return wave[max(0, loud[0] - 480): loud[-1] + 1200] if len(loud) else wave
-
-def whoosh(np, secs, peak):
-    n = int(RATE * secs); noise = np.random.default_rng(7).standard_normal(n)
-    kernel = np.hanning(24); soft = np.convolve(noise, kernel / kernel.sum(), "same")
-    return (soft / np.abs(soft).max() * np.sin(np.linspace(0, np.pi, n)) ** 3 * peak).astype(np.float32)
-
-def thump(np, peak):
-    t = np.arange(int(RATE * 0.35)) / RATE
-    return (np.sin(2 * np.pi * (55 * t + 60 * (1 - np.exp(-t * 28)) / 28)) * np.exp(-t * 11) * peak).astype(np.float32)
+def say(np, kokoro, lines, voices, lang_of):
+    """Speaks consecutive lines by one creator in one breath. Returns audio, and per line: start, end, word starts."""
+    v = voices[lines[0][0]]; mixin = v["kokoro"] if isinstance(v["kokoro"], dict) else {v["kokoro"]: 1}
+    style = sum(kokoro.get_voice_style(n) * w for n, w in mixin.items()) / sum(mixin.values())
+    lang = "en-gb" if next(iter(mixin))[0] == "b" else "en-us"
+    sounds = [kokoro.tokenizer.phonemize(spoken(t), lang).strip() for _, t, _ in lines]
+    # Only sounds the model knows are timed, so count positions in those
+    sounds = [kokoro.tokenizer.known(x) for x in sounds]
+    wave, rate, times = kokoro.create_timed(" ".join(sounds), style.astype(np.float32), speed=v["speed"], is_phonemes=True, continuous=True, sentence_pause=0.12, clause_pause=0.03)
+    assert rate == RATE and len(times) == len(" ".join(sounds)), (len(times), len(" ".join(sounds)))
+    out, at = [], 0
+    for (_, text, _), snd in zip(lines, sounds):
+        spans, start = [], None
+        for i, ch in enumerate(snd + " "):
+            if ch != " " and start is None: start = at + i
+            if ch == " " and start is not None: spans.append((times[start].start, times[at + i - 1].end)); start = None
+        words = len(text.split())
+        # The voice may join or split words ("of the", "480"), so spread the words over what was heard
+        begin, end = spans[0][0], spans[-1][1]
+        starts = [spans[min(len(spans) - 1, round(k * len(spans) / words))][0] for k in range(words)] if len(spans) >= words * 0.8 else [begin + (end - begin) * k / words for k in range(words)]
+        out.append((begin, end, starts)); at += len(snd) + 1
+    return np.asarray(wave, dtype=np.float32).ravel(), out
 
 def main():
     cfg = json.loads((ROOT / "creators.json").read_text())
@@ -38,8 +47,8 @@ def main():
         for p in json.loads(f.read_text())["posts"]:
             if p["date"] < oldest or not re.fullmatch(r"[\w-]+", p["id"]): continue
             wanted.add(p["id"])
-            lines = [(t["by"], t["text"]) for t in p["thread"]] if p["type"] == "thread" else [(p["creator"], s.get("say") or "") for s in p["scenes"]]
-            key = hashlib.sha256(json.dumps([MIX, [[voices[b], t] for b, t in lines]]).encode()).hexdigest()[:16]
+            lines = [(t["by"], t["text"], t.get("pause", 0)) for t in p["thread"]] if p["type"] == "thread" else [(p["creator"], s.get("say") or "", s.get("pause", 0)) for s in p["scenes"]]
+            key = hashlib.sha256(json.dumps([MIX, [[b, voices[b], t, z] for b, t, z in lines]]).encode()).hexdigest()[:16]
             if index.get(p["id"], {}).get("key") != key or not (OUT / p["id"]).is_dir(): jobs.append((p["id"], key, lines))
     for gone in set(index) - wanted:
         shutil.rmtree(OUT / gone, ignore_errors=True); index.pop(gone)
@@ -47,30 +56,45 @@ def main():
     if jobs:
         import numpy as np
         import soundfile as sf
+        import music
         from kokoro_onnx import Kokoro
-        kokoro = Kokoro(str(ROOT / "models/kokoro-v1.0.int8.onnx"), str(ROOT / "models/voices-v1.0.bin"))
+        kokoro = Kokoro(str(ROOT / "models/kokoro-timed.onnx"), str(ROOT / "models/voices-v1.0.bin"))
     failed = 0
     for pid, key, lines in jobs[:MAX_POSTS]:
-        folder = OUT / pid; shutil.rmtree(folder, ignore_errors=True); folder.mkdir(parents=True); secs, said, parts = [], [], []
+        folder = OUT / pid; shutil.rmtree(folder, ignore_errors=True); folder.mkdir(parents=True)
         try:
-            for by, text in lines:
-                if text.strip():
-                    v = voices[by]
-                    wave, rate = kokoro.create(spoken(text), voice=v["kokoro"], speed=v["speed"], lang="en-gb" if v["kokoro"][0] == "b" else "en-us")
-                    assert rate == RATE
-                    wave = tight(np, np.asarray(wave, dtype=np.float32).ravel()); wave = wave * (0.8 / max(0.05, float(np.abs(wave).max())))
-                else: wave = np.zeros(0, dtype=np.float32)
-                length = max(len(wave) + int(GAP * RATE), int(1.0 * RATE))
-                said.append(round(len(wave) / RATE, 2)); secs.append(round(length / RATE, 3))
-                parts.append(np.concatenate([wave, np.zeros(length - len(wave), dtype=np.float32)]))
-            mix = np.concatenate(parts); at = 0
-            for i, part in enumerate(parts):   # a soft whoosh into each cut, a low thump on the first frame
-                fx = thump(np, 0.35) if i == 0 else whoosh(np, 0.3, 0.07)
-                start = 0 if i == 0 else max(0, at - int(0.16 * RATE)); end = min(len(mix), start + len(fx)); mix[start:end] += fx[: end - start]; at += len(part)
+            tracks, marks, at, i = [], [], 0.0, 0
+            while i < len(lines):
+                j = i
+                while j < len(lines) and lines[j][0] == lines[i][0] and lines[j][1].strip(): j += 1
+                if j == i:   # a silent scene
+                    tracks.append(np.zeros(int(1.3 * RATE), dtype=np.float32)); marks.append((at, at, [])); at += 1.3; i += 1; continue
+                wave, spans = say(np, kokoro, lines[i:j], voices, None)
+                pieces, clock = [], at
+                for n, (a, b, ws) in enumerate(spans):   # cut in the quiet between lines, and hold a beat where the script asks
+                    left = max(0.0, a - 0.04) if n == 0 else (spans[n - 1][1] + a) / 2
+                    right = b + 0.1 if n == len(spans) - 1 else (b + spans[n + 1][0]) / 2
+                    piece = wave[int(left * RATE): int(right * RATE)]; hold = min(1.5, max(0.0, float(lines[i + n][2] or 0))) + 0.05
+                    pieces += [piece, np.zeros(int(hold * RATE), dtype=np.float32)]
+                    marks.append((clock + a - left, clock + b - left, [clock + w - left for w in ws])); clock += len(piece) / RATE + int(hold * RATE) / RATE
+                wave = np.concatenate(pieces); wave = wave * (0.8 / max(0.05, float(np.abs(wave).max())))
+                tracks.append(wave); at += len(wave) / RATE; i = j
+            tracks.append(np.zeros(int(0.25 * RATE), dtype=np.float32)); voice = np.concatenate(tracks); total = len(voice) / RATE
+            cuts = [0.0] + [max(0.0, m[0] - 0.05) for m in marks[1:]]
+            secs = [round(b - a, 3) for a, b in zip(cuts, cuts[1:] + [total])]
+            said = [round(m[1] - c, 2) for m, c in zip(marks, cuts)]
+            words = [[round(w - c, 2) for w in m[2]] for m, c in zip(marks, cuts)]
+            owner = lines[0][0]
+            # Duck the music while someone speaks
+            level = np.convolve(np.abs(voice), np.ones(2400) / 2400, "same"); duck = 1 - 0.45 * np.clip(level / 0.06, 0, 1)
+            under = np.zeros(len(voice), dtype=np.float32); song = music.bed(owner, total)[: len(voice)]; under[: len(song)] = song
+            mix = voice + under * MUSIC * duck.astype(np.float32)
+            for k, c in enumerate(cuts[1:], 1): 
+                fx = np.asarray(music.cut(lines[k][0]), dtype=np.float32); start = max(0, int((c - 0.04) * RATE)); end = min(len(mix), start + len(fx)); mix[start:end] += fx[: end - start]
             with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
                 sf.write(tmp.name, np.clip(mix, -1, 1), RATE)
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", "-b:a", "80k", str(folder / "voice.mp3")], check=True)
-            index[pid] = {"key": key, "secs": secs, "said": said}; print("recorded", pid, round(sum(secs), 1), "s")
+            index[pid] = {"key": key, "secs": secs, "said": said, "words": words}; print("recorded", pid, round(sum(secs), 1), "s")
         except Exception as e:   # one bad line must not silence the whole feed
             failed += 1; shutil.rmtree(folder, ignore_errors=True); index.pop(pid, None); print("FAILED", pid, e, file=sys.stderr)
         OUT.mkdir(exist_ok=True); INDEX.write_text(json.dumps(index))

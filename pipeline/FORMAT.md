@@ -42,6 +42,35 @@ He scrolls it like reels. There is nothing to tap, and nobody reads a slide.
 - **Talk like a person mid-story.** Short lines, 4 to 14 words each. Contractions are good.
 - Your spoken words appear as captions, so `text` is only a silent scene's caption. Leave it out otherwise.
 
+## Your world
+
+The app films you in your own set, with your own camera, captions, music and cut sounds. Do not
+build a backdrop. Write for how you are filmed:
+
+| creator | the world | write it like |
+|---|---|---|
+| teja | running track, speed lines, stopwatch | a race against someone. Very fast cuts |
+| priya | evidence board, spotlight, recording light, typewriter captions | a case file. Time stamps, slow dread, a reveal |
+| interviewer | bare room, wall clock, countdown, near silence | a live round. Few words, long pauses, "And?" |
+| boardroom | game table, turn counter | a match. Each scene is a move, and each move costs |
+| hood | sinking through layers, depth gauge | one descent. Each scene is a layer lower, never sideways |
+| larry | old film, scratches, slab lettering | a story told by lamplight, with a dry last line |
+| intern | handheld selfie, doodles | a confession to camera. Panic, then the penny drops |
+| rhea | falling code, glitches, terminal captions | a break-in you are watching. Then the lock that stops it |
+| big-o-bhai | floodlit stadium, crowd, scoreboard | live commentary. Shouting, then one calm true sentence |
+| bill-shock | endless receipt, audit stamp | an audit read out loud. Deadpan, line by line |
+
+## Sounding like a person
+
+Your voice is spoken in one breath from first line to last, so write it to be heard:
+
+- Read it aloud. If you would not say it to a friend, rewrite it.
+- Contractions, half sentences, a word repeated for effect. Real people say "wait", "okay, so", "no, no".
+- Punctuation is acting. A question mark lifts, a full stop lands, a comma breathes.
+- `pause` holds a silence of up to 1.5 seconds after a line. Use it once or twice, right before or
+  after the line that matters.
+- Mix a two-word line with a long one. Three lines of the same length in a row sound like a robot.
+
 ## Scenes
 
 The stage is a real 3D scene (Three.js). You place objects; the stage moves them.
@@ -50,6 +79,7 @@ The stage is a real 3D scene (Three.js). You place objects; the stage moves them
 {
   "text": "only when there is no say",
   "say": "one line, 4 to 14 words",
+  "pause": 0.6,                        optional silence after the line, 0 to 1.5
   "dur": 3,                            seconds, 1 to 9, used only until the voice is recorded
   "cam": {"x":0,"y":0,"zoom":1,"tilt":0},     optional. Leave it out: the app frames, pushes in and cuts to your face by itself
   "objects": [
@@ -74,6 +104,8 @@ The stage is a real 3D scene (Three.js). You place objects; the stage moves them
 - `color`: base, accent, good, bad, dim
 - The visible area is about x from -4 to 4 and y from -3.5 to 3.5. z from -3 to 3 adds depth.
 - Up to 24 objects and 24 links per scene. Labels up to 14 characters.
+- `fx` on any object, optional: shake (trouble), pulse (look here), spin, float, collapse (it dies).
+  At most two objects with fx per scene.
 - `flow` sends packets along the link. `state` is ok, slow or dead.
 
 ## Making it seamless

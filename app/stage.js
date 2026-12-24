@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { make } from './shapes.js';
+import { makeWorld, CAMERA } from './worlds.js';
 
 // One renderer for the whole app: phones allow only a few WebGL contexts.
 // Objects are matched between scenes by id, so they move instead of cutting.
@@ -20,17 +21,15 @@ export class Stage {
     const sun = new THREE.DirectionalLight('#fff', 2.4); sun.position.set(-4, 7, 9);
     this.scene.add(sun, new THREE.HemisphereLight('#fff', '#888', 1.7));
     this.labels = document.createElement('div'); this.labels.className = 'labels';
-    // Slow shapes far behind give every camera move some depth
-    this.back = [[-4, 5, 5.5], [5, -4, 7], [-5.5, -7, 4], [4.5, 8, 3.5], [0, 0, 11]].map(([x, y, r]) => { const m = new THREE.Mesh(new THREE.CircleGeometry(r / 2, 48), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.07, depthWrite: false })); m.position.set(x, y, -9); m.renderOrder = -1; m.userData = { x, y }; this.scene.add(m); return m; });
     this.shades = new Map(); this.shadeGeo = new THREE.CircleGeometry(0.5, 32);
     this.things = new Map(); this.links = new Map();
     this.size = new ResizeObserver(() => this.resize());
     this.tick = this.tick.bind(this);
   }
 
-  mount(el, look) {
+  mount(el, look, id) {
     this.unmount(); this.el = el; this.look = look;
-    el.prepend(this.gl.domElement, this.labels); this.relight(look); this.talking = null; this.along = 0;
+    el.prepend(this.gl.domElement, this.labels); this.world && this.scene.remove(this.world.root); this.world?.dispose(); this.world = null; this.relight(look, id); this.talking = null; this.along = 0;
     this.size.observe(el); this.resize();
     this.last = performance.now(); this.frame = requestAnimationFrame(this.tick);
   }
@@ -44,7 +43,10 @@ export class Stage {
     this.el = null; this.cam = null;
   }
 
-  relight(look) { this.look = look; this.back.forEach((m, i) => m.material.color.set(i % 2 ? look.accent : look.base)); }
+  relight(look, id = this.who) { // steps into a creator's world
+    if (this.world && this.who === id) return; this.world?.dispose(); if (this.world) this.scene.remove(this.world.root);
+    this.look = look; this.who = id; this.film = CAMERA[id] || CAMERA.teja; this.world = makeWorld(id, look); this.scene.add(this.world.root);
+  }
   // Frames whatever is on stage, so a small group is filmed close and a wide one from further back
   frameFor(scene) {
     let l = 9, r = -9, b = 9, t = -9;
@@ -103,14 +105,14 @@ export class Stage {
       material_color(k.material, l.state === 'dead' ? FIXED.bad : this.look.ink);
     }
     for (const [key, k] of this.links) if (!wired.has(key)) { k.gone = true; k.goal = 0; }
-    const f = this.frameFor(scene), own = scene.cam || {}, c = { ...f, zoom: own.zoom ?? 1, tilt: own.tilt ?? 0 };
+    const f = this.frameFor(scene), own = scene.cam || {}, c = { ...f, zoom: own.zoom ?? 1, tilt: own.tilt ?? this.film.tilt ?? 0 };
     if (own.x !== undefined || own.y !== undefined) Object.assign(c, { x: own.x ?? 0, y: own.y ?? 0, wide: 4.3, tall: 4.2 });
     this.count = (this.count || 0) + 1; this.side = this.count % 2 ? 1 : -1; this.kick = 1; this.along = 0;
     if (opening && !still) { // open on a face, or tight on the subject, then pull back
       const h = (scene.objects || []).find(o => o.shape === 'hero');
       this.cam = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.16, wide: h.size[1] * 0.3, tall: h.size[1] * 0.3, zoom: 1, tilt: 0 } : { ...c, zoom: c.zoom * 1.9 };
     }
-    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = this.wideShot = c; this.camT = 0; this.camLen = opening ? 1.1 : 0.7;
+    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = this.wideShot = c; this.camT = 0; this.camLen = still ? 0.001 : opening ? 0.9 : this.film.cut;
     this.jolt = (scene.objects || []).some(o => o.mood === 'shock') || (scene.links || []).some(l => l.state === 'dead') ? 1 : 0;
   }
 
@@ -119,7 +121,7 @@ export class Stage {
     const t = who && [...this.things.values()].find(t => t.shape === 'hero' && t.o.who === who && !t.gone);
     const h = t && t.to; if (who && !h) return;
     const c = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.04, wide: h.size[1] * 0.5, tall: h.size[1] * 0.56, zoom: 1, tilt: 0 } : this.wideShot; if (!c) return;
-    this.camFrom = { ...this.cam }; this.camTo = c; this.camT = 0; this.camLen = still ? 0.001 : 0.28; this.side = -(this.side || 1);
+    this.camFrom = { ...this.cam }; this.camTo = c; this.camT = 0; this.camLen = still ? 0.001 : Math.min(0.3, this.film.cut); this.side = -(this.side || 1);
   }
 
   // A soft shadow under each character keeps them on the ground
@@ -145,6 +147,14 @@ export class Stage {
       for (let i = 0; i < 3; i++) { n.at[i] = mix(t.from.at[i], t.to.at[i], e); n.size[i] = Math.max(0.001, mix(t.from.size[i], t.to.size[i], t.gone ? e : p0)); }
       n.color.copy(t.from.color).lerp(t.to.color, e); n.alpha = mix(t.from.alpha, t.to.alpha, e); n.value = mix(t.from.value, t.to.value, e);
       t.mesh.position.set(...n.at); if (t.form.uniform) t.mesh.scale.setScalar(n.size[1]); else t.mesh.scale.set(...n.size);
+      if (t.o.fx && !still && !t.gone) { // small performances an object can give
+        const f = t.o.fx, m = t.mesh;
+        if (f === 'shake') { m.position.x += Math.sin(time * 47 + t.now.at[0]) * 0.07; m.rotation.z = Math.sin(time * 39) * 0.05; }
+        if (f === 'pulse') m.scale.multiplyScalar(1 + Math.max(0, Math.sin(time * 6)) * 0.09);
+        if (f === 'spin') m.rotation.y = time * 2.4;
+        if (f === 'float') m.position.y += Math.sin(time * 2 + t.now.at[0]) * 0.14;
+        if (f === 'collapse') { m.rotation.z = -1.35 * ease(t.t); m.position.y -= t.now.size[1] * 0.4 * ease(t.t); }
+      } else if (t.shape !== 'hero') t.mesh.rotation.set(0, 0, 0);
       t.form.paint(n.color, n.alpha); t.form.live(time, !!this.talking && t.o.who === this.talking);
       if (t.gone && t.t === 1) { this.drop(t); this.things.delete(id); }
     }
@@ -152,14 +162,16 @@ export class Stage {
     for (const k of ['x', 'y', 'wide', 'tall', 'zoom', 'tilt']) this.cam[k] = mix(this.camFrom[k], this.camTo[k], e);
     // Fit 8.6 units across and 8.4 up, leaving room for the words above and below
     const half = Math.tan(THREE.MathUtils.degToRad(17.5));
-    const push = still ? 1 : 1 + 0.07 * Math.min(1, this.along || 0); // always creeping in
+    const film = this.film, push = still ? 1 : 1 + film.push * (Math.min(1, this.along || 0) - 0.75); // always creeping in
     const d = Math.max(this.cam.wide / (half * this.camera.aspect), this.cam.tall / (half * 0.56)) / this.cam.zoom / push;
-    const tilt = THREE.MathUtils.degToRad(this.cam.tilt), sway = still ? 0 : (this.side || 1) * (0.1 - 0.16 * Math.min(1, this.along || 0)) + Math.sin(time * 0.6) * 0.02;
-    this.jolt = Math.max(0, (this.jolt || 0) - dt * 2.6); const jx = still ? 0 : Math.sin(time * 71) * 0.09 * this.jolt, jy = still ? 0 : Math.cos(time * 83) * 0.09 * this.jolt;
+    const tilt = THREE.MathUtils.degToRad(this.cam.tilt), sway = still ? 0 : (this.side || 1) * (0.1 - 0.16 * Math.min(1, this.along || 0)) * film.sway + Math.sin(time * 0.6) * 0.02 * film.sway;
+    this.jolt = Math.max(0, (this.jolt || 0) - dt * 2.6); const shake = still ? 0 : film.hand * d * 0.35, jx = still ? 0 : Math.sin(time * 71) * 0.09 * this.jolt + (Math.sin(time * 1.9) + Math.sin(time * 3.1 + 1) * 0.6) * shake, jy = still ? 0 : Math.cos(time * 83) * 0.09 * this.jolt + (Math.cos(time * 2.3) + Math.sin(time * 3.7) * 0.5) * shake;
     const look = this.cam.y - d * half * 0.1; // the subject sits a little above the middle, over the captions
     this.camera.position.set(this.cam.x + Math.sin(sway) * d + jx, look + Math.sin(tilt) * d + jy, Math.cos(tilt) * d);
     this.camera.lookAt(this.cam.x + jx, look + jy, 0);
-    this.back.forEach((m, i) => m.position.set(m.userData.x + Math.sin(time * 0.22 + i * 2) * 1.1, m.userData.y + Math.cos(time * 0.18 + i) * 1.1, -9));
+    if (film.lean && !still) this.camera.rotateZ(film.lean * Math.sin(time * 0.7));
+    // The set hangs a fixed distance behind and is scaled to fill the picture at any zoom
+    const w = this.world.root, far = 7, size = (d + far) * half * 2 / 21; w.position.set(this.cam.x * 0.75 + jx, look + (film.drop ? (0.5 - Math.min(1, this.along || 0)) * 0.4 : 0), -far); w.rotation.x = -tilt; w.scale.setScalar(size); this.world.live(still ? 0 : time, this.talking ? 1 : 0.2);
     this.shade(); this.camera.updateMatrixWorld();
 
     const up = new THREE.Vector3(0, 1, 0), v = new THREE.Vector3();

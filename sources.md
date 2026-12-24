@@ -8,7 +8,7 @@ Never get past a paywall or a login. Explain in our own words and link the page.
 - Blind 75, for priority (already inside NeetCode 150): https://neetcode.io/practice
 - Striver's sheet, for extra patterns: https://takeuforward.org
 - CP-Algorithms, for explanations: https://cp-algorithms.com
-- Python time complexity: https://wiki.python.org/moin/TimeComplexity
+- Python time complexity: https://docs.python.org/3/builtins/time-complexity.html
 
 ## System design
 - Hello Interview, public pages: https://www.hellointerview.com/learn/system-design

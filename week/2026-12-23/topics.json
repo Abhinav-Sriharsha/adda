@@ -5,6 +5,11 @@
     "binary-search",
     "retries-and-cascading-failures",
     "caching",
-    "database-indexes"
+    "database-indexes",
+    "big-o-in-practice",
+    "sql-injection-and-access-control",
+    "http-and-connections",
+    "sql-or-nosql-and-consistency",
+    "scaling-and-its-cost"
   ]
 }
