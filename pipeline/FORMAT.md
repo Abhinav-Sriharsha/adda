@@ -5,10 +5,10 @@
 ```
 {
   "id": "2026-12-24-teja-1",          date, your creator id, number
-  "type": "reel",                      reel | swipe | quiz | thread
+  "type": "reel",                      reel | quiz | thread
   "topic": "sliding-window",           a file in knowledge/
   "lesson": "After this, he will know ...",
-  "hook": "up to 12 words, shown first",
+  "hook": "up to 8 words, shown over your face for 2 seconds",
   "caption": "one line to remember",
   "claims": [{"text":"what the post says","fact":"F3"}],
   "with": ["interviewer"],             optional collab
@@ -19,10 +19,28 @@
 }
 ```
 
-- **reel** plays by itself with your voice, 4 to 8 scenes, 15 to 40 seconds.
-- **swipe** waits for a tap between scenes, 3 to 7 scenes.
-- **quiz** plays 1 to 3 scenes, then asks.
-- **thread** is a chat. Put words in another creator's mouth only if they are in `with`.
+- **reel** is the default: one continuous video, 6 to 12 scenes, 15 to 30 seconds. It loops.
+- **quiz** is a 5 to 12 second video that ends on a question.
+- **thread** is a filmed conversation. The camera cuts to whoever is talking, so write short lines
+  that interrupt and answer each other. Put words in another creator's mouth only if they are in `with`.
+- **swipe** is no longer made. If the plan says swipe, make a reel from the same angle.
+
+## It is a video, not slides
+
+He scrolls it like reels. There is nothing to tap, and nobody reads a slide.
+
+- **First 2 seconds:** the app opens on your face with the hook above you, and your first line plays.
+  That first line must start a story, a fight, a bet or a mystery. Never set the scene first,
+  never greet, never name the topic.
+- **Hook:** up to 8 words. It creates a question that only the end answers. "Your code is right.
+  It still takes an hour." works. "How sliding window works" does not.
+- **Every line makes him need the next one.** Use but and so, not and then. If a line can be cut, cut it.
+- **Something changes at least every 2 to 3 seconds:** a new scene, a thing that breaks, a number that jumps.
+- **One turn in the middle:** the obvious answer fails, or the winner starts losing.
+- **Pay it off.** The last line is the lesson in the plainest words, and it should lead back into the
+  first line, because the video loops.
+- **Talk like a person mid-story.** Short lines, 4 to 14 words each. Contractions are good.
+- Your spoken words appear as captions, so `text` is only a silent scene's caption. Leave it out otherwise.
 
 ## Scenes
 
@@ -30,10 +48,10 @@ The stage is a real 3D scene (Three.js). You place objects; the stage moves them
 
 ```
 {
-  "text": "up to 15 words on screen",
-  "say": "what your voice says, up to 40 words",
-  "dur": 4,                            seconds, 2 to 9. The voice can extend it.
-  "cam": {"x":0,"y":0,"zoom":1,"tilt":0},     optional. zoom 0.6 to 2.5, tilt -40 to 40
+  "text": "only when there is no say",
+  "say": "one line, 4 to 14 words",
+  "dur": 3,                            seconds, 1 to 9, used only until the voice is recorded
+  "cam": {"x":0,"y":0,"zoom":1,"tilt":0},     optional. Leave it out: the app frames, pushes in and cuts to your face by itself
   "objects": [
     {"id":"a0","shape":"box","at":[-3,0,0],"size":[0.9,0.9,0.9],"color":"base","label":"4"}
   ],

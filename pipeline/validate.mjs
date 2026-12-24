@@ -48,7 +48,7 @@ function checkScene(s, i, bad) {
   const n = `scene ${i + 1}`;
   if (words(s.text).length > 15) bad(`${n}: more than 15 words on screen`);
   if (words(s.say).length > 40) bad(`${n}: voice line over 40 words`);
-  if (!num(s.dur, 2, 9)) bad(`${n}: dur must be 2 to 9`);
+  if (!num(s.dur, 1, 9)) bad(`${n}: dur must be 1 to 9`);
   if (s.cam && ((s.cam.zoom !== undefined && !num(s.cam.zoom, 0.6, 2.5)) || (s.cam.tilt !== undefined && !num(s.cam.tilt, -40, 40)) ||
     (s.cam.x !== undefined && !num(s.cam.x, -6, 6)) || (s.cam.y !== undefined && !num(s.cam.y, -12, 12)))) bad(`${n}: camera out of range`);
   const objects = s.objects || [], links = s.links || [], ids = new Set();
@@ -75,7 +75,7 @@ export function validatePost(post, creatorId, date, recentHooks = []) {
   if (!new RegExp(`^${date}-${creatorId}-[1-9]$`).test(post.id || '')) bad(`id must look like ${date}-${creatorId}-1`);
   if (!['reel', 'swipe', 'quiz', 'thread'].includes(post.type)) bad(`unknown type ${post.type}`);
   for (const k of ['lesson', 'hook', 'caption']) if (!post[k]) bad(`${k} is missing`);
-  if (words(post.hook).length > 12) bad('hook is over 12 words');
+  if (words(post.hook).length > 8) bad('hook is over 8 words');
   if (JSON.stringify(post).includes('\u2014')) bad('uses an em dash');
 
   const note = readNote(post.topic);
@@ -100,7 +100,7 @@ export function validatePost(post, creatorId, date, recentHooks = []) {
       if (!t.text) bad('a thread line is empty');
     }
   } else {
-    const [lo, hi] = { reel: [4, 8], swipe: [3, 7], quiz: [1, 3] }[post.type] || [1, 8];
+    const [lo, hi] = { reel: [4, 14], swipe: [3, 7], quiz: [1, 6] }[post.type] || [1, 8];
     if (!Array.isArray(post.scenes) || post.scenes.length < lo || post.scenes.length > hi) bad(`${post.type} needs ${lo} to ${hi} scenes`);
     else post.scenes.forEach((s, i) => checkScene(s, i, bad));
   }

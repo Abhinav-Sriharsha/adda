@@ -4,8 +4,9 @@ import { make } from './shapes.js';
 // One renderer for the whole app: phones allow only a few WebGL contexts.
 // Objects are matched between scenes by id, so they move instead of cutting.
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const MOVE = still ? 0.001 : 0.7;
+const MOVE = still ? 0.001 : 0.55;
 const ease = t => t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
+const spring = t => t >= 1 ? 1 : 1 - Math.exp(-6 * t) * Math.cos(t * 7.5) * (1 - t); // a small overshoot, so things land instead of stopping
 const mix = (a, b, t) => a + (b - a) * t;
 const packetGeo = new THREE.SphereGeometry(0.09, 12, 8), linkGeo = new THREE.CylinderGeometry(0.035, 0.035, 1, 8);
 const FIXED = { good: '#1fae6b', bad: '#e0182d' };
@@ -19,6 +20,9 @@ export class Stage {
     const sun = new THREE.DirectionalLight('#fff', 2.4); sun.position.set(-4, 7, 9);
     this.scene.add(sun, new THREE.HemisphereLight('#fff', '#888', 1.7));
     this.labels = document.createElement('div'); this.labels.className = 'labels';
+    // Slow shapes far behind give every camera move some depth
+    this.back = [[-4, 5, 5.5], [5, -4, 7], [-5.5, -7, 4], [4.5, 8, 3.5], [0, 0, 11]].map(([x, y, r]) => { const m = new THREE.Mesh(new THREE.CircleGeometry(r / 2, 48), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.07, depthWrite: false })); m.position.set(x, y, -9); m.renderOrder = -1; m.userData = { x, y }; this.scene.add(m); return m; });
+    this.shades = new Map(); this.shadeGeo = new THREE.CircleGeometry(0.5, 32);
     this.things = new Map(); this.links = new Map();
     this.size = new ResizeObserver(() => this.resize());
     this.tick = this.tick.bind(this);
@@ -26,7 +30,7 @@ export class Stage {
 
   mount(el, look) {
     this.unmount(); this.el = el; this.look = look;
-    el.prepend(this.gl.domElement, this.labels);
+    el.prepend(this.gl.domElement, this.labels); this.relight(look); this.talking = null; this.along = 0;
     this.size.observe(el); this.resize();
     this.last = performance.now(); this.frame = requestAnimationFrame(this.tick);
   }
@@ -35,9 +39,18 @@ export class Stage {
     cancelAnimationFrame(this.frame); this.size.disconnect();
     for (const t of this.things.values()) this.drop(t);
     for (const l of this.links.values()) this.dropLink(l);
-    this.things.clear(); this.links.clear();
+    this.things.clear(); this.links.clear(); this.shade();
     this.gl.domElement.remove(); this.labels.remove();
     this.el = null; this.cam = null;
+  }
+
+  relight(look) { this.look = look; this.back.forEach((m, i) => m.material.color.set(i % 2 ? look.accent : look.base)); }
+  // Frames whatever is on stage, so a small group is filmed close and a wide one from further back
+  frameFor(scene) {
+    let l = 9, r = -9, b = 9, t = -9;
+    for (const o of scene.objects || []) { if (Math.abs(o.at[0]) > 5.5 || Math.abs(o.at[1]) > 6) continue; const w = (o.shape === 'hero' ? o.size[1] * 0.75 : o.shape === 'number' ? o.size[1] * 2.6 : o.size[0]) / 2, h = o.size[1] / 2, y = o.shape === 'bar' ? o.at[1] + h : o.at[1]; l = Math.min(l, o.at[0] - w); r = Math.max(r, o.at[0] + w); b = Math.min(b, y - h - (o.label ? 0.35 : 0)); t = Math.max(t, y + h); }
+    if (r < l) return { x: 0, y: 0, wide: 4.3, tall: 4.2 };
+    return { x: (l + r) / 2, y: (b + t) / 2, wide: Math.min(4.9, Math.max(2.4, (r - l) / 2 + 0.6)), tall: Math.min(5, Math.max(2.3, (t - b) / 2 + 0.2)) };
   }
 
   drop(t) { this.scene.remove(t.mesh); t.form.dispose(); t.label.remove(); }
@@ -50,7 +63,7 @@ export class Stage {
   }
   color(name) { return new THREE.Color(FIXED[name] || (name === 'accent' ? this.look.accent : this.look.base)); }
 
-  show(scene) {
+  show(scene, opening = false) {
     const seen = new Set();
     for (const o of scene.objects || []) {
       seen.add(o.id);
@@ -90,8 +103,33 @@ export class Stage {
       material_color(k.material, l.state === 'dead' ? FIXED.bad : this.look.ink);
     }
     for (const [key, k] of this.links) if (!wired.has(key)) { k.gone = true; k.goal = 0; }
-    const c = { x: 0, y: 0, zoom: 1, tilt: 0, ...scene.cam };
-    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = c; this.camT = 0;
+    const f = this.frameFor(scene), own = scene.cam || {}, c = { ...f, zoom: own.zoom ?? 1, tilt: own.tilt ?? 0 };
+    if (own.x !== undefined || own.y !== undefined) Object.assign(c, { x: own.x ?? 0, y: own.y ?? 0, wide: 4.3, tall: 4.2 });
+    this.count = (this.count || 0) + 1; this.side = this.count % 2 ? 1 : -1; this.kick = 1; this.along = 0;
+    if (opening && !still) { // open on a face, or tight on the subject, then pull back
+      const h = (scene.objects || []).find(o => o.shape === 'hero');
+      this.cam = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.16, wide: h.size[1] * 0.3, tall: h.size[1] * 0.3, zoom: 1, tilt: 0 } : { ...c, zoom: c.zoom * 1.9 };
+    }
+    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = this.wideShot = c; this.camT = 0; this.camLen = opening ? 1.1 : 0.7;
+    this.jolt = (scene.objects || []).some(o => o.mood === 'shock') || (scene.links || []).some(l => l.state === 'dead') ? 1 : 0;
+  }
+
+  // Cuts to a character's face, or back to the whole scene
+  focus(who) {
+    const t = who && [...this.things.values()].find(t => t.shape === 'hero' && t.o.who === who && !t.gone);
+    const h = t && t.to; if (who && !h) return;
+    const c = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.04, wide: h.size[1] * 0.5, tall: h.size[1] * 0.56, zoom: 1, tilt: 0 } : this.wideShot; if (!c) return;
+    this.camFrom = { ...this.cam }; this.camTo = c; this.camT = 0; this.camLen = still ? 0.001 : 0.28; this.side = -(this.side || 1);
+  }
+
+  // A soft shadow under each character keeps them on the ground
+  shade() {
+    for (const [id, t] of this.things) if (t.shape === 'hero') {
+      let m = this.shades.get(id);
+      if (!m) { m = new THREE.Mesh(this.shadeGeo, new THREE.MeshBasicMaterial({ color: '#000', transparent: true, depthWrite: false })); this.shades.set(id, m); this.scene.add(m); }
+      const s = t.now.size[1]; m.position.set(t.now.at[0], t.now.at[1] - s * 0.47, t.now.at[2] - 0.25); m.scale.set(s * 0.5, s * 0.075, 1); m.material.opacity = 0.2 * t.now.alpha;
+    }
+    for (const [id, m] of this.shades) if (!this.things.has(id)) { this.scene.remove(m); m.material.dispose(); this.shades.delete(id); }
   }
 
   tick(ms) {
@@ -103,21 +141,26 @@ export class Stage {
   step(dt, time) {
     if (!this.cam) return;
     for (const [id, t] of this.things) {
-      t.t = Math.min(1, t.t + dt / MOVE); const e = ease(t.t), n = t.now;
-      for (let i = 0; i < 3; i++) { n.at[i] = mix(t.from.at[i], t.to.at[i], e); n.size[i] = mix(t.from.size[i], t.to.size[i], e); }
+      t.t = Math.min(1, t.t + dt / MOVE); const e = ease(t.t), p0 = spring(t.t), n = t.now;
+      for (let i = 0; i < 3; i++) { n.at[i] = mix(t.from.at[i], t.to.at[i], e); n.size[i] = Math.max(0.001, mix(t.from.size[i], t.to.size[i], t.gone ? e : p0)); }
       n.color.copy(t.from.color).lerp(t.to.color, e); n.alpha = mix(t.from.alpha, t.to.alpha, e); n.value = mix(t.from.value, t.to.value, e);
       t.mesh.position.set(...n.at); if (t.form.uniform) t.mesh.scale.setScalar(n.size[1]); else t.mesh.scale.set(...n.size);
       t.form.paint(n.color, n.alpha); t.form.live(time, !!this.talking && t.o.who === this.talking);
       if (t.gone && t.t === 1) { this.drop(t); this.things.delete(id); }
     }
-    this.camT = Math.min(1, this.camT + dt / (MOVE * 1.3)); const e = ease(this.camT);
-    for (const k of ['x', 'y', 'zoom', 'tilt']) this.cam[k] = mix(this.camFrom[k], this.camTo[k], e);
+    this.camT = Math.min(1, this.camT + dt / (still ? 0.001 : this.camLen || 0.7)); const e = 1 - (1 - this.camT) ** 3;
+    for (const k of ['x', 'y', 'wide', 'tall', 'zoom', 'tilt']) this.cam[k] = mix(this.camFrom[k], this.camTo[k], e);
     // Fit 8.6 units across and 8.4 up, leaving room for the words above and below
     const half = Math.tan(THREE.MathUtils.degToRad(17.5));
-    const d = Math.max(4.3 / (half * this.camera.aspect), 4.2 / (half * 0.58)) / this.cam.zoom;
-    const tilt = THREE.MathUtils.degToRad(this.cam.tilt), sway = still ? 0 : Math.sin(time * 0.5) * 0.05;
-    this.camera.position.set(this.cam.x + Math.sin(sway) * d, this.cam.y + Math.sin(tilt) * d, Math.cos(tilt) * d);
-    this.camera.lookAt(this.cam.x, this.cam.y, 0); this.camera.updateMatrixWorld();
+    const push = still ? 1 : 1 + 0.07 * Math.min(1, this.along || 0); // always creeping in
+    const d = Math.max(this.cam.wide / (half * this.camera.aspect), this.cam.tall / (half * 0.56)) / this.cam.zoom / push;
+    const tilt = THREE.MathUtils.degToRad(this.cam.tilt), sway = still ? 0 : (this.side || 1) * (0.1 - 0.16 * Math.min(1, this.along || 0)) + Math.sin(time * 0.6) * 0.02;
+    this.jolt = Math.max(0, (this.jolt || 0) - dt * 2.6); const jx = still ? 0 : Math.sin(time * 71) * 0.09 * this.jolt, jy = still ? 0 : Math.cos(time * 83) * 0.09 * this.jolt;
+    const look = this.cam.y - d * half * 0.1; // the subject sits a little above the middle, over the captions
+    this.camera.position.set(this.cam.x + Math.sin(sway) * d + jx, look + Math.sin(tilt) * d + jy, Math.cos(tilt) * d);
+    this.camera.lookAt(this.cam.x + jx, look + jy, 0);
+    this.back.forEach((m, i) => m.position.set(m.userData.x + Math.sin(time * 0.22 + i * 2) * 1.1, m.userData.y + Math.cos(time * 0.18 + i) * 1.1, -9));
+    this.shade(); this.camera.updateMatrixWorld();
 
     const up = new THREE.Vector3(0, 1, 0), v = new THREE.Vector3();
     for (const [key, k] of this.links) {

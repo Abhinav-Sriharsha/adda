@@ -26,8 +26,8 @@ Write `week/<week>/plan.json`:
 }
 ```
 
-- Cover every date and all 10 creators you are given, 3 items each: usually one reel, one quiz or
-  swipe, and one looser item. At most 1 in 3 is a banter `thread`, and it still teaches a fact.
+- Cover every date and all 10 creators you are given, 3 items each: usually two reels and one quiz or
+  thread. Everything is a video. At most 1 in 3 is a banter `thread`, and it still teaches a fact.
 - Use only topics that have a verified note. Give each item its own narrow angle.
 - Run 2 or 3 arcs in the week: a feud, a collab, a cliffhanger. Every arc ends by Tuesday.
 - When a creator refers to another's post, that post must be scheduled earlier.

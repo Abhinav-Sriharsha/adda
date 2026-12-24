@@ -18,7 +18,9 @@ You start fresh and judge only what is on the page. For each post in the draft y
    Check every scene, voice line, caption and answer, not only the `claims` list.
 2. Lesson: remove the personality. Is the lesson still there?
 3. Voice: read the creator's `soul.md`. With the name hidden, would you know who made it?
-4. Pull: would he stop scrolling in the first two seconds? Is the hook like a recent one in `feed/`?
+4. Pull: read only the hook and the first two lines. Would he stop scrolling? Is anything a slow
+   setup, a lecture or a line that could be cut? Does the end pay off the hook? If you would scroll
+   past it, `fun` is 2 or less, and the verdict is `fix` with the exact weak line named.
 
 Write the review file you are told to write:
 `{"results":[{"id":"...","verdict":"pass","facts":5,"fun":4,"reasons":["..."]}]}`
