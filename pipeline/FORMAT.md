@@ -13,7 +13,7 @@
   "claims": [{"text":"what the post says","fact":"F3"}],
   "with": ["interviewer"],             optional collab
   "scenes": [ ... ],                   reel, swipe, quiz
-  "thread": [{"by":"teja","text":""}], thread only, 3 to 8 lines
+  "thread": [{"by":"teja","text":"","mood":"smug"}], thread only, 3 to 8 lines, mood as for hero
   "quiz": {"q":"","options":["",""],"answer":0,"why":""},   quiz only
   "recall": {"q":"","options":["","",""],"answer":0,"why":""}   always: he sees it days later
 }

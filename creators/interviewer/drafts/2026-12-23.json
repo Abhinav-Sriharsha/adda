@@ -1,0 +1,3024 @@
+{
+ "posts": [
+  {
+   "id": "2026-12-23-interviewer-1",
+   "type": "quiz",
+   "topic": "binary-search",
+   "lesson": "After this, he will know why binary search picks the middle: it keeps the larger leftover piece as small as possible, which gives the best worst case.",
+   "hook": "Nine sorted cards, face down. Which one first?",
+   "caption": "The middle keeps the larger leftover piece smallest. That is the reason.",
+   "claims": [
+    {
+     "text": "The middle makes the larger of the two leftover pieces as small as possible, which gives the best worst case.",
+     "fact": "F14"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Nine cards. Sorted. Face down. One of them is thirty-one. Which do you turn first?",
+     "dur": 6,
+     "objects": [
+      {
+       "id": "goal",
+       "shape": "slab",
+       "at": [
+        0,
+        2.5,
+        0
+       ],
+       "size": [
+        2.2,
+        0.6,
+        0.2
+       ],
+       "color": "accent",
+       "label": "find 31"
+      },
+      {
+       "id": "c1",
+       "shape": "box",
+       "at": [
+        -3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c2",
+       "shape": "box",
+       "at": [
+        -2.64,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c3",
+       "shape": "box",
+       "at": [
+        -1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c4",
+       "shape": "box",
+       "at": [
+        -0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c5",
+       "shape": "box",
+       "at": [
+        0.0,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c6",
+       "shape": "box",
+       "at": [
+        0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c7",
+       "shape": "box",
+       "at": [
+        1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c8",
+       "shape": "box",
+       "at": [
+        2.64,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c9",
+       "shape": "box",
+       "at": [
+        3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.8,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "text": "The middle, you said.",
+     "say": "The middle. They all say the middle.",
+     "dur": 4,
+     "objects": [
+      {
+       "id": "goal",
+       "shape": "slab",
+       "at": [
+        0,
+        2.5,
+        0
+       ],
+       "size": [
+        2.2,
+        0.6,
+        0.2
+       ],
+       "color": "accent",
+       "label": "find 31"
+      },
+      {
+       "id": "c1",
+       "shape": "box",
+       "at": [
+        -3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c2",
+       "shape": "box",
+       "at": [
+        -2.64,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c3",
+       "shape": "box",
+       "at": [
+        -1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c4",
+       "shape": "box",
+       "at": [
+        -0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c5",
+       "shape": "box",
+       "at": [
+        0.0,
+        1.1,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "accent"
+      },
+      {
+       "id": "c6",
+       "shape": "box",
+       "at": [
+        0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c7",
+       "shape": "box",
+       "at": [
+        1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c8",
+       "shape": "box",
+       "at": [
+        2.64,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c9",
+       "shape": "box",
+       "at": [
+        3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.8,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ]
+    },
+    {
+     "text": "I turn the second. Give me a reason not to.",
+     "say": "I would turn the second one. Give me a reason not to.",
+     "dur": 5,
+     "objects": [
+      {
+       "id": "goal",
+       "shape": "slab",
+       "at": [
+        0,
+        2.5,
+        0
+       ],
+       "size": [
+        2.2,
+        0.6,
+        0.2
+       ],
+       "color": "accent",
+       "label": "find 31"
+      },
+      {
+       "id": "c1",
+       "shape": "box",
+       "at": [
+        -3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "c2",
+       "shape": "box",
+       "at": [
+        -2.64,
+        1.1,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "accent",
+       "label": "8"
+      },
+      {
+       "id": "c3",
+       "shape": "box",
+       "at": [
+        -1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c4",
+       "shape": "box",
+       "at": [
+        -0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c5",
+       "shape": "box",
+       "at": [
+        0.0,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c6",
+       "shape": "box",
+       "at": [
+        0.88,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c7",
+       "shape": "box",
+       "at": [
+        1.76,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c8",
+       "shape": "box",
+       "at": [
+        2.64,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "c9",
+       "shape": "box",
+       "at": [
+        3.52,
+        0.8,
+        0
+       ],
+       "size": [
+        0.72,
+        1.3,
+        0.12
+       ],
+       "color": "base"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.8,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ]
+    }
+   ],
+   "quiz": {
+    "q": "So. Why the middle?",
+    "options": [
+     "The target is most likely to be there",
+     "Any other first card could lose the target for good",
+     "It keeps the larger leftover piece smallest",
+     "It always finishes in fewer turns"
+    ],
+    "answer": 2,
+    "why": "After card two, seven cards can remain. After the middle, four at most. That is the best worst case. Nothing makes the middle likelier, any split still finds the target, and a lucky card two beats you in one turn."
+   },
+   "recall": {
+    "q": "Binary search picks the middle. What does that keep as small as possible?",
+    "options": [
+     "The larger leftover piece",
+     "The smaller leftover piece",
+     "The chance of missing on this turn"
+    ],
+    "answer": 0,
+    "why": "You may land in the larger piece. Shrinking it as far as possible gives the best worst case."
+   }
+  },
+  {
+   "id": "2026-12-23-interviewer-2",
+   "type": "swipe",
+   "topic": "database-indexes",
+   "lesson": "After this, he will know that a PostgreSQL index is separate from the table, so an ordinary index scan reads the index and then the heap.",
+   "hook": "You have an index on city. Where are the rows?",
+   "caption": "In PostgreSQL, the index finds the row. It is not the row.",
+   "claims": [
+    {
+     "text": "PostgreSQL keeps every index separate from the table data, which lives in the heap.",
+     "fact": "F1"
+    },
+    {
+     "text": "An ordinary index scan reads the index and then the heap. Matching entries usually sit close together, but their rows can be scattered.",
+     "fact": "F2"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "Find every customer in Lima. You have an index on city. Where are the rows?",
+     "dur": 6,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": []
+    },
+    {
+     "text": "You point at the three Lima entries.",
+     "say": "There, you said. Three entries, side by side.",
+     "dur": 4,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": []
+    },
+    {
+     "text": "And?",
+     "say": "And?",
+     "dur": 3,
+     "cam": {
+      "x": -1.2,
+      "y": -0.2,
+      "zoom": 1.3
+     },
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": []
+    },
+    {
+     "text": "PostgreSQL keeps the table somewhere else. The heap.",
+     "say": "Those are entries. I asked for rows. PostgreSQL keeps the table data somewhere else. It is called the heap.",
+     "dur": 7,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "hh",
+       "shape": "slab",
+       "at": [
+        2.0,
+        2.5,
+        0
+       ],
+       "size": [
+        1.9,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "heap"
+      },
+      {
+       "id": "h1_0",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_1",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_2",
+       "shape": "box",
+       "at": [
+        1.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_3",
+       "shape": "box",
+       "at": [
+        1.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_0",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_1",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_2",
+       "shape": "box",
+       "at": [
+        2.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_3",
+       "shape": "box",
+       "at": [
+        2.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_0",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_1",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_2",
+       "shape": "box",
+       "at": [
+        3.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_3",
+       "shape": "box",
+       "at": [
+        3.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": []
+    },
+    {
+     "text": "First the index. Then the heap.",
+     "say": "So you read the entry. Then you go to the heap for the row.",
+     "dur": 5,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "hh",
+       "shape": "slab",
+       "at": [
+        2.0,
+        2.5,
+        0
+       ],
+       "size": [
+        1.9,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "heap"
+      },
+      {
+       "id": "h1_0",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_1",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_2",
+       "shape": "box",
+       "at": [
+        1.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_3",
+       "shape": "box",
+       "at": [
+        1.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_0",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_1",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_2",
+       "shape": "box",
+       "at": [
+        2.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_3",
+       "shape": "box",
+       "at": [
+        2.0,
+        -0.5,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Ana"
+      },
+      {
+       "id": "h3_0",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_1",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_2",
+       "shape": "box",
+       "at": [
+        3.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_3",
+       "shape": "box",
+       "at": [
+        3.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "e2",
+       "to": "h2_3",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "Neighbors in the index. Their rows can be anywhere.",
+     "say": "The matching entries usually sit close together. Their rows can be anywhere.",
+     "dur": 5,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "hh",
+       "shape": "slab",
+       "at": [
+        2.0,
+        2.5,
+        0
+       ],
+       "size": [
+        1.9,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "heap"
+      },
+      {
+       "id": "h1_0",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_1",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.0,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Mei"
+      },
+      {
+       "id": "h1_2",
+       "shape": "box",
+       "at": [
+        1.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_3",
+       "shape": "box",
+       "at": [
+        1.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_0",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_1",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_2",
+       "shape": "box",
+       "at": [
+        2.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_3",
+       "shape": "box",
+       "at": [
+        2.0,
+        -0.5,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Ana"
+      },
+      {
+       "id": "h3_0",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.75,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Ravi"
+      },
+      {
+       "id": "h3_1",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_2",
+       "shape": "box",
+       "at": [
+        3.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_3",
+       "shape": "box",
+       "at": [
+        3.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "e2",
+       "to": "h2_3",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "e3",
+       "to": "h3_0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "e4",
+       "to": "h1_1",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "An ordinary index scan reads both. You named one.",
+     "say": "An ordinary index scan reads the index, and then the heap. You named one. I counted two.",
+     "dur": 6,
+     "objects": [
+      {
+       "id": "ih",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        2.5,
+        0
+       ],
+       "size": [
+        2.0,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "1. index"
+      },
+      {
+       "id": "e1",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.8,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Cairo"
+      },
+      {
+       "id": "e2",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        1.2,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e3",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e4",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        0.0,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "accent",
+       "label": "Lima"
+      },
+      {
+       "id": "e5",
+       "shape": "slab",
+       "at": [
+        -2.6,
+        -0.6,
+        0
+       ],
+       "size": [
+        2.0,
+        0.52,
+        0.3
+       ],
+       "color": "base",
+       "label": "Oslo"
+      },
+      {
+       "id": "hh",
+       "shape": "slab",
+       "at": [
+        2.0,
+        2.5,
+        0
+       ],
+       "size": [
+        1.9,
+        0.5,
+        0.2
+       ],
+       "color": "accent",
+       "label": "2. heap"
+      },
+      {
+       "id": "h1_0",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_1",
+       "shape": "box",
+       "at": [
+        1.0,
+        1.0,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Mei"
+      },
+      {
+       "id": "h1_2",
+       "shape": "box",
+       "at": [
+        1.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h1_3",
+       "shape": "box",
+       "at": [
+        1.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_0",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.75,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_1",
+       "shape": "box",
+       "at": [
+        2.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_2",
+       "shape": "box",
+       "at": [
+        2.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h2_3",
+       "shape": "box",
+       "at": [
+        2.0,
+        -0.5,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Ana"
+      },
+      {
+       "id": "h3_0",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.75,
+        0.2
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "good",
+       "label": "Ravi"
+      },
+      {
+       "id": "h3_1",
+       "shape": "box",
+       "at": [
+        3.0,
+        1.0,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_2",
+       "shape": "box",
+       "at": [
+        3.0,
+        0.25,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "h3_3",
+       "shape": "box",
+       "at": [
+        3.0,
+        -0.5,
+        0
+       ],
+       "size": [
+        0.85,
+        0.58,
+        0.3
+       ],
+       "color": "dim"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -2.1,
+        0
+       ],
+       "size": [
+        2.1,
+        2.1,
+        2.1
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "e2",
+       "to": "h2_3",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "e3",
+       "to": "h3_0",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "e4",
+       "to": "h1_1",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "An ordinary PostgreSQL index scan finds a matching entry. Where does it get the row?",
+    "options": [
+     "From the index entry itself",
+     "From the neighboring index entry",
+     "From the heap"
+    ],
+    "answer": 2,
+    "why": "The index is separate from the table data. An ordinary index scan reads the index, then the heap."
+   }
+  },
+  {
+   "id": "2026-12-23-interviewer-3",
+   "type": "reel",
+   "topic": "caching",
+   "lesson": "After this, he will know to show the bottleneck and put rough numbers on it before he proposes a cache.",
+   "hook": "You drew a cache. I had not finished the question.",
+   "caption": "Earn the box before you draw it.",
+   "claims": [
+    {
+     "text": "Do not open with a cache. Show the bottleneck first, such as an expensive query, then put rough numbers on it.",
+     "fact": "F13"
+    }
+   ],
+   "scenes": [
+    {
+     "say": "You drew a cache. I had not finished the question.",
+     "dur": 4,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        0,
+        1.9,
+        0
+       ],
+       "size": [
+        1.7,
+        0.9,
+        0.5
+       ],
+       "color": "accent",
+       "label": "cache"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "app",
+       "to": "cache",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "No.",
+     "say": "No.",
+     "dur": 2.5,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.1,
+        0
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.5
+       ],
+       "color": "base",
+       "label": "cache"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "\"It makes things faster.\"",
+     "say": "You put it back. It makes things faster, you said.",
+     "dur": 4,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        0,
+        1.9,
+        0
+       ],
+       "size": [
+        1.7,
+        0.9,
+        0.5
+       ],
+       "color": "accent",
+       "label": "cache"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "app",
+       "to": "cache",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "Which thing is slow?",
+     "say": "Which thing is slow?",
+     "dur": 3.5,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "base",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.1,
+        0
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.5
+       ],
+       "color": "base",
+       "label": "cache"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    },
+    {
+     "text": "Say one query. 200 ms. 500 times a second.",
+     "say": "So. Say it is one query. Two hundred milliseconds. Five hundred times a second.",
+     "dur": 6,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "bad",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.1,
+        0
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.5
+       ],
+       "color": "base",
+       "label": "cache"
+      },
+      {
+       "id": "ms",
+       "shape": "number",
+       "at": [
+        0,
+        2.3,
+        0
+       ],
+       "size": [
+        2,
+        0.8,
+        0.1
+       ],
+       "color": "accent",
+       "value": 200,
+       "suffix": " ms"
+      },
+      {
+       "id": "rate",
+       "shape": "number",
+       "at": [
+        0,
+        1.3,
+        0
+       ],
+       "size": [
+        2,
+        0.8,
+        0.1
+       ],
+       "color": "accent",
+       "value": 500,
+       "suffix": "/s"
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      }
+     ]
+    },
+    {
+     "text": "100 seconds of work a second. Say this database can do 20.",
+     "say": "That is a hundred seconds of query time, arriving every second. Say this database can do twenty. That is a bottleneck.",
+     "dur": 8,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "bad",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        -2.9,
+        -2.1,
+        0
+       ],
+       "size": [
+        1.5,
+        0.8,
+        0.5
+       ],
+       "color": "base",
+       "label": "cache"
+      },
+      {
+       "id": "ms",
+       "shape": "number",
+       "at": [
+        -2.8,
+        2.5,
+        0
+       ],
+       "size": [
+        2,
+        0.5,
+        0.1
+       ],
+       "color": "accent",
+       "value": 200,
+       "suffix": " ms"
+      },
+      {
+       "id": "rate",
+       "shape": "number",
+       "at": [
+        2.8,
+        2.5,
+        0
+       ],
+       "size": [
+        2,
+        0.5,
+        0.1
+       ],
+       "color": "accent",
+       "value": 500,
+       "suffix": "/s"
+      },
+      {
+       "id": "sum",
+       "shape": "number",
+       "at": [
+        -0.3,
+        1.6,
+        0
+       ],
+       "size": [
+        2,
+        0.9,
+        0.1
+       ],
+       "color": "bad",
+       "value": 100,
+       "suffix": " s/s"
+      },
+      {
+       "id": "limit",
+       "shape": "number",
+       "at": [
+        2.75,
+        1.15,
+        0
+       ],
+       "size": [
+        2,
+        0.4,
+        0.1
+       ],
+       "color": "accent",
+       "value": 20,
+       "suffix": " s/s",
+       "prefix": "max "
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "slow"
+      }
+     ]
+    },
+    {
+     "text": "Bottleneck. Number. Now the cache stays.",
+     "say": "A bottleneck, with a number beside it. Now the cache may stay. So may you.",
+     "dur": 5,
+     "objects": [
+      {
+       "id": "app",
+       "shape": "box",
+       "at": [
+        -2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        1.5,
+        1.2,
+        0.5
+       ],
+       "color": "base",
+       "label": "app"
+      },
+      {
+       "id": "db",
+       "shape": "disk",
+       "at": [
+        2.9,
+        0.2,
+        0
+       ],
+       "size": [
+        2.1,
+        1.2,
+        1.0
+       ],
+       "color": "bad",
+       "label": "database"
+      },
+      {
+       "id": "cache",
+       "shape": "box",
+       "at": [
+        0,
+        1.9,
+        0
+       ],
+       "size": [
+        1.7,
+        0.9,
+        0.5
+       ],
+       "color": "accent",
+       "label": "cache"
+      },
+      {
+       "id": "sum",
+       "shape": "number",
+       "at": [
+        2.75,
+        1.75,
+        0
+       ],
+       "size": [
+        2,
+        0.5,
+        0.1
+       ],
+       "color": "bad",
+       "value": 100,
+       "suffix": " s/s"
+      },
+      {
+       "id": "limit",
+       "shape": "number",
+       "at": [
+        2.75,
+        1.15,
+        0
+       ],
+       "size": [
+        2,
+        0.4,
+        0.1
+       ],
+       "color": "accent",
+       "value": 20,
+       "suffix": " s/s",
+       "prefix": "max "
+      },
+      {
+       "id": "me",
+       "shape": "hero",
+       "at": [
+        0,
+        -1.9,
+        0
+       ],
+       "size": [
+        2.4,
+        2.4,
+        2.4
+       ],
+       "color": "base",
+       "who": "interviewer",
+       "mood": "flat"
+      }
+     ],
+     "links": [
+      {
+       "from": "app",
+       "to": "db",
+       "flow": true,
+       "state": "ok"
+      },
+      {
+       "from": "app",
+       "to": "cache",
+       "flow": true,
+       "state": "ok"
+      }
+     ]
+    }
+   ],
+   "recall": {
+    "q": "A design interview starts. What should come before you propose a cache?",
+    "options": [
+     "An eviction policy, such as LRU",
+     "A bottleneck with rough numbers",
+     "A TTL for each key"
+    ],
+    "answer": 1,
+    "why": "Eviction and TTL describe a cache you have not justified yet. Show what is slow, then roughly how much."
+   }
+  }
+ ]
+}

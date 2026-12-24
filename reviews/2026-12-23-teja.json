@@ -1,0 +1,19 @@
+{"results":[
+{"id":"2026-12-23-teja-1","verdict":"pass","facts":5,"fun":4,"reasons":[
+"Recheck after repair: the missing slide is now shown as scene 4. 16 + 6 - 7 = 15, box 6 is lit as entering, box 7 as leaving, the slab covers 1, 5, 3, 6, and the voice says 'Six in, seven out. Fifteen.' The next scene then checks: 15 + 2 - 1 = 16.",
+"Traced by script across all 7 scenes. Teja's sums are 14, 15, 16, 15, 16 and match the slab, the lit boxes and the voice. His touches are 4, 6, 8, 10, 12, two per slide.",
+"Rival: touches 4, 6, 8, 10, 12, 20. Two of four boxes are lit at 6 and 10, all four at 8 and 12, so he has just finished window 3 of 5 when Teja finishes. The jump to 20 is his last two windows at four each. 5 x 4 = 20.",
+"Scene 7 replays the last slide (2 in, 1 out) as a recap with the sum resting at its result, 16. The highlighted code lines are the add and the subtract, in a valid order. The loop back to scene 1 resets cleanly: window on the first four, sum 14, both counters 4.",
+"Claim, caption, recall answer and why agree with F1, and the source page says the same. The voice is clearly Teja, and the race is a strong opening."
+]},
+{"id":"2026-12-23-teja-2","verdict":"pass","facts":5,"fun":4,"reasons":[
+"Every count checks: 2 to 5 is 4 boxes, 2 to 7 is 6, 7 to 7 is 1, and the recall 9 - 3 + 1 = 7. The slab, pointers and green boxes match the indices in every scene, and the three red balls sit in the three gaps.",
+"The wrong answer 3 is corrected in the same scene. The condition 'both ends included' is in the caption, voice and recall, as F3 says.",
+"The bet and the count before each tap make it active, and 'I did that on purpose' is unmistakably Teja."
+]},
+{"id":"2026-12-23-teja-3","verdict":"pass","facts":5,"fun":4,"reasons":[
+"About 20 steps against around a million matches F2, and 'drop about half' keeps the hedge in F1. A million items need at most 20 checks.",
+"'Any. Shuffle them if you like' is wrong on purpose and is corrected in the same thread, with the right reason: unsorted, the item could be in either half. Caption, recall answer and why all carry the sorted condition.",
+"Both voices are recognisable without names. The Interviewer wins with one short question, and the loss lands as the plan asks."
+]}
+]}

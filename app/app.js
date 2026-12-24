@@ -23,9 +23,9 @@ const hush = () => { audio.onended = audio.onerror = audio.onplaying = null; aud
 
 // A chat is acted out: both characters stand on stage while the lines appear.
 function chatScenes(p) {
-  const cast = [...new Set(p.thread.map(t => t.by))], w = 8 / cast.length, size = Math.min(2.6, w * 0.8);
+  const cast = [...new Set(p.thread.map(t => t.by))], w = 8 / cast.length, size = Math.min(2.3, w * 0.8);
   return p.thread.map(t => ({ by: t.by, dur: Math.min(9, 1.6 + t.text.split(' ').length * 0.32), objects: cast.map((id, i) => ({
-    id, shape: 'hero', who: id, mood: id === t.by ? t.mood || 'happy' : 'flat', color: 'base', at: [-4 + w * (i + 0.5), -2.7, id === t.by ? 0.5 : 0], size: [size, size, size] })) }));
+    id, shape: 'hero', who: id, mood: id === t.by ? t.mood || 'happy' : 'flat', color: 'base', at: [-4 + w * (i + 0.5), -3.1, id === t.by ? 0.5 : 0], size: [size, size, size] })) }));
 }
 
 // ---------- questions ----------
@@ -59,6 +59,7 @@ function postView(p) {
     bubble.style.background = w.look.accent; bubble.style.color = readable(w.look.accent); lines.push(bubble); return bubble;
   })));
   node.append(el('button', { className: 'tap', ariaLabel: 'Next scene', onclick: () => player.next(true) }));
+  if (p.type === 'quiz') foot.classList.add('secret'); // the caption would give the answer away
   node.append(foot);
 
   let i = -1, timer, clock, run = 0;
@@ -75,7 +76,7 @@ function postView(p) {
       if (p.type === 'quiz' && i === scenes.length - 1) { if (!node.querySelector('.ask')) question(); return; }
       if (chat && !tapped && i === scenes.length - 1) return; // a finished chat stays readable
       i = (i + 1) % scenes.length; const s = scenes[i], start = performance.now();
-      if (!chat) line.textContent = s.text || (i === 0 ? p.hook : ''); lines.forEach((b, n) => b.hidden = n > i); lines[i]?.scrollIntoView({ block: 'nearest' });
+      if (!chat) line.textContent = s.text || (i === 0 ? p.hook : ''); lines.forEach((b, n) => b.hidden = n > i); { const box = lines[i]?.parentElement; if (box) box.scrollTop = box.scrollHeight; }
       hush(); stage?.show(s);
       [...bars.children].forEach((b, n) => b.style.setProperty('--p', n < i ? 1 : 0));
       const auto = p.type !== 'swipe', secs = Math.max(s.dur, sound && clip(p, i) ? clip(p, i) + 0.3 : 0);
@@ -84,7 +85,7 @@ function postView(p) {
       timer = setTimeout(go, secs * 1000); speak(p, i, s.by || c.id, go);
     }
   };
-  function question() { line.textContent = ''; foot.before(ask(p.quiz, () => {})); node.querySelector('.tap').remove(); }
+  function question() { line.textContent = ''; foot.before(ask(p.quiz, () => { foot.classList.remove('secret'); })); node.querySelector('.tap').remove(); }
   node.player = player; return node;
 }
 const readable = hex => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + (n >> 8 & 255) * 587 + (n & 255) * 114) / 1000 > 140 ? '#111' : '#fff'; };

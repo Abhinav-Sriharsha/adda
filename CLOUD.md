@@ -28,6 +28,7 @@ and undo any change outside the files it was allowed to write.
 4. Chamcha, job 2, a fresh agent per creator. Writes `reviews/<date>-<id>.json`.
 5. Verdict `fix`: back to the creator once (Claude creators only), then a new Chamcha.
    Verdict `escalate`: Peddayana, job 3.
+   A new Chamcha rechecks repaired posts only. A post still wrong after one repair is dropped.
 6. `npm run publish-posts <id>`. This code is the only way into `feed/`.
 7. Commit `topics knowledge week creators reviews feed` as `day: <date>` and push to main.
    The site rebuilds itself and records the voices.

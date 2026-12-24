@@ -46,3 +46,5 @@ dialog form button{font-weight:700;padding:0}
 [hidden]{display:none!important}
 .poster{grid-column:1/-1;position:relative;height:300px;background:var(--bg);overflow:hidden}.poster canvas,.poster .labels{position:absolute;inset:0;width:100%;height:100%}
 .chat{flex:0 1 auto;max-height:52%}
+.chat{max-height:39%;scrollbar-width:none;mask-image:linear-gradient(transparent,#000 14px)}
+.secret p strong{visibility:hidden}

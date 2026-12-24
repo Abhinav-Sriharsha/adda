@@ -1,0 +1,4230 @@
+{
+  "posts": [
+    {
+      "id": "2026-12-23-teja-1",
+      "type": "reel",
+      "topic": "sliding-window",
+      "lesson": "After this, he will know to update a moving window by adding what enters and subtracting what leaves.",
+      "hook": "I touch two boxes. He touches four. Same sum.",
+      "caption": "Add what enters. Subtract what leaves. Leave the middle alone.",
+      "claims": [
+        {
+          "text": "When the window moves, add what enters on the right and take away what leaves on the left",
+          "fact": "F1"
+        }
+      ],
+      "scenes": [
+        {
+          "say": "Sum every four in a row. Go, go. First window, we both pay four. Fair.",
+          "dur": 4,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                -2.33,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                -2.33,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 4
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                -2.33,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 4
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -2.33,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "happy"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 14,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "5 in, 4 out. My sum is ready.",
+          "say": "I slide. Five comes in, add it. Four drops out, subtract it. Fifteen. He is still adding.",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                -1.55,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                -1.55,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 6
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                -1.55,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "bad",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 6
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -1.55,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "happy"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 15,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "The middle did not change. Leave it.",
+          "say": "Three in, two out. Sixteen. The middle is already counted. Why touch it?",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                -1.55,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                -1.55,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 8
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                -0.77,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "bad",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 8
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -0.77,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 16,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "6 in, 7 out.",
+          "say": "Six in, seven out. Fifteen.",
+          "dur": 4,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                -0.77,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                -0.77,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 10
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                0.01,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "bad",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 10
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                0.01,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 15,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "I am done. He is on window 3 of 5.",
+          "say": "Two in, one out. Sixteen. Finished, twelve touches. He is on window three of five. I could make tea.",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                -0.77,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                -0.77,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 12
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                0.79,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "bad",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 12
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                0.79,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "flat"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 16,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "Same answer. 12 touches against 20.",
+          "say": "Oh, you made it. Twenty touches. Same sum. You kept adding boxes you already had.",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "tag",
+              "shape": "box",
+              "at": [
+                0.79,
+                2.4,
+                0
+              ],
+              "size": [
+                1.3,
+                0.5,
+                0.4
+              ],
+              "color": "base",
+              "label": "Rival"
+            },
+            {
+              "id": "head",
+              "shape": "slab",
+              "at": [
+                3.15,
+                2.4,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.3
+              ],
+              "color": "accent",
+              "label": "touches"
+            },
+            {
+              "id": "rw",
+              "shape": "slab",
+              "at": [
+                0.79,
+                1.5,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "r0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "r1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "r2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "r3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "r4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "r5",
+              "shape": "box",
+              "at": [
+                0.4,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "r6",
+              "shape": "box",
+              "at": [
+                1.18,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "6"
+            },
+            {
+              "id": "r7",
+              "shape": "box",
+              "at": [
+                1.96,
+                1.5,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "rc",
+              "shape": "number",
+              "at": [
+                3.15,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 20
+            },
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                0.79,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "tc",
+              "shape": "number",
+              "at": [
+                3.15,
+                -0.25,
+                0
+              ],
+              "size": [
+                1,
+                0.95,
+                0.1
+              ],
+              "color": "base",
+              "value": 12
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                0.79,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 16,
+              "prefix": "sum "
+            }
+          ]
+        },
+        {
+          "text": "Add what enters. Subtract what leaves.",
+          "say": "One in, add. One out, subtract. Window of a thousand? Still two touches a slide. Try to keep up.",
+          "dur": 6,
+          "objects": [
+            {
+              "id": "tw",
+              "shape": "slab",
+              "at": [
+                0.79,
+                -0.25,
+                -0.6
+              ],
+              "size": [
+                3.2,
+                1.04,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "t0",
+              "shape": "box",
+              "at": [
+                -3.5,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "t1",
+              "shape": "box",
+              "at": [
+                -2.72,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "t2",
+              "shape": "box",
+              "at": [
+                -1.94,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "t3",
+              "shape": "box",
+              "at": [
+                -1.16,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "bad",
+              "label": "1"
+            },
+            {
+              "id": "t4",
+              "shape": "box",
+              "at": [
+                -0.38,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "t5",
+              "shape": "box",
+              "at": [
+                0.4,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "t6",
+              "shape": "box",
+              "at": [
+                1.18,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "t7",
+              "shape": "box",
+              "at": [
+                1.96,
+                -0.25,
+                0
+              ],
+              "size": [
+                0.66,
+                0.66,
+                0.5
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                0.79,
+                -2.05,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "sum",
+              "shape": "number",
+              "at": [
+                2.85,
+                -2.1,
+                0
+              ],
+              "size": [
+                1,
+                0.58,
+                0.1
+              ],
+              "color": "base",
+              "value": 16,
+              "prefix": "sum "
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.6,
+                0
+              ],
+              "size": [
+                4.4,
+                2.4,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right += 1",
+                "total += nums[right]",
+                "total -= nums[left]",
+                "left += 1"
+              ],
+              "hot": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "recall": {
+        "q": "A window of fixed size slides one step right. How do you update its sum?",
+        "options": [
+          "Add the whole window again",
+          "Add what enters, subtract what leaves",
+          "Only add what enters"
+        ],
+        "answer": 1,
+        "why": "The middle boxes stay in the window, so only the two edges change the sum."
+      }
+    },
+    {
+      "id": "2026-12-23-teja-2",
+      "type": "swipe",
+      "topic": "sliding-window",
+      "lesson": "After this, he will know that a window with both ends included holds right - left + 1 elements.",
+      "hook": "Bet you count this window wrong by one",
+      "caption": "Both ends included: right - left + 1.",
+      "claims": [
+        {
+          "text": "With both ends included, the window holds right - left + 1 elements",
+          "fact": "F3"
+        }
+      ],
+      "scenes": [
+        {
+          "say": "Left is on two, right is on five. Both ends are in. How many boxes? Count in your head. Then tap.",
+          "dur": 6,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                -0.0,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                3.8499999999999996,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                -1.425,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                1.425,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            }
+          ]
+        },
+        {
+          "text": "5 - 2 = 3. Wait. There are 4.",
+          "say": "Five minus two. Three. Easy. Wait. One, two, three, four. I did that on purpose. To see if you were awake.",
+          "dur": 7,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                -0.0,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                3.8499999999999996,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                -1.425,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                1.425,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "shock"
+            }
+          ]
+        },
+        {
+          "text": "3 steps between them, but 4 boxes. So add 1.",
+          "say": "Subtracting counts the steps between the boxes. Three steps. The box you start on is not a step. So, plus one.",
+          "dur": 7,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                -0.0,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                3.8499999999999996,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                -1.425,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                1.425,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "flat"
+            },
+            {
+              "id": "s2",
+              "shape": "ball",
+              "at": [
+                -0.95,
+                0.85,
+                0.2
+              ],
+              "size": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "color": "bad"
+            },
+            {
+              "id": "s3",
+              "shape": "ball",
+              "at": [
+                -0.0,
+                0.85,
+                0.2
+              ],
+              "size": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "color": "bad"
+            },
+            {
+              "id": "s4",
+              "shape": "ball",
+              "at": [
+                0.95,
+                0.85,
+                0.2
+              ],
+              "size": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "color": "bad"
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.95,
+                0
+              ],
+              "size": [
+                4,
+                1.5,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right - left + 1",
+                "5 - 2 + 1 = 4"
+              ],
+              "hot": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Right moves to 7. How many now?",
+          "say": "Again. Right moves to seven. Left stays on two. Count first, then tap. No peeking.",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                0.95,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                5.749999999999999,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                -1.425,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.95,
+                0
+              ],
+              "size": [
+                4,
+                1.5,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right - left + 1",
+                "7 - 2 + 1 = ?"
+              ],
+              "hot": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "text": "6 boxes.",
+          "say": "Seven minus two is five. Plus one, six. If you said five, we are the same. I mean, I would never.",
+          "dur": 6,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                0.95,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                5.749999999999999,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                -1.425,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "happy"
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.95,
+                0
+              ],
+              "size": [
+                4,
+                1.5,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right - left + 1",
+                "7 - 2 + 1 = 6"
+              ],
+              "hot": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Both on 7. How many now?",
+          "say": "Last one. Left runs all the way to seven. Both pointers, same box. How many?",
+          "dur": 5,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                3.325,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                1.0,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.95,
+                0
+              ],
+              "size": [
+                4,
+                1.5,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right - left + 1",
+                "7 - 7 + 1 = ?"
+              ],
+              "hot": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "text": "1 box. Forget the +1 and you say 0.",
+          "say": "One. Forget the plus one and you get zero, with a box right there. Right minus left, plus one. Every time both ends count.",
+          "dur": 7,
+          "objects": [
+            {
+              "id": "b0",
+              "shape": "box",
+              "at": [
+                -3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "0"
+            },
+            {
+              "id": "b1",
+              "shape": "box",
+              "at": [
+                -2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "1"
+            },
+            {
+              "id": "b2",
+              "shape": "box",
+              "at": [
+                -1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "2"
+            },
+            {
+              "id": "b3",
+              "shape": "box",
+              "at": [
+                -0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "3"
+            },
+            {
+              "id": "b4",
+              "shape": "box",
+              "at": [
+                0.475,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "4"
+            },
+            {
+              "id": "b5",
+              "shape": "box",
+              "at": [
+                1.425,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "5"
+            },
+            {
+              "id": "b6",
+              "shape": "box",
+              "at": [
+                2.375,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "base",
+              "label": "6"
+            },
+            {
+              "id": "b7",
+              "shape": "box",
+              "at": [
+                3.325,
+                0.1,
+                0
+              ],
+              "size": [
+                0.8,
+                0.8,
+                0.6
+              ],
+              "color": "good",
+              "label": "7"
+            },
+            {
+              "id": "win",
+              "shape": "slab",
+              "at": [
+                3.325,
+                0.1,
+                -0.7
+              ],
+              "size": [
+                1.0,
+                1.2,
+                0.12
+              ],
+              "color": "accent"
+            },
+            {
+              "id": "left",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -0.85,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "left"
+            },
+            {
+              "id": "right",
+              "shape": "ball",
+              "at": [
+                3.325,
+                -1.65,
+                0
+              ],
+              "size": [
+                0.34,
+                0.34,
+                0.34
+              ],
+              "color": "accent",
+              "label": "right"
+            },
+            {
+              "id": "teja",
+              "shape": "hero",
+              "at": [
+                -3,
+                -2.1,
+                0.3
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "color": "base",
+              "who": "teja",
+              "mood": "smug"
+            },
+            {
+              "id": "code",
+              "shape": "code",
+              "at": [
+                0,
+                1.95,
+                0
+              ],
+              "size": [
+                4,
+                1.5,
+                0.1
+              ],
+              "color": "base",
+              "lines": [
+                "right - left + 1",
+                "7 - 7 + 1 = 1"
+              ],
+              "hot": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "recall": {
+        "q": "left = 3 and right = 9, both ends included. How many elements are in the window?",
+        "options": [
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 1,
+        "why": "9 - 3 + 1 = 7. The + 1 counts the box you start on."
+      }
+    },
+    {
+      "id": "2026-12-23-teja-3",
+      "type": "thread",
+      "topic": "binary-search",
+      "lesson": "After this, he will know that binary search needs about 20 steps for a million items, but only if they are sorted.",
+      "hook": "20 steps against a million. Then one question.",
+      "caption": "Say \"sorted\" before you say \"20 steps\".",
+      "claims": [
+        {
+          "text": "Each step cuts the remaining range about in half, so searching n sorted items takes O(log n) steps",
+          "fact": "F1"
+        },
+        {
+          "text": "About a million sorted items need around 20 steps, where a linear scan may need around a million",
+          "fact": "F2"
+        }
+      ],
+      "with": [
+        "interviewer"
+      ],
+      "thread": [
+        {
+          "by": "teja",
+          "text": "A million items. I find yours in about 20 steps. Start the clock.",
+          "mood": "smug"
+        },
+        {
+          "by": "interviewer",
+          "text": "How?",
+          "mood": "flat"
+        },
+        {
+          "by": "teja",
+          "text": "Binary search. Check the middle, drop about half, repeat. A plain scan may need around a million.",
+          "mood": "happy"
+        },
+        {
+          "by": "interviewer",
+          "text": "And that works on any million items?",
+          "mood": "flat"
+        },
+        {
+          "by": "teja",
+          "text": "Any. Shuffle them if you like. Next question.",
+          "mood": "smug"
+        },
+        {
+          "by": "interviewer",
+          "text": "I shuffled them. The middle one is too small. Which half do you drop?",
+          "mood": "flat"
+        },
+        {
+          "by": "teja",
+          "text": "The left. No, wait. Yours could be in either half. Fine. They must be SORTED. Then 20 steps.",
+          "mood": "shock"
+        },
+        {
+          "by": "interviewer",
+          "text": "Sorted. That was the question. Losses: one.",
+          "mood": "flat"
+        }
+      ],
+      "recall": {
+        "q": "When can binary search find an item among a million in about 20 steps?",
+        "options": [
+          "Always",
+          "When the items are sorted",
+          "When the items are shuffled"
+        ],
+        "answer": 1,
+        "why": "Order is what tells you which half cannot hold the item. Without it you cannot safely drop either half."
+      }
+    }
+  ]
+}
