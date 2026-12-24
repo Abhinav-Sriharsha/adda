@@ -5,7 +5,7 @@ import { makeWorld, CAMERA } from './worlds.js';
 // One renderer for the whole app: phones allow only a few WebGL contexts.
 // Objects are matched between scenes by id, so they move instead of cutting.
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const MOVE = still ? 0.001 : 0.55;
+const MOVE = still ? 0.001 : 0.8;
 const ease = t => t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
 const spring = t => t >= 1 ? 1 : 1 - Math.exp(-6 * t) * Math.cos(t * 7.5) * (1 - t); // a small overshoot, so things land instead of stopping
 const mix = (a, b, t) => a + (b - a) * t;
@@ -107,12 +107,12 @@ export class Stage {
     for (const [key, k] of this.links) if (!wired.has(key)) { k.gone = true; k.goal = 0; }
     const f = this.frameFor(scene), own = scene.cam || {}, c = { ...f, zoom: own.zoom ?? 1, tilt: own.tilt ?? this.film.tilt ?? 0 };
     if (own.x !== undefined || own.y !== undefined) Object.assign(c, { x: own.x ?? 0, y: own.y ?? 0, wide: 4.3, tall: 4.2 });
-    this.count = (this.count || 0) + 1; this.side = this.count % 2 ? 1 : -1; this.kick = 1; this.along = 0;
+    this.count = (this.count || 0) + 1; this.side = this.count % 2 ? 1 : -1; this.along = 0;
     if (opening && !still) { // open on a face, or tight on the subject, then pull back
       const h = (scene.objects || []).find(o => o.shape === 'hero');
       this.cam = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.16, wide: h.size[1] * 0.3, tall: h.size[1] * 0.3, zoom: 1, tilt: 0 } : { ...c, zoom: c.zoom * 1.9 };
     }
-    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = this.wideShot = c; this.camT = 0; this.camLen = still ? 0.001 : opening ? 0.9 : this.film.cut;
+    this.camFrom = this.cam ? { ...this.cam } : { ...c }; this.cam ||= { ...c }; this.camTo = this.wideShot = c; this.camT = 0; this.camLen = still ? 0.001 : opening ? 1.2 : this.film.cut;
     this.jolt = (scene.objects || []).some(o => o.mood === 'shock') || (scene.links || []).some(l => l.state === 'dead') ? 1 : 0;
   }
 
@@ -121,7 +121,7 @@ export class Stage {
     const t = who && [...this.things.values()].find(t => t.shape === 'hero' && t.o.who === who && !t.gone);
     const h = t && t.to; if (who && !h) return;
     const c = h ? { x: h.at[0], y: h.at[1] + h.size[1] * 0.04, wide: h.size[1] * 0.5, tall: h.size[1] * 0.56, zoom: 1, tilt: 0 } : this.wideShot; if (!c) return;
-    this.camFrom = { ...this.cam }; this.camTo = c; this.camT = 0; this.camLen = still ? 0.001 : Math.min(0.3, this.film.cut); this.side = -(this.side || 1);
+    this.camFrom = { ...this.cam }; this.camTo = c; this.camT = 0; this.camLen = still ? 0.001 : 0.55; this.side = -(this.side || 1);
   }
 
   // A soft shadow under each character keeps them on the ground

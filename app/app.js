@@ -4,7 +4,7 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem('adda.' + k)) ?? d; } catch { return d; } };
 const save = (k, v) => { try { localStorage.setItem('adda.' + k, JSON.stringify(v)); } catch {} };
 const feed = $('#feed'), people = $('#people');
-let data, stage, playing, sound = false;
+let data, stage, playing, sound = false, pace = load('pace', 1);
 const liked = new Set(load('liked', [])), seen = load('seen', []);
 const creator = id => data.creators.find(c => c.id === id);
 const paint = (node, look) => { for (const k of ['bg', 'ink', 'accent']) node.style.setProperty('--' + k, look[k]); return node; };
@@ -30,7 +30,7 @@ function captions(text, secs, heard) {
   const real = heard?.length === words.length ? heard : null;
   for (const [k, w] of words.entries()) {
     const start = real ? real[k] : at / total * secs; at += weigh(w); g.push({ w, start, end: real ? real[k + 1] ?? secs : at / total * secs });
-    if (g.length === 4 || /[.?!,:;]$/.test(w) || g.map(x => x.w).join(' ').length > 17) { groups.push(g); g = []; }
+    if (g.length === 5 || /[.?!,:;]$/.test(w) || g.map(x => x.w).join(' ').length > 22) { groups.push(g); g = []; }
   }
   if (g.length) groups.push(g); return groups;
 }
@@ -59,9 +59,9 @@ function postView(p) {
   const lead = scenes[0].objects?.find(o => o.shape === 'hero' && o.who === p.creator);
   const opener = { cam: { x: 0, y: 0 }, objects: [{ id: lead?.id || 'opener', shape: 'hero', who: p.creator, mood: lead?.mood || 'smug', color: 'base', at: [0, -1.5, 0], size: [5.8, 5.8, 5.8] }] };
   node.dataset.by = c.id; node.classList.toggle('duo', chat);
-  const openFor = chat ? 0 : Math.min(2.5, secs[0] * 0.5), hookFor = chat ? Math.min(2.8, secs[0]) : openFor;
+  const openFor = chat ? 0 : Math.min(3, secs[0] * 0.6), hookFor = Math.min(3.6, secs[0]);
   // Long scenes get a cut to the speaker's face and back
-  const close = scenes.map((s, k) => !chat && secs[k] - (k ? 0 : openFor) > 4.2 && s.objects?.some(o => o.shape === 'hero' && o.who === (s.by || p.creator)));
+  const close = scenes.map((s, k) => !chat && secs[k] - (k ? 0 : openFor) > 6 && s.objects?.some(o => o.shape === 'hero' && o.who === (s.by || p.creator)));
   const guests = (p.with || []).map(id => creator(id)?.name).filter(Boolean);
   const who = el('button', { className: 'who', onclick: () => profile(c) }, face(c), c.name + (guests.length ? ' with ' + guests.join(', ') : ''));
   const hook = el('p', { className: 'line', textContent: p.hook }), cap = el('p', { className: 'cap' }), bar = el('div', { className: 'bar' }, el('i'));
@@ -94,6 +94,7 @@ function postView(p) {
       if (audio.src !== src) audio.src = src;
       audio.onerror = () => { voiced = false; };
       if (Math.abs(audio.currentTime - t) > 0.25) audio.currentTime = t;
+      audio.playbackRate = pace; audio.preservesPitch = true;
       audio.play().then(() => { voiced = !audio.paused; }).catch(() => { voiced = false; });
     },
     seek(x) { t = x; if (voiced) audio.currentTime = x; draw(); }
@@ -104,7 +105,7 @@ function postView(p) {
     frame = requestAnimationFrame(loop); const dt = Math.min(0.1, (ms - last) / 1000); last = ms;
     if (paused || asked) return;
     // The voice is the clock when it plays, so picture and sound cannot drift apart
-    t = voiced && !audio.ended ? audio.currentTime : t + dt;
+    t = voiced && !audio.ended ? audio.currentTime : t + dt * pace;
     if (t >= total - 0.03) {
       if (p.type === 'quiz') return question();
       t = 0; i = -1; if (sound && track) player.voice();
@@ -194,6 +195,9 @@ function tab(name) {
 }
 $('#tab-feed').onclick = home;
 $('#tab-people').onclick = () => { cast(); tab('people'); };
+const PACES = [1, 0.8, 1.25];
+$('#pace').onclick = e => { pace = PACES[(PACES.indexOf(pace) + 1) % 3]; save('pace', pace); audio.playbackRate = pace; showPace(); };
+const showPace = () => { $('#pace').textContent = `Speed ${pace}x`; }; showPace();
 $('#sound').onclick = e => { sound = !sound; e.currentTarget.ariaPressed = String(sound); e.currentTarget.textContent = sound ? 'Sound on' : 'Sound off'; if (!sound) hush(); else playing?.voice(); };
 document.addEventListener('visibilitychange', () => { if (document.hidden) hush(); else playing?.voice(); });
 

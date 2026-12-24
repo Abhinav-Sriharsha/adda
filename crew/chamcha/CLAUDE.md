@@ -18,7 +18,9 @@ You start fresh and judge only what is on the page. For each post in the draft y
    Check every scene, voice line, caption and answer, not only the `claims` list.
 2. Lesson: remove the personality. Is the lesson still there?
 3. Voice: read the creator's `soul.md`. With the name hidden, would you know who made it?
-4. Pull: read only the hook and the first two lines. Would he stop scrolling? Is anything a slow
+4. Pace: could someone tired follow it once, without pausing? More than 70 spoken words, two ideas in
+   one scene, or more than two new labels at once is a `fix`.
+5. Pull: read only the hook and the first two lines. Would he stop scrolling? Is anything a slow
    setup, a lecture or a line that could be cut? Does the end pay off the hook? If you would scroll
    past it, `fun` is 2 or less, and the verdict is `fix` with the exact weak line named.
 

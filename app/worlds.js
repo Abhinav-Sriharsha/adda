@@ -13,7 +13,7 @@ const SETS = {
   teja(g, l) { // a running track with speed lines
     const lanes = [-1, 0, 1].map(i => { const n = add(g, P, flat(l.accent, 0.1), i * 4.4, 0, 0, 0.22, 40); n.rotation.z = -0.32; return n; });
     const s = Array.from({ length: 16 }, (_, i) => { const n = add(g, P, flat(i % 3 ? l.base : l.accent, 0.13 + rand(i) * 0.2), 0, 0, 0.1, 0.07 + rand(i + 9) * 0.16, 2 + rand(i + 4) * 4); n.rotation.z = -0.32; return n; });
-    return t => s.forEach((n, i) => { const y = wrap(rand(i + 2) * 30 - t * (9 + rand(i) * 12), -15, 15); n.position.set((rand(i + 30) - 0.5) * 15 + y * 0.33, y, 0.1); });
+    return t => s.forEach((n, i) => { const y = wrap(rand(i + 2) * 30 - t * (4 + rand(i) * 6), -15, 15); n.position.set((rand(i + 30) - 0.5) * 15 + y * 0.33, y, 0.1); });
   },
   priya(g, l) { // a spotlight sweeping an evidence board
     const cone = add(g, T, flat(l.base, 0.09), 0, 4, 0, 16, 22); cone.rotation.z = Math.PI / 2;
@@ -50,13 +50,13 @@ const SETS = {
   },
   rhea(g, l) { // falling code blocks and a tear in the picture
     const b = Array.from({ length: 34 }, (_, i) => add(g, P, flat(i % 5 ? '#000000' : l.accent, i % 5 ? 0.16 : 0.22), 0, 0, 0, 0.55, 0.55)); const tear = [0, 1].map(() => add(g, P, flat(l.accent, 0.2), 0, 0, 0.3, 16, 0.3));
-    return t => { b.forEach((n, i) => { n.position.set(Math.round((rand(i) - 0.5) * 20) * 0.65, Math.round(wrap(rand(i + 3) * 28 - t * (3 + rand(i + 1) * 5), -14, 14) / 0.65) * 0.65, 0); }); const k = Math.floor(t * 12); tear.forEach((n, i) => { n.visible = rand(k + i * 31) > 0.86; n.position.y = (rand(k + i) - 0.5) * 20; n.scale.y = 0.1 + rand(k) * 0.9; }); };
+    return t => { b.forEach((n, i) => { n.position.set(Math.round((rand(i) - 0.5) * 20) * 0.65, Math.round(wrap(rand(i + 3) * 28 - t * (1.5 + rand(i + 1) * 2.5), -14, 14) / 0.65) * 0.65, 0); }); const k = Math.floor(t * 12); tear.forEach((n, i) => { n.visible = rand(k + i * 31) > 0.86; n.position.y = (rand(k + i) - 0.5) * 20; n.scale.y = 0.1 + rand(k) * 0.9; }); };
   },
   'big-o-bhai'(g, l) { // a night match: stands, crowd, floodlights
     const m = [flat(l.accent, 0.5), flat('#ffffff', 0.35), flat('#7fa6ff', 0.6)], crowd = [];
     for (let r = 0; r < 5; r++) for (let k = 0; k < 15; k++) crowd.push(add(g, C, m[Math.floor(rand(r * 20 + k) * 3)], -6.6 + k * 0.94 + (r % 2) * 0.45, 5.2 + r * 0.95, -r * 0.01, 0.7));
     add(g, C, flat('#1c9a55', 0.5), 0, -11, 0, 26, 17); for (const s of [-1, 1]) { const b = add(g, T, flat('#ffffff', 0.12), s * 4.5, 5, 0.2, 8, 15); b.rotation.z = Math.PI / 2 + s * 0.35; }
-    return (t, e) => crowd.forEach((n, i) => { const r = Math.floor(i / 15); n.position.y = 5.2 + r * 0.95 + Math.abs(Math.sin(t * 5 + (i % 15) * 0.55)) * (0.15 + e * 0.35); });
+    return (t, e) => crowd.forEach((n, i) => { const r = Math.floor(i / 15); n.position.y = 5.2 + r * 0.95 + Math.abs(Math.sin(t * 3 + (i % 15) * 0.55)) * (0.15 + e * 0.35); });
   },
   'bill-shock'(g, l) { // a receipt that never stops printing
     const roll = add(g, P, flat('#ffffff', 0.5), 0, 0, 0, 9.2, 40); const rows = Array.from({ length: 22 }, (_, i) => { const r = new THREE.Group(); g.add(r); add(r, P, flat(l.accent, 0.13), -2.6 + rand(i) * 0.4, 0, 0.1, 2.2 + rand(i) * 1.6, 0.22); add(r, P, flat(l.accent, i % 6 ? 0.13 : 0.3), 3.3, 0, 0.1, 1 + rand(i + 2) * 0.6, 0.22); return r; });
@@ -66,16 +66,16 @@ const SETS = {
 
 // Camera temperament: push while a scene runs, sway, hand shake, lean, cut speed, and when to cut to the face
 export const CAMERA = {
-  teja: { push: 0.16, sway: 1.3, hand: 0.012, lean: 0.05, cut: 0.32, face: [0.45, 0.62] },
-  priya: { push: 0.13, sway: 0.7, hand: 0, lean: 0, cut: 1.1, face: [0.4, 0.72] },
-  interviewer: { push: 0.03, sway: 0, hand: 0, lean: 0, cut: 0.08, face: [0.5, 0.8] },
-  boardroom: { push: 0.05, sway: 1.8, hand: 0, lean: 0, cut: 0.8, tilt: 14, face: [0.45, 0.65] },
-  hood: { push: 0.3, sway: 0.3, hand: 0, lean: 0, cut: 1.4, drop: 5, face: [0.45, 0.6] },
-  larry: { push: 0.06, sway: 0.5, hand: 0.004, lean: 0, cut: 0.7, face: [0.35, 0.7] },
-  intern: { push: 0.05, sway: 0.8, hand: 0.055, lean: 0.03, cut: 0.3, face: [0.35, 0.7] },
-  rhea: { push: 0.1, sway: 1, hand: 0.01, lean: -0.04, cut: 0.12, face: [0.45, 0.65] },
-  'big-o-bhai': { push: 0.14, sway: 1.6, hand: 0.02, lean: 0.03, cut: 0.3, face: [0.42, 0.62] },
-  'bill-shock': { push: 0.04, sway: 0.2, hand: 0, lean: 0, cut: 0.45, face: [0.5, 0.78] }
+  teja: { push: 0.112, sway: 0.78, hand: 0.0066, lean: 0.05, cut: 0.65, face: [0.45, 0.62] },
+  priya: { push: 0.091, sway: 0.42, hand: 0.0, lean: 0, cut: 1.38, face: [0.4, 0.72] },
+  interviewer: { push: 0.021, sway: 0.0, hand: 0.0, lean: 0, cut: 0.08, face: [0.5, 0.8] },
+  boardroom: { push: 0.035, sway: 1.08, hand: 0.0, lean: 0, cut: 1.00, tilt: 14, face: [0.45, 0.65] },
+  hood: { push: 0.21, sway: 0.18, hand: 0.0, lean: 0, cut: 1.75, drop: 5, face: [0.45, 0.6] },
+  larry: { push: 0.042, sway: 0.3, hand: 0.0022, lean: 0, cut: 0.88, face: [0.35, 0.7] },
+  intern: { push: 0.035, sway: 0.48, hand: 0.0303, lean: 0.03, cut: 0.65, face: [0.35, 0.7] },
+  rhea: { push: 0.07, sway: 0.6, hand: 0.0055, lean: -0.04, cut: 0.65, face: [0.45, 0.65] },
+  'big-o-bhai': { push: 0.098, sway: 0.96, hand: 0.011, lean: 0.03, cut: 0.65, face: [0.42, 0.62] },
+  'bill-shock': { push: 0.028, sway: 0.12, hand: 0.0, lean: 0, cut: 0.65, face: [0.5, 0.78] }
 };
 
 export function makeWorld(id, look) {

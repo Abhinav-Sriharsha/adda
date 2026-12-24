@@ -19,7 +19,7 @@
 }
 ```
 
-- **reel** is the default: one continuous video, 6 to 12 scenes, 15 to 30 seconds. It loops.
+- **reel** is the default: one continuous video, 6 to 8 scenes, 45 to 70 spoken words, 25 to 35 seconds. It loops.
 - **quiz** is a 5 to 12 second video that ends on a question.
 - **thread** is a filmed conversation. The camera cuts to whoever is talking, so write short lines
   that interrupt and answer each other. Put words in another creator's mouth only if they are in `with`.
@@ -35,7 +35,10 @@ He scrolls it like reels. There is nothing to tap, and nobody reads a slide.
 - **Hook:** up to 8 words. It creates a question that only the end answers. "Your code is right.
   It still takes an hour." works. "How sliding window works" does not.
 - **Every line makes him need the next one.** Use but and so, not and then. If a line can be cut, cut it.
-- **Something changes at least every 2 to 3 seconds:** a new scene, a thing that breaks, a number that jumps.
+- **One idea per scene, and time to see it.** A scene lasts 3 to 5 seconds. Change one thing on screen,
+  let him read it, then move. He said the first batch was so fast it was hard to follow.
+- **Fewer words beat faster words.** The voice speaks at about 150 words a minute with a breath after each
+  line. If it does not fit, cut the script. Never more than two new labels in one scene.
 - **One turn in the middle:** the obvious answer fails, or the winner starts losing.
 - **Pay it off.** The last line is the lesson in the plainest words, and it should lead back into the
   first line, because the video loops.

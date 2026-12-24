@@ -4,7 +4,8 @@ import datetime, hashlib, json, pathlib, re, shutil, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEEP_DAYS, MAX_POSTS = 30, 90   # older posts stay, silently. The cap keeps one build short.
-MIX = 4   # raise this to record everything again after changing the sound
+MIX = 6   # raise this to record everything again after changing the sound
+LEAD, BEAT, TAIL, STAGE = 0.9, 0.34, 1.0, 2.5   # seconds: hook alone first, a breath after every line, a rest at the end
 RATE, MUSIC = 24000, 0.085   # the music sits well under the voice
 OUT, INDEX = ROOT / "audio", ROOT / "audio/index.json"
 
@@ -24,7 +25,7 @@ def say(np, kokoro, lines, voices, lang_of):
     sounds = [kokoro.tokenizer.phonemize(spoken(t), lang).strip() for _, t, _ in lines]
     # Only sounds the model knows are timed, so count positions in those
     sounds = [kokoro.tokenizer.known(x) for x in sounds]
-    wave, rate, times = kokoro.create_timed(" ".join(sounds), style.astype(np.float32), speed=v["speed"], is_phonemes=True, continuous=True, sentence_pause=0.12, clause_pause=0.03)
+    wave, rate, times = kokoro.create_timed(" ".join(sounds), style.astype(np.float32), speed=v["speed"], is_phonemes=True, continuous=True, sentence_pause=0.24, clause_pause=0.08)
     assert rate == RATE and len(times) == len(" ".join(sounds)), (len(times), len(" ".join(sounds)))
     out, at = [], 0
     for (_, text, _), snd in zip(lines, sounds):
@@ -65,7 +66,8 @@ def main():
     for pid, key, lines in jobs[:MAX_POSTS]:
         folder = OUT / pid; shutil.rmtree(folder, ignore_errors=True); folder.mkdir(parents=True)
         try:
-            tracks, marks, at, i = [], [], 0.0, 0
+            chat = len({b for b, _, _ in lines}) > 1
+            tracks, marks, at, i = [np.zeros(int(LEAD * RATE), dtype=np.float32)], [], LEAD, 0
             while i < len(lines):
                 j = i
                 while j < len(lines) and lines[j][0] == lines[i][0] and lines[j][1].strip(): j += 1
@@ -76,13 +78,14 @@ def main():
                 for n, (a, b, ws) in enumerate(spans):   # cut in the quiet between lines, and hold a beat where the script asks
                     left = max(0.0, a - 0.04) if n == 0 else (spans[n - 1][1] + a) / 2
                     right = b + 0.1 if n == len(spans) - 1 else (b + spans[n + 1][0]) / 2
-                    piece = wave[int(left * RATE): int(right * RATE)]; hold = min(1.5, max(0.0, float(lines[i + n][2] or 0))) + 0.05
+                    piece = wave[int(left * RATE): int(right * RATE)]; hold = min(1.5, max(0.0, float(lines[i + n][2] or 0))) + BEAT
+                    if not chat: hold = max(hold, STAGE - (right - left))   # never whip a picture away before it can be read
                     pieces += [piece, np.zeros(int(hold * RATE), dtype=np.float32)]
                     marks.append((clock + a - left, clock + b - left, [clock + w - left for w in ws])); clock += len(piece) / RATE + int(hold * RATE) / RATE
                 wave = np.concatenate(pieces); wave = wave * (0.8 / max(0.05, float(np.abs(wave).max())))
                 tracks.append(wave); at += len(wave) / RATE; i = j
-            tracks.append(np.zeros(int(0.25 * RATE), dtype=np.float32)); voice = np.concatenate(tracks); total = len(voice) / RATE
-            cuts = [0.0] + [max(0.0, m[0] - 0.05) for m in marks[1:]]
+            tracks.append(np.zeros(int(TAIL * RATE), dtype=np.float32)); voice = np.concatenate(tracks); total = len(voice) / RATE
+            cuts = [0.0] + [max(0.0, m[0] - 0.2) for m in marks[1:]]
             secs = [round(b - a, 3) for a, b in zip(cuts, cuts[1:] + [total])]
             said = [round(m[1] - c, 2) for m, c in zip(marks, cuts)]
             words = [[round(w - c, 2) for w in m[2]] for m, c in zip(marks, cuts)]
